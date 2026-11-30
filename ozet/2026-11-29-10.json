@@ -1,0 +1,73 @@
+{
+ "tarih": "2026-11-29",
+ "saat": "10:00",
+ "yayin": "2026-11-29T10:30:00+03:00",
+ "tur": "yz",
+ "baslik": "29 Kasım 2026 Sabah Özeti",
+ "giris": "İstanbul Çatalca'da dere taştı, mahsur kalan 66 kişi kurtarıldı. Mersin'de 600 milyon lira değerinde 136 kilo kokain ele geçirildi. İspanya bugün erken genel seçim için sandık başında. Fenerbahçe akşam Erzurumspor'u ağırlıyor.",
+ "bolumler": [
+  {
+   "baslik": "Gündem",
+   "haberler": [
+    {
+     "metin": "İstanbul Çatalca'da dere taşması ve su baskınları nedeniyle mahsur kalan 66 kişi kurtarıldı",
+     "kaynak": "İstiklal",
+     "link": "https://www.istiklal.com.tr/genel/gunun-ozeti-29-11-2026-pazar-1111988h"
+    },
+    {
+     "metin": "Mersin'deki operasyonda yaklaşık 600 milyon lira değerinde 136 kilogram kokain ele geçirildi, 4 şüpheli yakalandı",
+     "kaynak": "İstiklal",
+     "link": "https://www.istiklal.com.tr/genel/gunun-ozeti-29-11-2026-pazar-1111988h"
+    },
+    {
+     "metin": "Antalya'da sipariş teslim ettiği adreste bir kadına saldıran kurye tutuklandı; Adalet Bakanı Gürlek 'Kadına yönelik şiddetin hiçbir gerekçesi olamaz' dedi",
+     "kaynak": "İstiklal",
+     "link": "https://www.istiklal.com.tr/genel/gunun-ozeti-29-11-2026-pazar-1111988h"
+    },
+    {
+     "metin": "Bakan Uraloğlu: Marmaray'ın Ispartakule'ye uzanmasıyla 3,1 milyon kişi Gebze'ye kadar İstanbul'un neredeyse her yerine raylı sistemle ulaşabilecek",
+     "kaynak": "İstiklal",
+     "link": "https://www.istiklal.com.tr/genel/gunun-ozeti-29-11-2026-pazar-1111988h"
+    }
+   ],
+   "metin": "• İstanbul Çatalca'da dere taşması ve su baskınları nedeniyle mahsur kalan 66 kişi kurtarıldı (İstiklal)\n\n• Mersin'deki operasyonda yaklaşık 600 milyon lira değerinde 136 kilogram kokain ele geçirildi, 4 şüpheli yakalandı (İstiklal)\n\n• Antalya'da sipariş teslim ettiği adreste bir kadına saldıran kurye tutuklandı; Adalet Bakanı Gürlek 'Kadına yönelik şiddetin hiçbir gerekçesi olamaz' dedi (İstiklal)\n\n• Bakan Uraloğlu: Marmaray'ın Ispartakule'ye uzanmasıyla 3,1 milyon kişi Gebze'ye kadar İstanbul'un neredeyse her yerine raylı sistemle ulaşabilecek (İstiklal)"
+  },
+  {
+   "baslik": "Dünya",
+   "haberler": [
+    {
+     "metin": "İran, Uluslararası Atom Enerjisi Ajansı ABD ve İsrail'in nükleer tesislere saldırılarını kınamadıkça ülkede denetim yapılmasına izin vermeyeceğini açıkladı",
+     "kaynak": "İstiklal",
+     "link": "https://www.istiklal.com.tr/genel/gunun-ozeti-29-11-2026-pazar-1111988h"
+    },
+    {
+     "metin": "Pakistan, Suudi Arabistan'ın güvenliğine yönelik taahhütleri kapsamında ülkeye asker konuşlandırdı",
+     "kaynak": "İstiklal",
+     "link": "https://www.istiklal.com.tr/genel/gunun-ozeti-29-11-2026-pazar-1111988h"
+    },
+    {
+     "metin": "İspanya'da bugün erken genel seçim yapılıyor; 350 sandalyeli mecliste çoğunluk için 176 sandalye gerekiyor",
+     "kaynak": "El Español",
+     "link": "https://www.elespanol.com/elecciones/generales/"
+    }
+   ],
+   "metin": "• İran, Uluslararası Atom Enerjisi Ajansı ABD ve İsrail'in nükleer tesislere saldırılarını kınamadıkça ülkede denetim yapılmasına izin vermeyeceğini açıkladı (İstiklal)\n\n• Pakistan, Suudi Arabistan'ın güvenliğine yönelik taahhütleri kapsamında ülkeye asker konuşlandırdı (İstiklal)\n\n• İspanya'da bugün erken genel seçim yapılıyor; 350 sandalyeli mecliste çoğunluk için 176 sandalye gerekiyor (El Español)"
+  },
+  {
+   "baslik": "Spor",
+   "haberler": [
+    {
+     "metin": "Süper Lig 13. hafta bugün: Çorum FK-Kocaelispor 13.30, Eyüpspor-Başakşehir 16.00, Fenerbahçe-Erzurumspor 19.00",
+     "kaynak": "Habertürk",
+     "link": "https://www.haberturk.com/spor/trendyol-super-lig-de-13-hafta-heyecani-3930247"
+    }
+   ],
+   "metin": "• Süper Lig 13. hafta bugün: Çorum FK-Kocaelispor 13.30, Eyüpspor-Başakşehir 16.00, Fenerbahçe-Erzurumspor 19.00 (Habertürk)"
+  }
+ ],
+ "kaynaklar": [
+  "El Español",
+  "Habertürk",
+  "İstiklal"
+ ]
+}
