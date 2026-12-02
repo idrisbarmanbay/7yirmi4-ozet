@@ -1,0 +1,55 @@
+{
+ "tarih": "2026-12-01",
+ "saat": "19:00",
+ "yayin": "2026-12-01T19:30:00+03:00",
+ "tur": "yz",
+ "baslik": "1 Aralık 2026 Akşam Özeti",
+ "giris": "Borsa aralığın ilk gününü yüzde 1,79 yükselişle 11.141 puanda kapattı. Üçüncü çeyrekte yüzde 3'lük büyümenin ardından Yılmaz ekonominin dayanıklılığını koruduğunu söyledi. SPK 26 yatırım fonuna yeniden işlem izni verdi; Halkbank 802 milyon dolarlık sendikasyon kredisi aldı.",
+ "bolumler": [
+  {
+   "baslik": "Ekonomi",
+   "haberler": [
+    {
+     "metin": "BIST 100 günü yüzde 1,79 yükselişle 11.141 puanda tamamladı; dolar 50,84 lira, gram altın 5.919 lira, Brent petrol 94,7 dolar",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234"
+    },
+    {
+     "metin": "TÜİK: Ekonomi üçüncü çeyrekte yıllık yüzde 3, çeyreklik yüzde 0,6 büyüdü; Cevdet Yılmaz ekonominin güçlü politika çerçevesiyle dayanıklılığını ve büyüme dinamizmini koruduğunu söyledi",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234"
+    },
+    {
+     "metin": "SPK, fon krizinin ardından işlemleri durdurulan 26 yatırım fonuna yeniden işlem izni verdi; Halkbank 802 milyon dolarlık sendikasyon kredisi temin etti",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234"
+    },
+    {
+     "metin": "TCMB Başkanı Karahan Londra'da yatırımcılara dezenflasyon mesajı verdi",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234"
+    }
+   ],
+   "metin": "• BIST 100 günü yüzde 1,79 yükselişle 11.141 puanda tamamladı; dolar 50,84 lira, gram altın 5.919 lira, Brent petrol 94,7 dolar (Bloomberg HT)\n\n• TÜİK: Ekonomi üçüncü çeyrekte yıllık yüzde 3, çeyreklik yüzde 0,6 büyüdü; Cevdet Yılmaz ekonominin güçlü politika çerçevesiyle dayanıklılığını ve büyüme dinamizmini koruduğunu söyledi (Bloomberg HT)\n\n• SPK, fon krizinin ardından işlemleri durdurulan 26 yatırım fonuna yeniden işlem izni verdi; Halkbank 802 milyon dolarlık sendikasyon kredisi temin etti (Bloomberg HT)\n\n• TCMB Başkanı Karahan Londra'da yatırımcılara dezenflasyon mesajı verdi (Bloomberg HT)"
+  },
+  {
+   "baslik": "Dünya",
+   "haberler": [
+    {
+     "metin": "ABD'de ISM imalat endeksi kasımda 55,4 oldu; ekimde açık iş pozisyonu sayısı beklentilerin üzerinde 7,73 milyona çıktı",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234"
+    },
+    {
+     "metin": "İran ABD ablukasına tepki gösterdi; Ford Almanya'daki 100 yıllık otomobil üretimini sonlandırma kararı aldı",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234"
+    }
+   ],
+   "metin": "• ABD'de ISM imalat endeksi kasımda 55,4 oldu; ekimde açık iş pozisyonu sayısı beklentilerin üzerinde 7,73 milyona çıktı (Bloomberg HT)\n\n• İran ABD ablukasına tepki gösterdi; Ford Almanya'daki 100 yıllık otomobil üretimini sonlandırma kararı aldı (Bloomberg HT)"
+  }
+ ],
+ "kaynaklar": [
+  "Bloomberg HT"
+ ]
+}
