@@ -4,7 +4,7 @@
  "yayin": "2026-12-03T10:15:00+03:00",
  "tur": "yz",
  "baslik": "3 Aralık 2026 Sabah Özeti",
- "giris": "Gözler saat 10.00'da açıklanacak kasım enflasyonunda: Veri, memur ve emekli zammının 5 aylık hesabını ve aralık kira artış oranını belirleyecek. Bugün 3 Aralık Dünya Engelliler Günü. Gram altın güne yükselişle 6.000 liranın üzerinde başladı.",
+ "giris": "Gözler saat 10.00'da açıklanacak kasım enflasyonunda: Veri, memur ve emekli zammının 5 aylık hesabını ve aralık kira artış oranını belirleyecek. Gram altın güne yükselişle 6.000 liranın üzerinde başladı.",
  "bolumler": [
   {
    "baslik": "Ekonomi",
@@ -26,23 +26,11 @@
     }
    ],
    "metin": "• TÜİK kasım ayı enflasyon verisini 10.00'da açıklıyor; ekonomistlerin beklentisi aylık yüzde 1,13, yıllık yüzde 30,10. Veri memur ve emekli zammında esas alınacak 5 aylık enflasyonu ve aralık kira artış sınırını belirleyecek (Forbes Türkiye)\n\n• Gram altın sabah saatlerinde serbest piyasada 6.024 liradan işlem gördü; BIST 100 güne sınırlı yükselişle başladı (Akşam Haberleri)\n\n• 2027 asgari ücret görüşmelerinin 9 Aralık'ta başlaması bekleniyor (A Haber)"
-  },
-  {
-   "baslik": "Gündem",
-   "haberler": [
-    {
-     "metin": "3 Aralık Dünya Engelliler Günü dolayısıyla Ankara'da ve illerde etkinlikler düzenleniyor",
-     "kaynak": "Memurlar.net",
-     "link": "https://memurlar.net/haber/1186071/4-aralik-2026-dan-onemli-gundem-basliklari.html"
-    }
-   ],
-   "metin": "• 3 Aralık Dünya Engelliler Günü dolayısıyla Ankara'da ve illerde etkinlikler düzenleniyor (Memurlar.net)"
   }
  ],
  "kaynaklar": [
   "A Haber",
   "Akşam Haberleri",
-  "Forbes Türkiye",
-  "Memurlar.net"
+  "Forbes Türkiye"
  ]
 }
