@@ -1,0 +1,59 @@
+{
+ "tarih": "2026-12-03",
+ "saat": "19:00",
+ "yayin": "2026-12-03T19:30:00+03:00",
+ "tur": "yz",
+ "baslik": "3 Aralık 2026 Akşam Özeti",
+ "giris": "Kasım enflasyonu aylık yüzde 1,11, yıllık yüzde 30,08 oldu; yıllık enflasyon yeniden yüzde 30'un üzerine çıktı. Aralıkta kira artışında üst sınır yüzde 31,13, memur ve emekli zammının 5 aylık hesabı yüzde 9,48. Borsa yüzde 1,98 düştü, gram altın 6.180 liraya yükseldi.",
+ "bolumler": [
+  {
+   "baslik": "Ekonomi",
+   "haberler": [
+    {
+     "metin": "TÜİK: TÜFE kasımda aylık yüzde 1,11, yıllık yüzde 30,08 arttı; beklentiler aylık yüzde 1,13, yıllık yüzde 30,10 idi. Yılbaşından bu yana artış yüzde 28,94",
+     "kaynak": "Forbes Türkiye",
+     "link": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"
+    },
+    {
+     "metin": "12 aylık ortalama enflasyon yüzde 31,13 oldu; bu oran aralıkta yenilenen konut kiralarında yasal üst sınır",
+     "kaynak": "Forbes Türkiye",
+     "link": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"
+    },
+    {
+     "metin": "Yıllık bazda gıda fiyatları yüzde 31,50, ulaştırma yüzde 35,03, konut-su-elektrik-gaz yüzde 39,82 arttı; gıdada aylık artış yüzde 2,24",
+     "kaynak": "Haber Channel",
+     "link": "https://www.haberchannel.com/kasim-ayi-enflasyon-verileri-aciklandi"
+    },
+    {
+     "metin": "Çekirdek enflasyon göstergesi (B) yıllık yüzde 28,17'ye geriledi; yıllık üretici enflasyonu yüzde 28 oldu",
+     "kaynak": "Sözcü",
+     "link": "https://www.sozcu.com.tr/son-dakika-tuik-kasim-ayi-enflasyonu-acikladi-p386335"
+    },
+    {
+     "metin": "Memur ve emekli zammında esas alınacak 5 aylık enflasyon yüzde 9,48'e yükseldi; aralık verisiyle ocak zammı netleşecek",
+     "kaynak": "Akşam Haberleri",
+     "link": "https://www.aksamhaberleri.com.tr/haber/29268421/kasim-2026-enflasyonu-aciklandi-aylik-yuzde-111-yillik-yuzde-3008"
+    },
+    {
+     "metin": "BIST 100 günü yüzde 1,98 düşüşle 10.888 puanda kapattı; dolar 50,88 lira, gram altın yüzde 2,7 artışla 6.180 liraya, ons altın 3.778 dolara çıktı",
+     "kaynak": "Aposto",
+     "link": "https://aposto.com/piyasalar/kapanis/2026-12-03"
+    },
+    {
+     "metin": "Bitcoin yüzde 11 düşüşle 53 bin dolar civarına geriledi; dolar endeksi Mart 2025'ten bu yana en yüksek seviyeyi gördü",
+     "kaynak": "Paraborsa",
+     "link": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-3-12-2026/"
+    }
+   ],
+   "metin": "• TÜİK: TÜFE kasımda aylık yüzde 1,11, yıllık yüzde 30,08 arttı; beklentiler aylık yüzde 1,13, yıllık yüzde 30,10 idi. Yılbaşından bu yana artış yüzde 28,94 (Forbes Türkiye)\n\n• 12 aylık ortalama enflasyon yüzde 31,13 oldu; bu oran aralıkta yenilenen konut kiralarında yasal üst sınır (Forbes Türkiye)\n\n• Yıllık bazda gıda fiyatları yüzde 31,50, ulaştırma yüzde 35,03, konut-su-elektrik-gaz yüzde 39,82 arttı; gıdada aylık artış yüzde 2,24 (Haber Channel)\n\n• Çekirdek enflasyon göstergesi (B) yıllık yüzde 28,17'ye geriledi; yıllık üretici enflasyonu yüzde 28 oldu (Sözcü)\n\n• Memur ve emekli zammında esas alınacak 5 aylık enflasyon yüzde 9,48'e yükseldi; aralık verisiyle ocak zammı netleşecek (Akşam Haberleri)\n\n• BIST 100 günü yüzde 1,98 düşüşle 10.888 puanda kapattı; dolar 50,88 lira, gram altın yüzde 2,7 artışla 6.180 liraya, ons altın 3.778 dolara çıktı (Aposto)\n\n• Bitcoin yüzde 11 düşüşle 53 bin dolar civarına geriledi; dolar endeksi Mart 2025'ten bu yana en yüksek seviyeyi gördü (Paraborsa)"
+  }
+ ],
+ "kaynaklar": [
+  "Akşam Haberleri",
+  "Aposto",
+  "Forbes Türkiye",
+  "Haber Channel",
+  "Paraborsa",
+  "Sözcü"
+ ]
+}

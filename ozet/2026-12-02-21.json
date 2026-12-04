@@ -1,0 +1,54 @@
+{
+ "tarih": "2026-12-02",
+ "saat": "21:00",
+ "yayin": "2026-12-02T21:30:00+03:00",
+ "tur": "yz",
+ "baslik": "2 Aralık 2026 Akşam Özeti",
+ "giris": "Borsa kasım enflasyonu öncesinde günü yüzde 0,30 düşüşle 11.108 puanda kapattı, gram altın yüzde 1,5 yükseldi. Erdoğan 2027 bütçesinin ay sonundan önce Meclis'ten geçmesini istedi. Ekonomistler kasımda yıllık enflasyonun yüzde 30,10 olmasını bekliyor.",
+ "bolumler": [
+  {
+   "baslik": "Ekonomi",
+   "haberler": [
+    {
+     "metin": "BIST 100 günü yüzde 0,30 düşüşle 11.108 puanda tamamladı; bankacılık endeksi yüzde 1,2 yükselirken endekste 76 hisse geriledi",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343"
+    },
+    {
+     "metin": "Dolar 50,86, euro 55,24 lira; gram altın yüzde 1,5 artışla 6.019 liraya, ons altın 3.681 dolara çıktı",
+     "kaynak": "Aposto",
+     "link": "https://aposto.com/piyasalar/kapanis/2026-12-02"
+    },
+    {
+     "metin": "AA Finans anketine katılan ekonomistler kasımda aylık enflasyonun yüzde 1,13, yıllık enflasyonun yüzde 30,10 olmasını bekliyor; veri yarın 10.00'da açıklanacak",
+     "kaynak": "Forbes Türkiye",
+     "link": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"
+    }
+   ],
+   "metin": "• BIST 100 günü yüzde 0,30 düşüşle 11.108 puanda tamamladı; bankacılık endeksi yüzde 1,2 yükselirken endekste 76 hisse geriledi (Bloomberg HT)\n\n• Dolar 50,86, euro 55,24 lira; gram altın yüzde 1,5 artışla 6.019 liraya, ons altın 3.681 dolara çıktı (Aposto)\n\n• AA Finans anketine katılan ekonomistler kasımda aylık enflasyonun yüzde 1,13, yıllık enflasyonun yüzde 30,10 olmasını bekliyor; veri yarın 10.00'da açıklanacak (Forbes Türkiye)"
+  },
+  {
+   "baslik": "Gündem",
+   "haberler": [
+    {
+     "metin": "Erdoğan AK Parti grup toplantısında 'Ülkemizi savaşın tarafı haline getirmeyeceğiz' dedi; 212 saat süren komisyon görüşmelerinin ardından 2027 bütçesinin ay sonundan önce Genel Kurul'dan geçmesini beklediğini söyledi",
+     "kaynak": "Yeni Asır",
+     "link": "https://www.yeniasir.com.tr/gundem/2026/12/02/baskan-erdogandan-ak-parti-grup-toplantisinda-onemli-aciklamalar"
+    },
+    {
+     "metin": "Dışişleri Bakanı Fidan Brüksel'de NATO Dışişleri Bakanları Toplantısı'na katıldı; Uraloğlu Şam'da Ürdün-Türkiye-Suudi Arabistan-Suriye dörtlü toplantısındaydı",
+     "kaynak": "En Son Dakika / AA",
+     "link": "https://www.ensondakika.com.tr/gundem-ozeti-2-aralik-2026/752618/"
+    }
+   ],
+   "metin": "• Erdoğan AK Parti grup toplantısında 'Ülkemizi savaşın tarafı haline getirmeyeceğiz' dedi; 212 saat süren komisyon görüşmelerinin ardından 2027 bütçesinin ay sonundan önce Genel Kurul'dan geçmesini beklediğini söyledi (Yeni Asır)\n\n• Dışişleri Bakanı Fidan Brüksel'de NATO Dışişleri Bakanları Toplantısı'na katıldı; Uraloğlu Şam'da Ürdün-Türkiye-Suudi Arabistan-Suriye dörtlü toplantısındaydı (En Son Dakika / AA)"
+  }
+ ],
+ "kaynaklar": [
+  "Aposto",
+  "Bloomberg HT",
+  "En Son Dakika / AA",
+  "Forbes Türkiye",
+  "Yeni Asır"
+ ]
+}
