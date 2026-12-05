@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 /* Maç Saatleri: GitHub deposundaki (OZET_DEPO) maclar/program.json dosyasından çekilir, sunucuda maclar/program.json olarak saklanır.
  * program.json: {"guncelleme": "...", "maclar": [{"t":"YYYY-AA-GG","s":"SS:DD","lig":"…","ev":"…","dep":"…","kanal":"…"}], "seo": "<h2>…", "sss": [["soru","cevap"]]}
- * Site en çok OZET_ESITLE_SN saniyede bir yeni sürüme bakar. Oynanmış maçlar (başlama + 2 saat) listeden düşer. */
+ * İsteğe bağlı alanlar: "skor":"2-1", "durum":"canli"|"bitti", "dk":"62'" — skor varsa skor gösterilir, maç gün bitene kadar listede kalır.
+ * Site en çok OZET_ESITLE_SN saniyede bir yeni sürüme bakar. Skorsuz oynanmış maçlar (başlama + 2 saat) listeden düşer. */
 
 function maclar_dosyasi(): string { return KOK . '/maclar/program.json'; }
 
@@ -50,10 +51,14 @@ function maclar_html(string $lig = ''): string {
     foreach ($j['maclar'] as $m) {
         if (!is_array($m) || !preg_match('~^\d{4}-\d{2}-\d{2}$~', (string) ($m['t'] ?? '')) || !preg_match('~^\d{2}:\d{2}$~', (string) ($m['s'] ?? ''))) continue;
         $bas = DateTime::createFromFormat('Y-m-d H:i', $m['t'] . ' ' . $m['s'], $z);
-        if (!$bas || $bas->getTimestamp() + 7200 < $simdi->getTimestamp()) continue;
+        if (!$bas) continue;
+        $skorlu = trim((string) ($m['skor'] ?? '')) !== '';
+        // Skoru girilmiş maçlar gün bitene kadar listede kalır; diğerleri başlama + 2 saatte düşer.
+        if ($skorlu ? $m['t'] < $simdi->format('Y-m-d') : $bas->getTimestamp() + 7200 < $simdi->getTimestamp()) continue;
         $ligler[(string) $m['lig']] = true;
         if ($lig !== '' && $m['lig'] !== $lig) continue;
-        $m['_canli'] = $bas->getTimestamp() <= $simdi->getTimestamp();
+        $m['_bitti'] = ($m['durum'] ?? '') === 'bitti';
+        $m['_canli'] = ($m['durum'] ?? '') === 'canli' || (!$m['_bitti'] && $bas->getTimestamp() <= $simdi->getTimestamp() && $bas->getTimestamp() + 7200 >= $simdi->getTimestamp());
         $gunler[$m['t']][] = $m;
     }
     ksort($gunler);
@@ -72,8 +77,12 @@ function maclar_html(string $lig = ''): string {
         $h .= '<h2 class="maclar-gun">' . maclar_gun($t) . '</h2><table class="maclar-tablo"><thead><tr><th>Saat</th><th>Maç</th><th>Lig</th><th>Kanal</th></tr></thead><tbody>';
         foreach ($ms as $m) {
             $kanal = trim((string) ($m['kanal'] ?? '')) !== '' ? $e($m['kanal']) : '<span class="soluk">Açıklanmadı</span>';
-            $h .= '<tr' . ($m['_canli'] ? ' class="mac-canli"' : '') . '><td class="saat">' . $e($m['s']) . ($m['_canli'] ? ' <b>CANLI</b>' : '')
-                . '</td><td class="mac">' . $e($m['ev']) . ' – ' . $e($m['dep']) . '</td><td class="lig">' . $e($m['lig']) . '</td><td class="kanal">' . $kanal . '</td></tr>';
+            $skor = trim((string) ($m['skor'] ?? ''));
+            $ortasi = $skor !== '' ? ' <span class="skor">' . $e(str_replace('-', ' – ', $skor)) . '</span> ' : ' – ';
+            $etiket = $m['_bitti'] ? ' <b class="ms">MS</b>' : ($m['_canli'] ? ' <b>CANLI' . (trim((string) ($m['dk'] ?? '')) !== '' ? ' ' . $e($m['dk']) : '') . '</b>' : '');
+            $sinif = $m['_canli'] ? ' class="mac-canli"' : ($m['_bitti'] ? ' class="mac-bitti"' : '');
+            $h .= '<tr' . $sinif . '><td class="saat">' . $e($m['s']) . $etiket
+                . '</td><td class="mac">' . $e($m['ev']) . $ortasi . $e($m['dep']) . '</td><td class="lig">' . $e($m['lig']) . '</td><td class="kanal">' . $kanal . '</td></tr>';
         }
         $h .= '</tbody></table>';
     }
@@ -93,6 +102,6 @@ function maclar_html(string $lig = ''): string {
     return $h . '</section>';
 }
 
-const MACLAR_CSS = '.maclar h1{margin:0 0 6px}.maclar-giris{color:var(--soluk);margin:0 0 10px}.maclar-lig{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px}.maclar-lig a{padding:5px 11px;border:1px solid var(--cizgi);border-radius:999px;font-size:13px;background:var(--kart)}.maclar-lig a.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.maclar-gun{margin:22px 0 8px;font-size:18px}.maclar-tablo{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}.maclar-tablo th{text-align:left;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--soluk);padding:8px 10px;border-bottom:1px solid var(--cizgi)}.maclar-tablo td{padding:10px;border-bottom:1px solid var(--cizgi);vertical-align:top;font-size:15px}.maclar-tablo tr:last-child td{border-bottom:0}.maclar-tablo .saat{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;width:70px}.maclar-tablo .mac{font-weight:600}.maclar-tablo .lig{color:var(--soluk);font-size:13px}.maclar-tablo .kanal{white-space:nowrap}.maclar-tablo tr.mac-canli .saat b{color:var(--vurgu);font-size:11px;margin-left:4px}.maclar .soluk{color:var(--soluk);font-size:13px}.maclar-seo,.maclar-sss{margin-top:32px;line-height:1.65;max-width:760px}@media(max-width:640px){.maclar-tablo thead{display:none}.maclar-tablo tr{display:grid;grid-template-columns:60px 1fr;border-bottom:1px solid var(--cizgi);padding:6px 0}.maclar-tablo td{border:0;padding:2px 8px}.maclar-tablo .saat{grid-row:span 3;white-space:normal;width:auto;line-height:1.3}.maclar-tablo tr.mac-canli .saat b{display:block;margin:3px 0 0;font-size:10px;letter-spacing:.3px}.maclar-tablo .kanal{white-space:normal;font-size:14px}}';
+const MACLAR_CSS = '.maclar h1{margin:0 0 6px}.maclar-giris{color:var(--soluk);margin:0 0 10px}.maclar-lig{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px}.maclar-lig a{padding:5px 11px;border:1px solid var(--cizgi);border-radius:999px;font-size:13px;background:var(--kart)}.maclar-lig a.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.maclar-gun{margin:22px 0 8px;font-size:18px}.maclar-tablo{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}.maclar-tablo th{text-align:left;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--soluk);padding:8px 10px;border-bottom:1px solid var(--cizgi)}.maclar-tablo td{padding:10px;border-bottom:1px solid var(--cizgi);vertical-align:top;font-size:15px}.maclar-tablo tr:last-child td{border-bottom:0}.maclar-tablo .saat{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;width:70px}.maclar-tablo .mac{font-weight:600}.maclar-tablo .lig{color:var(--soluk);font-size:13px}.maclar-tablo .kanal{white-space:nowrap}.maclar-tablo tr.mac-canli .saat b{color:var(--vurgu);font-size:11px;margin-left:4px}.maclar-tablo .skor{display:inline-block;min-width:44px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums;background:var(--cizgi);border-radius:6px;padding:0 6px;margin:0 4px}.maclar-tablo tr.mac-canli .skor{background:var(--vurgu);color:#fff}.maclar-tablo .saat b.ms{color:var(--soluk);font-size:11px;margin-left:4px}.maclar-tablo tr.mac-bitti{opacity:.85}.maclar .soluk{color:var(--soluk);font-size:13px}.maclar-seo,.maclar-sss{margin-top:32px;line-height:1.65;max-width:760px}@media(max-width:640px){.maclar-tablo thead{display:none}.maclar-tablo tr{display:grid;grid-template-columns:60px 1fr;border-bottom:1px solid var(--cizgi);padding:6px 0}.maclar-tablo td{border:0;padding:2px 8px}.maclar-tablo .saat{grid-row:span 3;white-space:normal;width:auto;line-height:1.3}.maclar-tablo tr.mac-canli .saat b,.maclar-tablo .saat b.ms{display:block;margin:3px 0 0;font-size:10px;letter-spacing:.3px}.maclar-tablo .kanal{white-space:normal;font-size:14px}}';
 
 maclar_esitle();
