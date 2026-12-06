@@ -28,6 +28,80 @@ function maclar_yukle(): array {
     return is_array($j) ? $j : ['maclar' => [], 'seo' => '', 'sss' => []];
 }
 
+/* ---- Canlı skor (isteğe bağlı) ----
+ * app/skor-anahtar.txt dosyasında API-Football (api-sports.io) anahtarı varsa günün tüm maçları tek istekle çekilir,
+ * maclar/canli.json'da saklanır. Yalnızca maç saatlerinde ve en sık MACLAR_SKOR_SN saniyede bir istek atılır
+ * (ücretsiz plan günde 100 istek). Anahtar yoksa yalnızca program.json'daki elle girilen skorlar gösterilir. */
+const MACLAR_SKOR_SN = 480;
+
+function maclar_ad(string $s): string {
+    $s = mb_strtolower($s, 'UTF-8');
+    $s = strtr($s, ['ı' => 'i', 'i̇' => 'i', 'ş' => 's', 'ç' => 'c', 'ğ' => 'g', 'ü' => 'u', 'ö' => 'o', 'é' => 'e', 'è' => 'e', 'á' => 'a', 'ã' => 'a', 'à' => 'a', 'í' => 'i', 'ó' => 'o', 'ø' => 'o', 'ñ' => 'n', 'ä' => 'a', 'ß' => 'ss']);
+    $s = (string) preg_replace('~[^a-z0-9 ]+~', ' ', $s);
+    $t = array_filter(explode(' ', $s), fn($w) => strlen($w) >= 4 && !in_array($w, ['spor', 'club', 'kulubu', 'futbol', 'real', 'sportif', 'faaliyetler', 'football'], true));
+    return ' ' . implode(' ', $t) . ' ';
+}
+
+function maclar_benzer(string $a, string $b): bool {
+    $b = maclar_ad($b);
+    foreach (explode(' ', trim(maclar_ad($a))) as $w) if ($w !== '' && str_contains($b, ' ' . $w . ' ')) return true;
+    return false;
+}
+
+/** Günün API skorları (anahtar yoksa boş dizi). $bugunBaslar: bugünkü maçların başlama zamanları (unix). */
+function maclar_canli(array $bugunBaslar): array {
+    $anahtarDosya = KOK . '/app/skor-anahtar.txt';
+    if (!is_file($anahtarDosya) || !$bugunBaslar) return [];
+    $cache = KOK . '/maclar/canli.json';
+    $c = json_decode((string) @file_get_contents($cache), true);
+    $c = is_array($c) ? $c : [];
+    $bugun = (new DateTime('now', new DateTimeZone('Europe/Istanbul')))->format('Y-m-d');
+    $simdi = time();
+    $aktif = false;
+    foreach ($bugunBaslar as $b) if ($simdi >= $b - 300 && $simdi <= $b + 9000) { $aktif = true; break; }
+    $eski = ($c['g'] ?? '') !== $bugun;
+    if (($aktif || $eski) && $simdi - (int) ($c['z'] ?? 0) >= MACLAR_SKOR_SN) {
+        $c['z'] = $simdi;
+        @file_put_contents($cache, json_encode($c, JSON_UNESCAPED_UNICODE), LOCK_EX); // aynı anda gelen ziyaretçiler ikinci istek atmasın
+        try {
+            $ch = curl_init('https://v3.football.api-sports.io/fixtures?date=' . $bugun . '&timezone=Europe%2FIstanbul');
+            curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 6,
+                CURLOPT_HTTPHEADER => ['x-apisports-key: ' . trim((string) file_get_contents($anahtarDosya))]]);
+            $j = json_decode((string) curl_exec($ch), true);
+            if (is_array($j['response'] ?? null)) {
+                $l = [];
+                foreach ($j['response'] as $f) {
+                    $l[] = ['ts' => (int) ($f['fixture']['timestamp'] ?? 0), 'ev' => (string) ($f['teams']['home']['name'] ?? ''), 'dep' => (string) ($f['teams']['away']['name'] ?? ''),
+                        'd' => (string) ($f['fixture']['status']['short'] ?? ''), 'dk' => $f['fixture']['status']['elapsed'] ?? null,
+                        'g1' => $f['goals']['home'] ?? null, 'g2' => $f['goals']['away'] ?? null];
+                }
+                $c = ['z' => $simdi, 'g' => $bugun, 'maclar' => $l];
+                @file_put_contents($cache, json_encode($c, JSON_UNESCAPED_UNICODE), LOCK_EX);
+            }
+        } catch (Throwable $x) { depo_hata($x); }
+    }
+    return ($c['g'] ?? '') === $bugun && is_array($c['maclar'] ?? null) ? $c['maclar'] : [];
+}
+
+/** API'den eşleşen maç varsa skor/durum/dakikayı maça yazar. İki takım da tutarsa kesin; tek takım tutuyorsa yalnızca o saatte tek aday varsa kabul edilir. */
+function maclar_skor_uygula(array $m, int $bas, array $canli): array {
+    $en = null; $enP = 0; $tekler = 0;
+    foreach ($canli as $f) {
+        if (abs((int) $f['ts'] - $bas) > 900) continue;
+        $p = (maclar_benzer($m['ev'], $f['ev']) ? 1 : 0) + (maclar_benzer($m['dep'], $f['dep']) ? 1 : 0);
+        if ($p === 1) $tekler++;
+        if ($p > $enP) { $enP = $p; $en = $f; }
+    }
+    if (!$en || ($enP === 1 && $tekler > 1)) return $m;
+    $f = $en; $d = (string) $f['d'];
+    if ($d === 'PST') { $m['durum'] = 'ertelendi'; return $m; }
+    if (in_array($d, ['NS', 'TBD', 'CANC'], true) || $f['g1'] === null) return $m;
+    $m['skor'] = $f['g1'] . '-' . $f['g2'];
+    if (in_array($d, ['FT', 'AET', 'PEN', 'AWD', 'WO'], true)) { $m['durum'] = 'bitti'; unset($m['dk']); }
+    else { $m['durum'] = 'canli'; $m['dk'] = $d === 'HT' ? 'İY' : ($f['dk'] !== null ? $f['dk'] . "'" : ''); }
+    return $m;
+}
+
 /** Gün başlığı: "Bugün · 5 Aralık Cumartesi" */
 function maclar_gun(string $t): string {
     $ay = ['', 'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
@@ -48,17 +122,24 @@ function maclar_html(string $lig = ''): string {
     $simdi = new DateTime('now', $z);
     $gunler = [];
     $ligler = [];
+    $bugunStr = $simdi->format('Y-m-d');
+    $baslar = [];
+    foreach ($j['maclar'] as $m) {
+        if (is_array($m) && ($m['t'] ?? '') === $bugunStr && ($b = DateTime::createFromFormat('Y-m-d H:i', $bugunStr . ' ' . ($m['s'] ?? ''), $z))) $baslar[] = $b->getTimestamp();
+    }
+    $canli = maclar_canli($baslar);
     foreach ($j['maclar'] as $m) {
         if (!is_array($m) || !preg_match('~^\d{4}-\d{2}-\d{2}$~', (string) ($m['t'] ?? '')) || !preg_match('~^\d{2}:\d{2}$~', (string) ($m['s'] ?? ''))) continue;
         $bas = DateTime::createFromFormat('Y-m-d H:i', $m['t'] . ' ' . $m['s'], $z);
         if (!$bas) continue;
+        if ($canli && $m['t'] === $bugunStr) $m = maclar_skor_uygula($m, $bas->getTimestamp(), $canli);
         $skorlu = trim((string) ($m['skor'] ?? '')) !== '';
         // Skoru girilmiş maçlar gün bitene kadar listede kalır; diğerleri başlama + 2 saatte düşer.
         if ($skorlu ? $m['t'] < $simdi->format('Y-m-d') : $bas->getTimestamp() + 7200 < $simdi->getTimestamp()) continue;
         $ligler[(string) $m['lig']] = true;
         if ($lig !== '' && $m['lig'] !== $lig) continue;
         $m['_bitti'] = ($m['durum'] ?? '') === 'bitti';
-        $m['_canli'] = ($m['durum'] ?? '') === 'canli' || (!$m['_bitti'] && $bas->getTimestamp() <= $simdi->getTimestamp() && $bas->getTimestamp() + 7200 >= $simdi->getTimestamp());
+        $m['_canli'] = ($m['durum'] ?? '') === 'canli' || (!$m['_bitti'] && ($m['durum'] ?? '') !== 'ertelendi' && $bas->getTimestamp() <= $simdi->getTimestamp() && $bas->getTimestamp() + 7200 >= $simdi->getTimestamp());
         $gunler[$m['t']][] = $m;
     }
     ksort($gunler);
@@ -79,7 +160,7 @@ function maclar_html(string $lig = ''): string {
             $kanal = trim((string) ($m['kanal'] ?? '')) !== '' ? $e($m['kanal']) : '<span class="soluk">Açıklanmadı</span>';
             $skor = trim((string) ($m['skor'] ?? ''));
             $ortasi = $skor !== '' ? ' <span class="skor">' . $e(str_replace('-', ' – ', $skor)) . '</span> ' : ' – ';
-            $etiket = $m['_bitti'] ? ' <b class="ms">MS</b>' : ($m['_canli'] ? ' <b>CANLI' . (trim((string) ($m['dk'] ?? '')) !== '' ? ' ' . $e($m['dk']) : '') . '</b>' : '');
+            $etiket = ($m['durum'] ?? '') === 'ertelendi' ? ' <b class="ms">ERT.</b>' : ($m['_bitti'] ? ' <b class="ms">MS</b>' : ($m['_canli'] ? ' <b>CANLI' . (trim((string) ($m['dk'] ?? '')) !== '' ? ' ' . $e($m['dk']) : '') . '</b>' : ''));
             $sinif = $m['_canli'] ? ' class="mac-canli"' : ($m['_bitti'] ? ' class="mac-bitti"' : '');
             $h .= '<tr' . $sinif . '><td class="saat">' . $e($m['s']) . $etiket
                 . '</td><td class="mac">' . $e($m['ev']) . $ortasi . $e($m['dep']) . '</td><td class="lig">' . $e($m['lig']) . '</td><td class="kanal">' . $kanal . '</td></tr>';
