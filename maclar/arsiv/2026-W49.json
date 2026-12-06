@@ -1,0 +1,562 @@
+{
+ "hafta": "2026-W49",
+ "guncelleme": "2026-12-06T15:30:00+03:00",
+ "maclar": [
+  {
+   "t": "2026-12-04",
+   "s": "20:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Galatasaray",
+   "dep": "Çaykur Rizespor",
+   "kanal": "beIN SPORTS 1, beIN SPORTS 4K",
+   "skor": "3-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-04",
+   "s": "22:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Bayern Münih",
+   "dep": "Paderborn",
+   "kanal": "S Sport Plus",
+   "skor": "1-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-04",
+   "s": "22:45",
+   "lig": "Fransa Ligue 1",
+   "ev": "Toulouse",
+   "dep": "PSG",
+   "kanal": "beIN SPORTS 2",
+   "skor": "0-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-04",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Bologna",
+   "dep": "Roma",
+   "kanal": "S Sport 2, S Sport Plus",
+   "skor": "1-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-04",
+   "s": "23:00",
+   "lig": "İspanya La Liga",
+   "ev": "Alaves",
+   "dep": "Espanyol",
+   "kanal": "S Sport, S Sport Plus",
+   "skor": "2-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "13:30",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Konyaspor",
+   "dep": "Gaziantep FK",
+   "kanal": "beIN SPORTS 1",
+   "skor": "2-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "15:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Chelsea",
+   "dep": "Liverpool",
+   "kanal": "beIN SPORTS 3",
+   "skor": "3-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "16:00",
+   "lig": "Trendyol 1. Lig",
+   "ev": "Manisa FK",
+   "dep": "Bandırmaspor",
+   "kanal": "TRT Spor, beIN SPORTS Haber"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "16:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Amedspor",
+   "dep": "Alanyaspor",
+   "kanal": "beIN SPORTS 1",
+   "skor": "1-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "16:00",
+   "lig": "İspanya La Liga",
+   "ev": "Racing Santander",
+   "dep": "Deportivo La Coruña",
+   "kanal": "S Sport",
+   "skor": "1-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "17:00",
+   "lig": "İtalya Serie A",
+   "ev": "Monza",
+   "dep": "Como",
+   "kanal": "S Sport 2",
+   "skor": "2-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Augsburg",
+   "dep": "Köln",
+   "kanal": "S Sport Plus",
+   "skor": "2-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Bayer Leverkusen",
+   "dep": "Mönchengladbach",
+   "kanal": "S Sport Plus",
+   "skor": "3-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Freiburg",
+   "dep": "Hoffenheim",
+   "kanal": "S Sport Plus",
+   "skor": "1-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "RB Leipzig",
+   "dep": "Mainz",
+   "kanal": "S Sport Plus",
+   "skor": "1-3",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Union Berlin",
+   "dep": "Hamburg",
+   "kanal": "S Sport Plus",
+   "skor": "1-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Manchester United",
+   "dep": "Coventry City",
+   "kanal": "beIN SPORTS 3",
+   "skor": "3-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Aston Villa",
+   "dep": "Crystal Palace",
+   "kanal": "beIN SPORTS MAX 2",
+   "skor": "3-3",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Bournemouth",
+   "dep": "Hull City",
+   "kanal": "beIN SPORTS 2",
+   "skor": "0-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Leeds United",
+   "dep": "Ipswich Town",
+   "kanal": "beIN CONNECT",
+   "skor": "2-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "18:15",
+   "lig": "İspanya La Liga",
+   "ev": "Rayo Vallecano",
+   "dep": "Levante",
+   "kanal": "S Sport",
+   "skor": "2-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "18:30",
+   "lig": "Hollanda Eredivisie",
+   "ev": "Willem II",
+   "dep": "Feyenoord",
+   "kanal": "S Sport Plus",
+   "skor": "1-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "18:30",
+   "lig": "Portekiz Ligi",
+   "ev": "Nacional",
+   "dep": "Benfica",
+   "kanal": "beIN CONNECT"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "19:00",
+   "lig": "Trendyol 1. Lig",
+   "ev": "İstanbulspor",
+   "dep": "Ümraniyespor",
+   "kanal": "TRT Spor, beIN SPORTS MAX 1"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "19:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Başakşehir",
+   "dep": "Fenerbahçe",
+   "kanal": "beIN SPORTS 1, beIN SPORTS 4K",
+   "skor": "2-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "19:15",
+   "lig": "Fransa Ligue 1",
+   "ev": "Lille",
+   "dep": "Auxerre",
+   "kanal": "beIN SPORTS 4"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "20:00",
+   "lig": "İtalya Serie A",
+   "ev": "Frosinone",
+   "dep": "Inter",
+   "kanal": "S Sport 2",
+   "skor": "4-4",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "20:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Eintracht Frankfurt",
+   "dep": "Werder Bremen",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "20:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Nottingham Forest",
+   "dep": "Brighton",
+   "kanal": "beIN SPORTS 3",
+   "skor": "0-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "20:30",
+   "lig": "İspanya La Liga",
+   "ev": "Villarreal",
+   "dep": "Real Sociedad",
+   "kanal": "S Sport"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "21:00",
+   "lig": "Portekiz Ligi",
+   "ev": "Santa Clara",
+   "dep": "Porto",
+   "kanal": "beIN SPORTS 2"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "22:00",
+   "lig": "Hollanda Eredivisie",
+   "ev": "AZ Alkmaar",
+   "dep": "PSV",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "22:45",
+   "lig": "Fransa Ligue 1",
+   "ev": "Lens",
+   "dep": "Le Havre",
+   "kanal": "beIN CONNECT"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "22:45",
+   "lig": "Fransa Ligue 1",
+   "ev": "Monaco",
+   "dep": "Angers",
+   "kanal": "beIN SPORTS 4"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "22:45",
+   "lig": "Fransa Ligue 1",
+   "ev": "Paris FC",
+   "dep": "Le Mans",
+   "kanal": "beIN SPORTS MAX 1"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "22:45",
+   "lig": "Fransa Ligue 1",
+   "ev": "Strasbourg",
+   "dep": "Lorient",
+   "kanal": "beIN CONNECT"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Napoli",
+   "dep": "Lecce",
+   "kanal": "S Sport 2"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "23:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Brentford",
+   "dep": "Manchester City",
+   "kanal": "beIN SPORTS 3",
+   "skor": "1-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "23:00",
+   "lig": "İspanya La Liga",
+   "ev": "Barcelona",
+   "dep": "Celta Vigo",
+   "kanal": "S Sport",
+   "skor": "4-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-05",
+   "s": "23:30",
+   "lig": "Portekiz Ligi",
+   "ev": "Braga",
+   "dep": "Arouca",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-06",
+   "s": "13:30",
+   "lig": "Trendyol 1. Lig",
+   "ev": "Kayserispor",
+   "dep": "Bodrum FK",
+   "kanal": "beIN SPORTS MAX 1"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "13:30",
+   "lig": "Trendyol 1. Lig",
+   "ev": "Batman Petrolspor",
+   "dep": "Keçiörengücü",
+   "kanal": "beIN SPORTS MAX 2"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "13:30",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Erzurumspor",
+   "dep": "Kocaelispor",
+   "kanal": "beIN SPORTS 2"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "14:30",
+   "lig": "İtalya Serie A",
+   "ev": "Genoa",
+   "dep": "Torino",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "16:00",
+   "lig": "Trendyol 1. Lig",
+   "ev": "Muğlaspor",
+   "dep": "Antalyaspor",
+   "kanal": "beIN SPORTS MAX 1"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "16:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Beşiktaş",
+   "dep": "Samsunspor",
+   "kanal": "beIN SPORTS 1, beIN SPORTS 4K"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "16:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Gençlerbirliği",
+   "dep": "Eyüpspor",
+   "kanal": "beIN SPORTS 2"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "16:00",
+   "lig": "İspanya La Liga",
+   "ev": "Osasuna",
+   "dep": "Elche",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "17:00",
+   "lig": "Fransa Ligue 1",
+   "ev": "Troyes",
+   "dep": "Lyon",
+   "kanal": "beIN CONNECT"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "17:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Newcastle United",
+   "dep": "Sunderland",
+   "kanal": "beIN SPORTS 3"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "17:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Everton",
+   "dep": "Fulham",
+   "kanal": "beIN SPORTS MAX 2"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "17:00",
+   "lig": "İtalya Serie A",
+   "ev": "Lazio",
+   "dep": "Atalanta",
+   "kanal": "S Sport 2, S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Schalke 04",
+   "dep": "Borussia Dortmund",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "18:15",
+   "lig": "İspanya La Liga",
+   "ev": "Athletic Bilbao",
+   "dep": "Real Madrid",
+   "kanal": "S Sport, S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "19:00",
+   "lig": "Trendyol 1. Lig",
+   "ev": "Bursaspor",
+   "dep": "Boluspor",
+   "kanal": "beIN SPORTS 2"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "19:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Trabzonspor",
+   "dep": "Arca Çorum FK",
+   "kanal": "beIN SPORTS 1, beIN SPORTS 4K"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "19:15",
+   "lig": "Fransa Ligue 1",
+   "ev": "Rennes",
+   "dep": "Brest",
+   "kanal": "beIN SPORTS MAX 2"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "19:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Tottenham",
+   "dep": "Arsenal",
+   "kanal": "beIN SPORTS 3"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "20:00",
+   "lig": "İtalya Serie A",
+   "ev": "Juventus",
+   "dep": "Udinese",
+   "kanal": "S Sport 2, S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "20:30",
+   "lig": "İspanya La Liga",
+   "ev": "Getafe",
+   "dep": "Valencia",
+   "kanal": "S Sport, S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "22:45",
+   "lig": "Fransa Ligue 1",
+   "ev": "Marsilya",
+   "dep": "Nice",
+   "kanal": "beIN SPORTS 3"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Milan",
+   "dep": "Parma",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-06",
+   "s": "23:00",
+   "lig": "İspanya La Liga",
+   "ev": "Atletico Madrid",
+   "dep": "Real Betis",
+   "kanal": "S Sport, S Sport Plus"
+  }
+ ]
+}

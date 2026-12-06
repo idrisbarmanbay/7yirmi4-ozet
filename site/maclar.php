@@ -20,7 +20,68 @@ function maclar_esitle(): void {
         $kl = dirname(maclar_dosyasi());
         if (!is_dir($kl)) @mkdir($kl, 0755, true);
         @file_put_contents(maclar_dosyasi(), $ham, LOCK_EX);
+        maclar_arsiv_esitle();
     } catch (Throwable $x) { depo_hata($x); }
+}
+
+/* ---- Haftalık sonuç arşivi ----
+ * GitHub: maclar/arsiv/index.json {"haftalar": {"2026-W49": "sürüm"}} ve maclar/arsiv/2026-W49.json {"maclar": [...]}.
+ * Sunucuda maclar/arsiv/ altında saklanır; MACLAR_ARSIV_YIL yıldan eski haftalar gösterilmez ve silinir. */
+const MACLAR_ARSIV_YIL = 5;
+
+function maclar_arsiv_klasor(): string { return KOK . '/maclar/arsiv'; }
+
+function maclar_arsiv_esitle(): void {
+    $url = 'https://raw.githubusercontent.com/' . OZET_DEPO . '/main/maclar/arsiv/';
+    $g = indir(['i' => $url . 'index.json?t=' . time()]);
+    $uzak = json_decode((string) ($g['i'] ?? ''), true);
+    if (!is_array($uzak['haftalar'] ?? null)) return;
+    $kl = maclar_arsiv_klasor();
+    if (!is_dir($kl)) @mkdir($kl, 0755, true);
+    $yerel = json_decode((string) @file_get_contents($kl . '/index.json'), true);
+    $yerel = is_array($yerel['haftalar'] ?? null) ? $yerel['haftalar'] : [];
+    $sinir = (new DateTime('now', new DateTimeZone('Europe/Istanbul')))->modify('-' . MACLAR_ARSIV_YIL . ' years')->format('o-\WW');
+    $iste = [];
+    foreach ($uzak['haftalar'] as $h => $v) {
+        if (!preg_match('~^\d{4}-W\d{2}$~', (string) $h) || $h < $sinir) continue;
+        if (($yerel[$h] ?? null) !== $v || !is_file("$kl/$h.json")) $iste[$h] = $url . $h . '.json?v=' . rawurlencode((string) $v);
+        if (count($iste) >= 12) break;
+    }
+    if ($iste) {
+        foreach (indir($iste) as $h => $ham) {
+            $j = json_decode((string) $ham, true);
+            if (is_array($j['maclar'] ?? null) && strlen((string) $ham) < 600000) { @file_put_contents("$kl/$h.json", $ham, LOCK_EX); $yerel[$h] = $uzak['haftalar'][$h]; }
+        }
+    }
+    foreach (array_keys($yerel) as $h) if ($h < $sinir || !isset($uzak['haftalar'][$h])) { @unlink("$kl/$h.json"); unset($yerel[$h]); }
+    krsort($yerel);
+    @file_put_contents($kl . '/index.json', json_encode(['haftalar' => $yerel], JSON_UNESCAPED_UNICODE), LOCK_EX);
+}
+
+/** Arşivdeki haftalar, yeniden eskiye. */
+function maclar_haftalar(): array {
+    $j = json_decode((string) @file_get_contents(maclar_arsiv_klasor() . '/index.json'), true);
+    $l = array_keys(is_array($j['haftalar'] ?? null) ? $j['haftalar'] : []);
+    rsort($l);
+    return array_values(array_filter($l, fn($h) => is_file(maclar_arsiv_klasor() . "/$h.json")));
+}
+
+/** "2026-W49" → [Pazartesi, Pazar] DateTime */
+function maclar_hafta_aralik(string $h): ?array {
+    if (!preg_match('~^(\d{4})-W(\d{2})$~', $h, $m)) return null;
+    $z = new DateTimeZone('Europe/Istanbul');
+    $a = (new DateTime('now', $z))->setISODate((int) $m[1], (int) $m[2], 1)->setTime(0, 0);
+    return [$a, (clone $a)->modify('+6 days')];
+}
+
+/** "30 Kasım – 6 Aralık 2026" */
+function maclar_hafta_ad(string $h): string {
+    $r = maclar_hafta_aralik($h);
+    if (!$r) return $h;
+    $ay = ['', 'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+    [$a, $b] = $r;
+    $sol = (int) $a->format('j') . ($a->format('n') !== $b->format('n') ? ' ' . $ay[(int) $a->format('n')] : '') . ($a->format('Y') !== $b->format('Y') ? ' ' . $a->format('Y') : '');
+    return $sol . ' – ' . (int) $b->format('j') . ' ' . $ay[(int) $b->format('n')] . ' ' . $b->format('Y');
 }
 
 function maclar_yukle(): array {
@@ -102,6 +163,52 @@ function maclar_skor_uygula(array $m, int $bas, array $canli): array {
     return $m;
 }
 
+/** Bir haftanın sonuç sayfası. */
+function maclar_arsiv_html(string $hafta, string $lig = ''): string {
+    $e = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8');
+    $hl = maclar_haftalar();
+    $j = in_array($hafta, $hl, true) ? json_decode((string) @file_get_contents(maclar_arsiv_klasor() . "/$hafta.json"), true) : null;
+    $h = '<section class="maclar"><p class="maclar-geri"><a href="?k=maclar">← Maç Saatleri</a></p>';
+    $h .= '<h1>Maç Sonuçları: ' . $e(maclar_hafta_ad($hafta)) . '</h1>';
+    if (!is_array($j['maclar'] ?? null)) return $h . '<p>Bu haftaya ait sonuç bulunamadı.</p></section>';
+    $gunler = []; $ligler = [];
+    foreach ($j['maclar'] as $m) {
+        if (!is_array($m) || !preg_match('~^\d{4}-\d{2}-\d{2}$~', (string) ($m['t'] ?? ''))) continue;
+        $ligler[(string) $m['lig']] = true;
+        if ($lig !== '' && $m['lig'] !== $lig) continue;
+        $gunler[$m['t']][] = $m;
+    }
+    ksort($gunler);
+    $h .= '<p class="maclar-giris">Süper Lig, Avrupa\'nın büyük ligleri ve UEFA kupalarında bu hafta oynanan maçların sonuçları.</p>';
+    $h .= '<nav class="maclar-lig"><a href="?k=maclar&amp;h=' . $e($hafta) . '"' . ($lig === '' ? ' class="secili"' : '') . '>Tümü</a>';
+    foreach (array_keys($ligler) as $l) $h .= '<a href="?k=maclar&amp;h=' . $e($hafta) . '&amp;lig=' . rawurlencode($l) . '"' . ($l === $lig ? ' class="secili"' : '') . '>' . $e($l) . '</a>';
+    $h .= '</nav>';
+    foreach ($gunler as $t => $ms) {
+        usort($ms, fn($a, $b) => [$a['s'] ?? '', $a['lig']] <=> [$b['s'] ?? '', $b['lig']]);
+        $h .= '<h2 class="maclar-gun">' . maclar_gun($t) . '</h2><table class="maclar-tablo"><thead><tr><th>Saat</th><th>Maç</th><th>Lig</th><th>Kanal</th></tr></thead><tbody>';
+        foreach ($ms as $m) {
+            $skor = trim((string) ($m['skor'] ?? ''));
+            $ert = ($m['durum'] ?? '') === 'ertelendi';
+            $orta = $skor !== '' ? ' <span class="skor">' . $e(str_replace('-', ' – ', $skor)) . '</span> ' : ' – ';
+            $etiket = $ert ? ' <b class="ms">ERT.</b>' : ($skor !== '' ? ' <b class="ms">MS</b>' : '');
+            $h .= '<tr class="mac-bitti"><td class="saat">' . $e($m['s'] ?? '') . $etiket . '</td><td class="mac">' . $e($m['ev'] ?? '') . $orta . $e($m['dep'] ?? '')
+                . '</td><td class="lig">' . $e($m['lig']) . '</td><td class="kanal">' . $e($m['kanal'] ?? '') . '</td></tr>';
+        }
+        $h .= '</tbody></table>';
+    }
+    $i = array_search($hafta, $hl, true);
+    $h .= '<nav class="maclar-sayfa">';
+    if ($i !== false && isset($hl[$i + 1])) $h .= '<a href="?k=maclar&amp;h=' . $e($hl[$i + 1]) . '">← ' . $e(maclar_hafta_ad($hl[$i + 1])) . '</a>';
+    if ($i !== false && $i > 0) $h .= '<a href="?k=maclar&amp;h=' . $e($hl[$i - 1]) . '">' . $e(maclar_hafta_ad($hl[$i - 1])) . ' →</a>';
+    $h .= '</nav>';
+    if ($hl) {
+        $h .= '<div class="maclar-arsiv"><h2>Tüm haftalar</h2><nav>';
+        foreach ($hl as $hf) $h .= '<a href="?k=maclar&amp;h=' . $e($hf) . '"' . ($hf === $hafta ? ' class="secili"' : '') . '>' . $e(maclar_hafta_ad($hf)) . '</a>';
+        $h .= '</nav></div>';
+    }
+    return $h . '</section>';
+}
+
 /** Gün başlığı: "Bugün · 5 Aralık Cumartesi" */
 function maclar_gun(string $t): string {
     $ay = ['', 'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
@@ -111,12 +218,13 @@ function maclar_gun(string $t): string {
     if (!$d) return htmlspecialchars($t);
     $bugun = new DateTime('today', $z);
     $fark = (int) $bugun->diff($d)->format('%r%a');
-    $on = $fark === 0 ? 'Bugün · ' : ($fark === 1 ? 'Yarın · ' : '');
+    $on = $fark === 0 ? 'Bugün · ' : ($fark === 1 ? 'Yarın · ' : ($fark === -1 ? 'Dün · ' : ''));
     return $on . (int) $d->format('j') . ' ' . $ay[(int) $d->format('n')] . ' ' . $gun[(int) $d->format('w')];
 }
 
 /** Maç Saatleri sayfasının gövdesi (HTML). $lig verilirse yalnızca o lig. */
-function maclar_html(string $lig = ''): string {
+function maclar_html(string $lig = '', string $hafta = ''): string {
+    if ($hafta !== '') return maclar_arsiv_html($hafta, $lig);
     $j = maclar_yukle();
     $z = new DateTimeZone('Europe/Istanbul');
     $simdi = new DateTime('now', $z);
@@ -168,6 +276,12 @@ function maclar_html(string $lig = ''): string {
         $h .= '</tbody></table>';
     }
     if (!empty($j['guncelleme'])) $h .= '<p class="soluk">Son güncelleme: ' . $e(substr((string) $j['guncelleme'], 0, 16)) . '. Saatler ve kanallar yayıncıların programlarına göre değişebilir.</p>';
+    $hl = maclar_haftalar();
+    if ($hl) {
+        $h .= '<div class="maclar-arsiv"><h2>Geçmiş haftaların maç sonuçları</h2><nav>';
+        foreach ($hl as $hf) $h .= '<a href="?k=maclar&amp;h=' . $e($hf) . '">' . $e(maclar_hafta_ad($hf)) . '</a>';
+        $h .= '</nav></div>';
+    }
     $h .= '<div class="maclar-seo">' . strip_tags((string) ($j['seo'] ?? ''), '<p><h2><h3><ul><ol><li><strong><b><em><i><a><br>') . '</div>';
     $sss = is_array($j['sss'] ?? null) ? $j['sss'] : [];
     if ($sss) {
@@ -183,6 +297,6 @@ function maclar_html(string $lig = ''): string {
     return $h . '</section>';
 }
 
-const MACLAR_CSS = '.maclar h1{margin:0 0 6px}.maclar-giris{color:var(--soluk);margin:0 0 10px}.maclar-lig{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px}.maclar-lig a{padding:5px 11px;border:1px solid var(--cizgi);border-radius:999px;font-size:13px;background:var(--kart)}.maclar-lig a.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.maclar-gun{margin:22px 0 8px;font-size:18px}.maclar-tablo{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}.maclar-tablo th{text-align:left;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--soluk);padding:8px 10px;border-bottom:1px solid var(--cizgi)}.maclar-tablo td{padding:10px;border-bottom:1px solid var(--cizgi);vertical-align:top;font-size:15px}.maclar-tablo tr:last-child td{border-bottom:0}.maclar-tablo .saat{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;width:70px}.maclar-tablo .mac{font-weight:600}.maclar-tablo .lig{color:var(--soluk);font-size:13px}.maclar-tablo .kanal{white-space:nowrap}.maclar-tablo tr.mac-canli .saat b{color:var(--vurgu);font-size:11px;margin-left:4px}.maclar-tablo .skor{display:inline-block;min-width:44px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums;background:var(--cizgi);border-radius:6px;padding:0 6px;margin:0 4px}.maclar-tablo tr.mac-canli .skor{background:var(--vurgu);color:#fff}.maclar-tablo .saat b.ms{color:var(--soluk);font-size:11px;margin-left:4px}.maclar-tablo tr.mac-bitti{opacity:.85}.maclar .soluk{color:var(--soluk);font-size:13px}.maclar-seo,.maclar-sss{margin-top:32px;line-height:1.65;max-width:760px}@media(max-width:640px){.maclar-tablo thead{display:none}.maclar-tablo tr{display:grid;grid-template-columns:60px 1fr;border-bottom:1px solid var(--cizgi);padding:6px 0}.maclar-tablo td{border:0;padding:2px 8px}.maclar-tablo .saat{grid-row:span 3;white-space:normal;width:auto;line-height:1.3}.maclar-tablo tr.mac-canli .saat b,.maclar-tablo .saat b.ms{display:block;margin:3px 0 0;font-size:10px;letter-spacing:.3px}.maclar-tablo .kanal{white-space:normal;font-size:14px}}';
+const MACLAR_CSS = '.maclar-arsiv{margin-top:28px}.maclar-arsiv h2{font-size:18px;margin:0 0 10px}.maclar-arsiv nav{display:flex;flex-wrap:wrap;gap:6px}.maclar-arsiv a{padding:5px 11px;border:1px solid var(--cizgi);border-radius:8px;font-size:13px;background:var(--kart)}.maclar-arsiv a.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.maclar-sayfa{display:flex;justify-content:space-between;gap:10px;margin:18px 0}.maclar-sayfa a{font-weight:600}.maclar-geri{margin:0 0 6px;font-size:14px}.maclar h1{margin:0 0 6px}.maclar-giris{color:var(--soluk);margin:0 0 10px}.maclar-lig{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px}.maclar-lig a{padding:5px 11px;border:1px solid var(--cizgi);border-radius:999px;font-size:13px;background:var(--kart)}.maclar-lig a.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.maclar-gun{margin:22px 0 8px;font-size:18px}.maclar-tablo{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}.maclar-tablo th{text-align:left;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--soluk);padding:8px 10px;border-bottom:1px solid var(--cizgi)}.maclar-tablo td{padding:10px;border-bottom:1px solid var(--cizgi);vertical-align:top;font-size:15px}.maclar-tablo tr:last-child td{border-bottom:0}.maclar-tablo .saat{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;width:70px}.maclar-tablo .mac{font-weight:600}.maclar-tablo .lig{color:var(--soluk);font-size:13px}.maclar-tablo .kanal{white-space:nowrap}.maclar-tablo tr.mac-canli .saat b{color:var(--vurgu);font-size:11px;margin-left:4px}.maclar-tablo .skor{display:inline-block;min-width:44px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums;background:var(--cizgi);border-radius:6px;padding:0 6px;margin:0 4px}.maclar-tablo tr.mac-canli .skor{background:var(--vurgu);color:#fff}.maclar-tablo .saat b.ms{color:var(--soluk);font-size:11px;margin-left:4px}.maclar-tablo tr.mac-bitti{opacity:.85}.maclar .soluk{color:var(--soluk);font-size:13px}.maclar-seo,.maclar-sss{margin-top:32px;line-height:1.65;max-width:760px}@media(max-width:640px){.maclar-tablo thead{display:none}.maclar-tablo tr{display:grid;grid-template-columns:60px 1fr;border-bottom:1px solid var(--cizgi);padding:6px 0}.maclar-tablo td{border:0;padding:2px 8px}.maclar-tablo .saat{grid-row:span 3;white-space:normal;width:auto;line-height:1.3}.maclar-tablo tr.mac-canli .saat b,.maclar-tablo .saat b.ms{display:block;margin:3px 0 0;font-size:10px;letter-spacing:.3px}.maclar-tablo .kanal{white-space:normal;font-size:14px}}';
 
 maclar_esitle();
