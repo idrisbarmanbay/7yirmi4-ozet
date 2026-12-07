@@ -1,6 +1,6 @@
 {
  "hafta": "2026-W49",
- "guncelleme": "2026-12-06T15:30:00+03:00",
+ "guncelleme": "2026-12-07T11:50:00+03:00",
  "maclar": [
   {
    "t": "2026-12-04",
@@ -380,7 +380,9 @@
    "lig": "Trendyol 1. Lig",
    "ev": "Kayserispor",
    "dep": "Bodrum FK",
-   "kanal": "beIN SPORTS MAX 1"
+   "kanal": "beIN SPORTS MAX 1",
+   "skor": "2-4",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -388,7 +390,9 @@
    "lig": "Trendyol 1. Lig",
    "ev": "Batman Petrolspor",
    "dep": "Keçiörengücü",
-   "kanal": "beIN SPORTS MAX 2"
+   "kanal": "beIN SPORTS MAX 2",
+   "skor": "2-0",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -396,7 +400,9 @@
    "lig": "Trendyol Süper Lig",
    "ev": "Erzurumspor",
    "dep": "Kocaelispor",
-   "kanal": "beIN SPORTS 2"
+   "kanal": "beIN SPORTS 2",
+   "skor": "2-2",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -404,7 +410,9 @@
    "lig": "İtalya Serie A",
    "ev": "Genoa",
    "dep": "Torino",
-   "kanal": "S Sport Plus"
+   "kanal": "S Sport Plus",
+   "skor": "2-2",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -412,7 +420,9 @@
    "lig": "Trendyol 1. Lig",
    "ev": "Muğlaspor",
    "dep": "Antalyaspor",
-   "kanal": "beIN SPORTS MAX 1"
+   "kanal": "beIN SPORTS MAX 1",
+   "skor": "1-1",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -420,7 +430,9 @@
    "lig": "Trendyol Süper Lig",
    "ev": "Beşiktaş",
    "dep": "Samsunspor",
-   "kanal": "beIN SPORTS 1, beIN SPORTS 4K"
+   "kanal": "beIN SPORTS 1, beIN SPORTS 4K",
+   "skor": "6-2",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -428,7 +440,9 @@
    "lig": "Trendyol Süper Lig",
    "ev": "Gençlerbirliği",
    "dep": "Eyüpspor",
-   "kanal": "beIN SPORTS 2"
+   "kanal": "beIN SPORTS 2",
+   "skor": "0-0",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -436,7 +450,9 @@
    "lig": "İspanya La Liga",
    "ev": "Osasuna",
    "dep": "Elche",
-   "kanal": "S Sport Plus"
+   "kanal": "S Sport Plus",
+   "skor": "2-0",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -452,7 +468,9 @@
    "lig": "İngiltere Premier Lig",
    "ev": "Newcastle United",
    "dep": "Sunderland",
-   "kanal": "beIN SPORTS 3"
+   "kanal": "beIN SPORTS 3",
+   "skor": "0-1",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -460,7 +478,9 @@
    "lig": "İngiltere Premier Lig",
    "ev": "Everton",
    "dep": "Fulham",
-   "kanal": "beIN SPORTS MAX 2"
+   "kanal": "beIN SPORTS MAX 2",
+   "skor": "2-2",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -468,7 +488,9 @@
    "lig": "İtalya Serie A",
    "ev": "Lazio",
    "dep": "Atalanta",
-   "kanal": "S Sport 2, S Sport Plus"
+   "kanal": "S Sport 2, S Sport Plus",
+   "skor": "2-2",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -476,7 +498,9 @@
    "lig": "Almanya Bundesliga",
    "ev": "Schalke 04",
    "dep": "Borussia Dortmund",
-   "kanal": "S Sport Plus"
+   "kanal": "S Sport Plus",
+   "skor": "0-1",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -484,7 +508,9 @@
    "lig": "İspanya La Liga",
    "ev": "Athletic Bilbao",
    "dep": "Real Madrid",
-   "kanal": "S Sport, S Sport Plus"
+   "kanal": "S Sport, S Sport Plus",
+   "skor": "1-1",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -492,7 +518,9 @@
    "lig": "Trendyol 1. Lig",
    "ev": "Bursaspor",
    "dep": "Boluspor",
-   "kanal": "beIN SPORTS 2"
+   "kanal": "beIN SPORTS 2",
+   "skor": "4-1",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -500,7 +528,9 @@
    "lig": "Trendyol Süper Lig",
    "ev": "Trabzonspor",
    "dep": "Arca Çorum FK",
-   "kanal": "beIN SPORTS 1, beIN SPORTS 4K"
+   "kanal": "beIN SPORTS 1, beIN SPORTS 4K",
+   "skor": "3-0",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -516,7 +546,9 @@
    "lig": "İngiltere Premier Lig",
    "ev": "Tottenham",
    "dep": "Arsenal",
-   "kanal": "beIN SPORTS 3"
+   "kanal": "beIN SPORTS 3",
+   "skor": "1-1",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -524,7 +556,9 @@
    "lig": "İtalya Serie A",
    "ev": "Juventus",
    "dep": "Udinese",
-   "kanal": "S Sport 2, S Sport Plus"
+   "kanal": "S Sport 2, S Sport Plus",
+   "skor": "4-0",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -532,7 +566,9 @@
    "lig": "İspanya La Liga",
    "ev": "Getafe",
    "dep": "Valencia",
-   "kanal": "S Sport, S Sport Plus"
+   "kanal": "S Sport, S Sport Plus",
+   "skor": "0-3",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -548,7 +584,9 @@
    "lig": "İtalya Serie A",
    "ev": "Milan",
    "dep": "Parma",
-   "kanal": "S Sport Plus"
+   "kanal": "S Sport Plus",
+   "skor": "1-0",
+   "durum": "bitti"
   },
   {
    "t": "2026-12-06",
@@ -556,7 +594,9 @@
    "lig": "İspanya La Liga",
    "ev": "Atletico Madrid",
    "dep": "Real Betis",
-   "kanal": "S Sport, S Sport Plus"
+   "kanal": "S Sport, S Sport Plus",
+   "skor": "5-6",
+   "durum": "bitti"
   }
  ]
 }
