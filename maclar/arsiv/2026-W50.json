@@ -1,6 +1,6 @@
 {
  "hafta": "2026-W50",
- "guncelleme": "2026-12-08T11:05:00+03:00",
+ "guncelleme": "2026-12-09T12:50:00+03:00",
  "maclar": [
   {
    "t": "2026-12-07",
@@ -66,6 +66,96 @@
    "ev": "Fiorentina",
    "dep": "Cagliari",
    "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "20:45",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Viking",
+   "dep": "Feyenoord",
+   "kanal": "tabii Spor",
+   "skor": "3-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "20:45",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Villarreal",
+   "dep": "Sabah",
+   "kanal": "tabii Spor",
+   "skor": "4-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "AEK",
+   "dep": "Galatasaray",
+   "kanal": "TRT 1",
+   "skor": "3-3",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Barcelona",
+   "dep": "Manchester City",
+   "kanal": "tabii Spor",
+   "skor": "2-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Bayern Münih",
+   "dep": "Slavia Prag",
+   "kanal": "tabii Spor",
+   "skor": "3-5",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Napoli",
+   "dep": "Club Brugge",
+   "kanal": "tabii Spor",
+   "skor": "2-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Manchester United",
+   "dep": "RB Leipzig",
+   "kanal": "tabii Spor",
+   "skor": "1-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Aston Villa",
+   "dep": "PSG",
+   "kanal": "tabii Spor",
+   "skor": "1-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-08",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Roma",
+   "dep": "Sporting",
+   "kanal": "tabii Spor",
+   "skor": "0-0",
+   "durum": "bitti"
   }
  ]
 }
