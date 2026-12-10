@@ -1,6 +1,6 @@
 {
  "hafta": "2026-W50",
- "guncelleme": "2026-12-09T12:50:00+03:00",
+ "guncelleme": "2026-12-10T11:20:00+03:00",
  "maclar": [
   {
    "t": "2026-12-07",
@@ -155,6 +155,96 @@
    "dep": "Sporting",
    "kanal": "tabii Spor",
    "skor": "0-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "20:45",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Real Betis",
+   "dep": "Como",
+   "kanal": "tabii Spor",
+   "skor": "0-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "20:45",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Slovan Bratislava",
+   "dep": "Shakhtar Donetsk",
+   "kanal": "tabii Spor",
+   "skor": "0-3",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "LASK",
+   "dep": "Fenerbahçe",
+   "kanal": "TRT 1",
+   "skor": "2-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "kanal": "tabii Spor",
+   "skor": "2-4",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Liverpool",
+   "dep": "Porto",
+   "kanal": "tabii Spor",
+   "skor": "1-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Borussia Dortmund",
+   "dep": "Inter",
+   "kanal": "tabii Spor",
+   "skor": "2-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "PSV",
+   "dep": "Atletico Madrid",
+   "kanal": "tabii Spor",
+   "skor": "1-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Stuttgart",
+   "dep": "Lille",
+   "kanal": "tabii Spor",
+   "skor": "0-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-09",
+   "s": "23:00",
+   "lig": "UEFA Şampiyonlar Ligi",
+   "ev": "Lens",
+   "dep": "Bodø/Glimt",
+   "kanal": "tabii Spor",
+   "skor": "4-0",
    "durum": "bitti"
   }
  ]
