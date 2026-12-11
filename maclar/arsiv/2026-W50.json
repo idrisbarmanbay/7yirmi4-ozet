@@ -1,6 +1,6 @@
 {
  "hafta": "2026-W50",
- "guncelleme": "2026-12-10T11:20:00+03:00",
+ "guncelleme": "2026-12-11T13:25:00+03:00",
  "maclar": [
   {
    "t": "2026-12-07",
@@ -245,6 +245,156 @@
    "dep": "Bodø/Glimt",
    "kanal": "tabii Spor",
    "skor": "4-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Anderlecht",
+   "dep": "Hoffenheim",
+   "kanal": "tabii Spor",
+   "skor": "1-4",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Marsilya",
+   "dep": "Celta Vigo",
+   "kanal": "tabii Spor",
+   "skor": "1-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Hapoel Beer Sheva",
+   "dep": "Juventus",
+   "kanal": "tabii Spor",
+   "skor": "1-5",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Jagiellonia",
+   "dep": "Crystal Palace",
+   "kanal": "tabii Spor",
+   "skor": "2-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Omonia",
+   "dep": "Celtic",
+   "kanal": "tabii Spor",
+   "skor": "2-3",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Rennes",
+   "dep": "Dinamo Zagreb",
+   "kanal": "tabii Spor",
+   "skor": "2-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "AZ Alkmaar",
+   "dep": "Sturm Graz",
+   "kanal": "tabii Spor",
+   "skor": "1-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "20:45",
+   "lig": "UEFA Konferans Ligi",
+   "ev": "Trabzonspor",
+   "dep": "Jablonec",
+   "kanal": "TRT 1",
+   "skor": "2-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "23:00",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Bayer Leverkusen",
+   "dep": "Beşiktaş",
+   "kanal": "TRT 1",
+   "skor": "4-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "23:00",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Milan",
+   "dep": "Sunderland",
+   "kanal": "tabii Spor",
+   "skor": "3-0",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "23:00",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Benfica",
+   "dep": "OFI",
+   "kanal": "tabii Spor",
+   "skor": "6-1",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "23:00",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Lyon",
+   "dep": "Union Saint-Gilloise",
+   "kanal": "tabii Spor",
+   "skor": "2-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "23:00",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Real Sociedad",
+   "dep": "Torreense",
+   "kanal": "tabii Spor",
+   "skor": "3-2",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "23:00",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Bournemouth",
+   "dep": "Viktoria Plzen",
+   "kanal": "tabii Spor",
+   "skor": "2-3",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-10",
+   "s": "23:00",
+   "lig": "UEFA Avrupa Ligi",
+   "ev": "Salzburg",
+   "dep": "Sparta Prag",
+   "kanal": "tabii Spor",
+   "skor": "1-0",
    "durum": "bitti"
   }
  ]
