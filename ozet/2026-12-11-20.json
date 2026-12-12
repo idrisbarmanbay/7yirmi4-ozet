@@ -1,0 +1,127 @@
+{
+ "tarih": "2026-12-11",
+ "saat": 20,
+ "yayin": "20:00",
+ "tur": "yz",
+ "baslik": "11 Aralık 2026 Akşam Özeti",
+ "giris": "İsrail'de Gadi Eisenkot hükümeti güvenoyu aldı ve Netanyahu dönemi sona erdi; Trump 'Artık zamanı gelmişti' dedi. Trump, Putin'in yılbaşı ve Ortodoks Noeli için geçici ateşkes önerisini kabul ettiğini açıkladı. Ekimde cari denge 1 milyar 43 milyon dolar fazla verdi. Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partiden istifa etti. Süper Lig'de 15. hafta Çorum'da başladı.",
+ "bolumler": [
+  {
+   "baslik": "Dünya",
+   "haberler": [
+    {
+     "metin": "İsrail'de eski Genelkurmay Başkanı Gadi Eisenkot liderliğindeki koalisyon hükümeti, Knesset'te 58'e karşı 50 oyla güvenoyu aldı; Eisenkot İsrail'in 15. başbakanı oldu ve Netanyahu dönemi sona erdi",
+     "kaynak": "Diken / Bianet",
+     "link": "https://www.diken.com.tr/netanyahu-gitti-eisenkot-15inci-israil-basbakani/"
+    },
+    {
+     "metin": "ABD Başkanı Trump, Axios'a yaptığı değerlendirmede Netanyahu döneminin sona ermesi için 'Artık zamanı gelmişti' dedi ve değişimi İsrail için büyük bir dönüm noktası olarak niteledi",
+     "kaynak": "Karar / AA",
+     "link": "https://www.karar.com/dunya-haberleri/trumptan-netanyahuya-artik-zamani-gelmisti-2089596"
+    },
+    {
+     "metin": "Trump, Putin'in Ukrayna'da yılbaşı ve Ortodoks Noeli dönemi için geçici ateşkes önerisini kabul ettiğini ve tarafların 3.404 kişiyi kapsayabilecek bir esir takasında anlaştığını söyledi; Kremlin öneriyi Putin'in getirdiğini doğruladı, Ukrayna henüz teyit etmedi",
+     "kaynak": "Yeni Ankara",
+     "link": "https://www.yeniankara.com.tr/guncel/11-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-193583"
+    },
+    {
+     "metin": "Çin Devlet Başkanı Şi Cinping, 13-16 Aralık'ta ABD'nin Miami kentinde yapılacak G20 zirvesine katılacak",
+     "kaynak": "Yeni Ankara",
+     "link": "https://www.yeniankara.com.tr/guncel/11-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-193583"
+    },
+    {
+     "metin": "Kanada, tarihinde ilk kez yurt dışı istihbarat servisi kuracağını duyurdu",
+     "kaynak": "Haber Dijital",
+     "link": "https://haberdijital.com.tr/gunun-dunya-gundemi-11-aralik-2026/"
+    }
+   ],
+   "metin": "• İsrail'de eski Genelkurmay Başkanı Gadi Eisenkot liderliğindeki koalisyon hükümeti, Knesset'te 58'e karşı 50 oyla güvenoyu aldı; Eisenkot İsrail'in 15. başbakanı oldu ve Netanyahu dönemi sona erdi (Diken / Bianet)\n\n• ABD Başkanı Trump, Axios'a yaptığı değerlendirmede Netanyahu döneminin sona ermesi için 'Artık zamanı gelmişti' dedi ve değişimi İsrail için büyük bir dönüm noktası olarak niteledi (Karar / AA)\n\n• Trump, Putin'in Ukrayna'da yılbaşı ve Ortodoks Noeli dönemi için geçici ateşkes önerisini kabul ettiğini ve tarafların 3.404 kişiyi kapsayabilecek bir esir takasında anlaştığını söyledi; Kremlin öneriyi Putin'in getirdiğini doğruladı, Ukrayna henüz teyit etmedi (Yeni Ankara)\n\n• Çin Devlet Başkanı Şi Cinping, 13-16 Aralık'ta ABD'nin Miami kentinde yapılacak G20 zirvesine katılacak (Yeni Ankara)\n\n• Kanada, tarihinde ilk kez yurt dışı istihbarat servisi kuracağını duyurdu (Haber Dijital)"
+  },
+  {
+   "baslik": "Ekonomi",
+   "haberler": [
+    {
+     "metin": "TCMB verilerine göre cari işlemler hesabı ekimde 1 milyar 43 milyon dolar fazla verdi; altın ve enerji hariç fazla 8 milyar 151 milyon dolar oldu",
+     "kaynak": "Yeni Ankara",
+     "link": "https://www.yeniankara.com.tr/guncel/11-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-193583"
+    },
+    {
+     "metin": "TÜİK verilerine göre ekimde ticaret satış hacmi yıllık yüzde 4,3 azalırken perakende satış hacmi yüzde 5,6 arttı",
+     "kaynak": "Yeni Ankara",
+     "link": "https://www.yeniankara.com.tr/guncel/11-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-193583"
+    },
+    {
+     "metin": "Enerji Bakanı Bayraktar, Türkiye'nin kamu eliyle yurt dışında kurduğu ilk altın üretim tesisinin Nijer'de açıldığını duyurdu; ilk beş yılda 140 bin ons üretim hedefleniyor",
+     "kaynak": "Yeni Ankara",
+     "link": "https://www.yeniankara.com.tr/guncel/11-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-193583"
+    },
+    {
+     "metin": "BIST 100 endeksi günü yüzde 0,59 düşüşle 10.776 puandan tamamladı",
+     "kaynak": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-12-aralik-2026-3797526"
+    }
+   ],
+   "metin": "• TCMB verilerine göre cari işlemler hesabı ekimde 1 milyar 43 milyon dolar fazla verdi; altın ve enerji hariç fazla 8 milyar 151 milyon dolar oldu (Yeni Ankara)\n\n• TÜİK verilerine göre ekimde ticaret satış hacmi yıllık yüzde 4,3 azalırken perakende satış hacmi yüzde 5,6 arttı (Yeni Ankara)\n\n• Enerji Bakanı Bayraktar, Türkiye'nin kamu eliyle yurt dışında kurduğu ilk altın üretim tesisinin Nijer'de açıldığını duyurdu; ilk beş yılda 140 bin ons üretim hedefleniyor (Yeni Ankara)\n\n• BIST 100 endeksi günü yüzde 0,59 düşüşle 10.776 puandan tamamladı (Bloomberg HT)"
+  },
+  {
+   "baslik": "Gündem ve Siyaset",
+   "haberler": [
+    {
+     "metin": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, ailesine yönelik siyasi saldırıları gerekçe göstererek partiden istifa etti",
+     "kaynak": "Medyascope / Yeni Ankara",
+     "link": "https://medyascope.tv/2026/12/11/11-aralik-2026-gunun-en-onemli-haberleri/"
+    },
+    {
+     "metin": "Mardin Büyükşehir Belediye Eş Başkanı Ahmet Türk, kayyım atanmasından iki yıl sonra belediye binasına dönerek göreve başladı; Esenyurt Belediye Başkanı Ahmet Özer hâlâ 11 kayyım bulunduğunu söyledi",
+     "kaynak": "Medyascope",
+     "link": "https://medyascope.tv/2026/12/11/11-aralik-2026-gunun-en-onemli-haberleri/"
+    },
+    {
+     "metin": "10 Aralık'ta gözaltına alınan Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu adliyeye sevk edildi; gazeteci Onur Öncü'nün evine operasyon düzenlendi, Öncü ifadesinin ardından serbest bırakıldı",
+     "kaynak": "Medyascope",
+     "link": "https://medyascope.tv/2026/12/11/11-aralik-2026-gunun-en-onemli-haberleri/"
+    },
+    {
+     "metin": "TBMM Başkanı Kurtulmuş, Şam'da Suriye Halk Meclisi Başkanı Avvak ile görüştü ve Cumhurbaşkanı Ahmed eş-Şara tarafından kabul edildi",
+     "kaynak": "Yeni Ankara / AA",
+     "link": "https://www.yeniankara.com.tr/guncel/11-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-193583"
+    },
+    {
+     "metin": "Yoğun kar nedeniyle Ankara'da okullar tatil edildi; bazı kamu çalışanlarına idari izin verildi",
+     "kaynak": "Yeni Ankara",
+     "link": "https://www.yeniankara.com.tr/guncel/11-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-193583"
+    }
+   ],
+   "metin": "• Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, ailesine yönelik siyasi saldırıları gerekçe göstererek partiden istifa etti (Medyascope / Yeni Ankara)\n\n• Mardin Büyükşehir Belediye Eş Başkanı Ahmet Türk, kayyım atanmasından iki yıl sonra belediye binasına dönerek göreve başladı; Esenyurt Belediye Başkanı Ahmet Özer hâlâ 11 kayyım bulunduğunu söyledi (Medyascope)\n\n• 10 Aralık'ta gözaltına alınan Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu adliyeye sevk edildi; gazeteci Onur Öncü'nün evine operasyon düzenlendi, Öncü ifadesinin ardından serbest bırakıldı (Medyascope)\n\n• TBMM Başkanı Kurtulmuş, Şam'da Suriye Halk Meclisi Başkanı Avvak ile görüştü ve Cumhurbaşkanı Ahmed eş-Şara tarafından kabul edildi (Yeni Ankara / AA)\n\n• Yoğun kar nedeniyle Ankara'da okullar tatil edildi; bazı kamu çalışanlarına idari izin verildi (Yeni Ankara)"
+  },
+  {
+   "baslik": "Spor",
+   "haberler": [
+    {
+     "metin": "Süper Lig'in 15. haftasında Amedspor, 45+3'te Ramirez'in kırmızı kartıyla 10 kişi kalan Çorum FK'yı deplasmanda 4-0 yendi; goller Çağlar Söyüncü (kk), Orban (2) ve Ballet'den geldi. Amedspor puanını 30'a çıkardı",
+     "kaynak": "beIN SPORTS / Haber7",
+     "link": "https://beinsports.com.tr/haber/arca-corum-fk-amedspor"
+    },
+    {
+     "metin": "Çorum tribünleri yenilginin ardından teknik direktör Burak Yılmaz'ı istifaya çağırdı",
+     "kaynak": "Akşam",
+     "link": "https://www.aksam.com.tr/spor/amedspordan-corum-deplasmaninda-4-gollu-rahat-galibiyet/haber-1721723"
+    }
+   ],
+   "metin": "• Süper Lig'in 15. haftasında Amedspor, 45+3'te Ramirez'in kırmızı kartıyla 10 kişi kalan Çorum FK'yı deplasmanda 4-0 yendi; goller Çağlar Söyüncü (kk), Orban (2) ve Ballet'den geldi. Amedspor puanını 30'a çıkardı (beIN SPORTS / Haber7)\n\n• Çorum tribünleri yenilginin ardından teknik direktör Burak Yılmaz'ı istifaya çağırdı (Akşam)"
+  }
+ ],
+ "kaynaklar": [
+  "AA",
+  "Akşam",
+  "Bianet",
+  "Bloomberg HT",
+  "Diken",
+  "Haber Dijital",
+  "Haber7",
+  "Karar",
+  "Medyascope",
+  "Yeni Ankara",
+  "beIN SPORTS"
+ ]
+}
