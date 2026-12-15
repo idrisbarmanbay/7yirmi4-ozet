@@ -1,0 +1,66 @@
+{
+ "hafta": "2026-W51",
+ "guncelleme": "2026-12-15T16:50:00+03:00",
+ "maclar": [
+  {
+   "t": "2026-12-14",
+   "s": "20:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Gaziantep FK",
+   "dep": "Beşiktaş",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "1-3"
+  },
+  {
+   "t": "2026-12-14",
+   "s": "20:30",
+   "lig": "İtalya Serie A",
+   "ev": "Atalanta",
+   "dep": "Genoa",
+   "kanal": "S Sport Plus",
+   "durum": "bitti",
+   "skor": "3-0"
+  },
+  {
+   "t": "2026-12-14",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Juventus",
+   "dep": "Monza",
+   "kanal": "S Sport Plus",
+   "durum": "bitti",
+   "skor": "1-2"
+  },
+  {
+   "t": "2026-12-14",
+   "s": "23:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Hull City",
+   "dep": "Tottenham",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "2-0"
+  },
+  {
+   "t": "2026-12-14",
+   "s": "23:00",
+   "lig": "İspanya La Liga",
+   "ev": "Espanyol",
+   "dep": "Celta Vigo",
+   "kanal": "S Sport Plus",
+   "durum": "bitti",
+   "skor": "1-1"
+  },
+  {
+   "t": "2026-12-14",
+   "s": "23:15",
+   "lig": "Portekiz Ligi",
+   "ev": "Benfica",
+   "dep": "Braga",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "3-2"
+  }
+ ]
+}
