@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T16:50:00+03:00",
+ "guncelleme": "2026-12-16T11:30:00+03:00",
  "maclar": [
   {
    "t": "2026-12-17",
@@ -42,6 +42,30 @@
    "kanal": "beIN CONNECT, TOD"
   },
   {
+   "t": "2026-12-18",
+   "s": "20:30",
+   "lig": "İtalya Serie A",
+   "ev": "Frosinone",
+   "dep": "Lazio",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-18",
+   "s": "22:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Bayern Münih",
+   "dep": "Werder Bremen",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-18",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Lecce",
+   "dep": "Inter",
+   "kanal": "S Sport Plus"
+  },
+  {
    "t": "2026-12-19",
    "s": "13:30",
    "lig": "Trendyol Süper Lig",
@@ -64,6 +88,46 @@
    "ev": "Başakşehir",
    "dep": "Erzurumspor",
    "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "17:00",
+   "lig": "İtalya Serie A",
+   "ev": "Sassuolo",
+   "dep": "Parma",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Bayer Leverkusen",
+   "dep": "Eintracht Frankfurt",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Augsburg",
+   "dep": "Paderborn",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Mainz",
+   "dep": "Köln",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Elversberg",
+   "dep": "Hamburg",
+   "kanal": "S Sport Plus"
   },
   {
    "t": "2026-12-19",
@@ -99,11 +163,43 @@
   },
   {
    "t": "2026-12-19",
+   "s": "20:00",
+   "lig": "İtalya Serie A",
+   "ev": "Milan",
+   "dep": "Como",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "20:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "RB Leipzig",
+   "dep": "Borussia Dortmund",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-19",
    "s": "20:30",
    "lig": "İngiltere Premier Lig",
    "ev": "Liverpool",
    "dep": "Tottenham",
    "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Roma",
+   "dep": "Juventus",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-19",
+   "s": "23:00",
+   "lig": "İspanya La Liga",
+   "ev": "Barcelona",
+   "dep": "Real Sociedad",
+   "kanal": "S Sport Plus"
   },
   {
    "t": "2026-12-20",
@@ -112,6 +208,14 @@
    "ev": "Gençlerbirliği",
    "dep": "Arca Çorum FK",
    "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "14:30",
+   "lig": "İtalya Serie A",
+   "ev": "Fiorentina",
+   "dep": "Bologna",
+   "kanal": "S Sport Plus"
   },
   {
    "t": "2026-12-20",
@@ -147,6 +251,38 @@
   },
   {
    "t": "2026-12-20",
+   "s": "17:00",
+   "lig": "İtalya Serie A",
+   "ev": "Torino",
+   "dep": "Cagliari",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "17:00",
+   "lig": "İtalya Serie A",
+   "ev": "Venezia",
+   "dep": "Monza",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "17:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Freiburg",
+   "dep": "Stuttgart",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "18:15",
+   "lig": "İspanya La Liga",
+   "ev": "Celta Vigo",
+   "dep": "Atletico Madrid",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
    "s": "19:00",
    "lig": "Trendyol Süper Lig",
    "ev": "Beşiktaş",
@@ -156,10 +292,50 @@
   {
    "t": "2026-12-20",
    "s": "19:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Union Berlin",
+   "dep": "Hoffenheim",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "19:30",
    "lig": "İngiltere Premier Lig",
    "ev": "Arsenal",
    "dep": "Manchester United",
    "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "20:00",
+   "lig": "İtalya Serie A",
+   "ev": "Genoa",
+   "dep": "Udinese",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "21:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Schalke 04",
+   "dep": "Borussia Mönchengladbach",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Atalanta",
+   "dep": "Napoli",
+   "kanal": "S Sport Plus"
+  },
+  {
+   "t": "2026-12-20",
+   "s": "23:00",
+   "lig": "İspanya La Liga",
+   "ev": "Deportivo La Coruña",
+   "dep": "Real Madrid",
+   "kanal": "S Sport Plus"
   },
   {
    "t": "2026-12-21",
