@@ -1,6 +1,6 @@
 {
  "hafta": "2026-W51",
- "guncelleme": "2026-12-15T16:50:00+03:00",
+ "guncelleme": "2026-12-18T18:50:00+03:00",
  "maclar": [
   {
    "t": "2026-12-14",
@@ -61,6 +61,34 @@
    "kanal": "beIN CONNECT, TOD",
    "durum": "bitti",
    "skor": "3-2"
+  },
+  {
+   "t": "2026-12-17",
+   "s": "23:00",
+   "lig": "UEFA Konferans Ligi",
+   "ev": "Kızılyıldız",
+   "dep": "Trabzonspor",
+   "kanal": "TRT 1",
+   "durum": "bitti",
+   "skor": "2-1"
+  },
+  {
+   "t": "2026-12-17",
+   "s": "23:00",
+   "lig": "UEFA Konferans Ligi",
+   "ev": "Panathinaikos",
+   "dep": "Brighton",
+   "kanal": "tabii Spor",
+   "durum": "bitti"
+  },
+  {
+   "t": "2026-12-17",
+   "s": "23:00",
+   "lig": "UEFA Konferans Ligi",
+   "ev": "Ajax",
+   "dep": "Getafe",
+   "kanal": "tabii Spor",
+   "durum": "bitti"
   }
  ]
 }
