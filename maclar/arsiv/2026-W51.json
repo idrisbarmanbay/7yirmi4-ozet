@@ -1,6 +1,6 @@
 {
  "hafta": "2026-W51",
- "guncelleme": "2026-12-18T18:50:00+03:00",
+ "guncelleme": "2026-12-19T14:15:00+03:00",
  "maclar": [
   {
    "t": "2026-12-14",
@@ -89,6 +89,56 @@
    "dep": "Getafe",
    "kanal": "tabii Spor",
    "durum": "bitti"
+  },
+  {
+   "t": "2026-12-18",
+   "s": "20:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Amedspor",
+   "dep": "Göztepe",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "3-0"
+  },
+  {
+   "t": "2026-12-18",
+   "s": "20:00",
+   "lig": "Trendyol Süper Lig",
+   "ev": "Kasımpaşa",
+   "dep": "Fenerbahçe",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "0-0"
+  },
+  {
+   "t": "2026-12-18",
+   "s": "20:30",
+   "lig": "İtalya Serie A",
+   "ev": "Frosinone",
+   "dep": "Lazio",
+   "kanal": "S Sport Plus",
+   "durum": "bitti",
+   "skor": "2-6"
+  },
+  {
+   "t": "2026-12-18",
+   "s": "22:30",
+   "lig": "Almanya Bundesliga",
+   "ev": "Bayern Münih",
+   "dep": "Werder Bremen",
+   "kanal": "S Sport Plus",
+   "durum": "bitti",
+   "skor": "2-0"
+  },
+  {
+   "t": "2026-12-18",
+   "s": "22:45",
+   "lig": "İtalya Serie A",
+   "ev": "Lecce",
+   "dep": "Inter",
+   "kanal": "S Sport Plus",
+   "durum": "bitti",
+   "skor": "1-5"
   }
  ]
 }

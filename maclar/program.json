@@ -1,46 +1,6 @@
 {
- "guncelleme": "2026-12-18T18:50:00+03:00",
+ "guncelleme": "2026-12-19T14:15:00+03:00",
  "maclar": [
-  {
-   "t": "2026-12-18",
-   "s": "20:00",
-   "lig": "Trendyol Süper Lig",
-   "ev": "Amedspor",
-   "dep": "Göztepe",
-   "kanal": "beIN CONNECT, TOD"
-  },
-  {
-   "t": "2026-12-18",
-   "s": "20:00",
-   "lig": "Trendyol Süper Lig",
-   "ev": "Kasımpaşa",
-   "dep": "Fenerbahçe",
-   "kanal": "beIN CONNECT, TOD"
-  },
-  {
-   "t": "2026-12-18",
-   "s": "20:30",
-   "lig": "İtalya Serie A",
-   "ev": "Frosinone",
-   "dep": "Lazio",
-   "kanal": "S Sport Plus"
-  },
-  {
-   "t": "2026-12-18",
-   "s": "22:30",
-   "lig": "Almanya Bundesliga",
-   "ev": "Bayern Münih",
-   "dep": "Werder Bremen",
-   "kanal": "S Sport Plus"
-  },
-  {
-   "t": "2026-12-18",
-   "s": "22:45",
-   "lig": "İtalya Serie A",
-   "ev": "Lecce",
-   "dep": "Inter",
-   "kanal": "S Sport Plus"
-  },
   {
    "t": "2026-12-19",
    "s": "13:30",
@@ -328,6 +288,134 @@
    "ev": "Chelsea",
    "dep": "Aston Villa",
    "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-22",
+   "s": "14:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Konyaspor",
+   "dep": "Ümraniyespor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-22",
+   "s": "16:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Kasımpaşa",
+   "dep": "Malatya Yeşilyurtspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-22",
+   "s": "18:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Adana 01 FK",
+   "dep": "Amedspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-22",
+   "s": "18:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Başakşehir",
+   "dep": "Bursaspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-22",
+   "s": "20:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Fenerbahçe",
+   "dep": "Erzincan FY",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-23",
+   "s": "13:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Bandırmaspor",
+   "dep": "Gençlerbirliği",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-23",
+   "s": "15:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Sivasspor",
+   "dep": "Samsunspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-23",
+   "s": "16:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Erzurumspor",
+   "dep": "Antalyaspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-23",
+   "s": "17:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Fatih Karagümrük",
+   "dep": "Çaykur Rizespor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-23",
+   "s": "19:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Alanyaspor",
+   "dep": "1461 Trabzon FK",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-23",
+   "s": "20:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Galatasaray",
+   "dep": "Muşspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-24",
+   "s": "13:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Gaziantep FK",
+   "dep": "Balıkesirspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-24",
+   "s": "15:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Keçiörengücü",
+   "dep": "Kocaelispor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-24",
+   "s": "17:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Göztepe",
+   "dep": "Arca Çorum FK",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-24",
+   "s": "19:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Trabzonspor",
+   "dep": "Sebatspor",
+   "kanal": ""
+  },
+  {
+   "t": "2026-12-24",
+   "s": "20:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Beşiktaş",
+   "dep": "Eskişehirspor",
+   "kanal": ""
   },
   {
    "t": "2026-12-26",
