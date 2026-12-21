@@ -1,14 +1,6 @@
 {
- "guncelleme": "2026-12-21T09:45:00+03:00",
+ "guncelleme": "2026-12-21T23:45:00+03:00",
  "maclar": [
-  {
-   "t": "2026-12-21",
-   "s": "20:00",
-   "lig": "Trendyol Süper Lig",
-   "ev": "Trabzonspor",
-   "dep": "Kocaelispor",
-   "kanal": "beIN CONNECT, TOD"
-  },
   {
    "t": "2026-12-21",
    "s": "23:00",
@@ -223,6 +215,70 @@
    "lig": "İngiltere Premier Lig",
    "ev": "Crystal Palace",
    "dep": "Arsenal",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-29",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Hull City",
+   "dep": "Leeds United",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-29",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Tottenham",
+   "dep": "Brighton",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-29",
+   "s": "23:15",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Everton",
+   "dep": "Manchester City",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-30",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Coventry City",
+   "dep": "Brentford",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-30",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Crystal Palace",
+   "dep": "Bournemouth",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-30",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Fulham",
+   "dep": "Arsenal",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-30",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Newcastle United",
+   "dep": "Nottingham Forest",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2026-12-30",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Manchester United",
+   "dep": "Sunderland",
    "kanal": "beIN CONNECT, TOD"
   }
  ],
