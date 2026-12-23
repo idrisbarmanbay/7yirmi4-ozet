@@ -10,7 +10,107 @@
    "kanal": "beIN CONNECT, TOD",
    "durum": "bitti",
    "skor": "0-1"
+  },
+  {
+   "t": "2026-12-21",
+   "s": "23:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Chelsea",
+   "dep": "Aston Villa",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "0-2"
+  },
+  {
+   "t": "2026-12-22",
+   "s": "14:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Konyaspor",
+   "dep": "Ümraniyespor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "2-1"
+  },
+  {
+   "t": "2026-12-22",
+   "s": "16:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Kasımpaşa",
+   "dep": "Malatya Yeşilyurtspor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "5-3"
+  },
+  {
+   "t": "2026-12-22",
+   "s": "18:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Adana 01 FK",
+   "dep": "Amedspor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "1-3"
+  },
+  {
+   "t": "2026-12-22",
+   "s": "18:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Başakşehir",
+   "dep": "Bursaspor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "2-0"
+  },
+  {
+   "t": "2026-12-22",
+   "s": "20:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Fenerbahçe",
+   "dep": "Erzincan FY",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "6-1"
+  },
+  {
+   "t": "2026-12-23",
+   "s": "13:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Bandırmaspor",
+   "dep": "Gençlerbirliği",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "0-2"
+  },
+  {
+   "t": "2026-12-23",
+   "s": "15:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Sivasspor",
+   "dep": "Samsunspor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "0-2"
+  },
+  {
+   "t": "2026-12-23",
+   "s": "16:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Erzurumspor",
+   "dep": "Antalyaspor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "3-0"
+  },
+  {
+   "t": "2026-12-23",
+   "s": "17:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Fatih Karagümrük",
+   "dep": "Çaykur Rizespor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "0-1"
   }
  ],
- "guncelleme": "2026-12-21T23:45:00+03:00"
+ "guncelleme": "2026-12-23T18:30:00+03:00"
 }
