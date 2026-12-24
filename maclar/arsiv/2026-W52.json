@@ -110,7 +110,27 @@
    "kanal": "",
    "durum": "bitti",
    "skor": "0-1"
+  },
+  {
+   "t": "2026-12-23",
+   "s": "19:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Alanyaspor",
+   "dep": "1461 Trabzon FK",
+   "kanal": "",
+   "durum": "bitti",
+   "skor": "3-2"
+  },
+  {
+   "t": "2026-12-23",
+   "s": "20:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Galatasaray",
+   "dep": "Muşspor",
+   "kanal": "ATV",
+   "durum": "bitti",
+   "skor": "7-0"
   }
  ],
- "guncelleme": "2026-12-23T18:30:00+03:00"
+ "guncelleme": "2026-12-24T12:00:00+03:00"
 }
