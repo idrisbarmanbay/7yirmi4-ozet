@@ -107,6 +107,9 @@ footer a{color:var(--vurgu);font-weight:600}
   .cng div.h{background:var(--kart);border:1.5px solid var(--yazi);cursor:pointer}
   .cng div.h.aktif{background:rgba(212,18,30,.12)} .cng div.h.sec{background:rgba(212,18,30,.32)}
   .cng div.h.yanlis{color:var(--vurgu)} .cng div.h.acik{color:var(--yesil)}
+  .cng div.h.yesilK{background:#1f8a4c;border-color:#1f8a4c;color:#fff} .cng div.h.kirmiziK{background:#d4121e;border-color:#d4121e;color:#fff}
+  .cng div.h.yesilK sup,.cng div.h.kirmiziK sup{color:rgba(255,255,255,.85)}
+  .cng div.h.sec{outline:3px solid var(--yazi);outline-offset:-3px}
   .cng div sup{position:absolute;top:1px;left:3px;font-size:clamp(8px,2.2vw,11px);font-weight:700;color:var(--soluk)}
   .ipuclari{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:14px}
   .ipuclari h3{font-size:14px;margin:0 0 4px;text-transform:uppercase;color:var(--soluk)} .ipuclari ol{margin:0;padding-left:0;list-style:none}
@@ -153,7 +156,7 @@ footer a{color:var(--vurgu);font-weight:600}
   <h2>Mini bulmaca (çengel bulmaca) online</h2>
   <p>Gazetelerin vazgeçilmezi çengel bulmacanın kısa ve hızlı sürümü. Her bulmaca, 391 kelimelik ipucu havuzundan yeniden oluşturulur; genel kültür, spor, coğrafya, bilim ve günlük hayattan sorular gelir. Birkaç dakikada çözülür, sınırsızdır.</p>
   <h2>Nasıl oynanır?</h2>
-  <ol><li>Bir kareye dokun; üstteki siyah kutuda o kelimenin ipucu görünür. Aynı kareye tekrar dokunmak yönü (soldan sağa / yukarıdan aşağı) değiştirir.</li><li>Ekrandaki Türkçe Q klavyeyle ya da bilgisayar klavyesiyle harfleri yaz.</li><li>"Kontrol et" yanlış harfleri kırmızı gösterir; "Harf aç" ve "Kelimeyi aç" ipucu verir.</li><li>Tüm kareler doğru dolduğunda bulmaca çözülür.</li></ol>
+  <ol><li>Bir kelimenin tüm harflerini doldurduğunda kelime doğruysa yeşile, yanlışsa kırmızıya döner.</li><li>Bir kareye dokun; üstteki siyah kutuda o kelimenin ipucu görünür. Aynı kareye tekrar dokunmak yönü (soldan sağa / yukarıdan aşağı) değiştirir.</li><li>Ekrandaki Türkçe Q klavyeyle ya da bilgisayar klavyesiyle harfleri yaz.</li><li>"Kontrol et" yanlış harfleri kırmızı gösterir; "Harf aç" ve "Kelimeyi aç" ipucu verir.</li><li>Tüm kareler doğru dolduğunda bulmaca çözülür.</li></ol>
   <h2>Çengel bulmaca ipuçları</h2>
   <ul><li>Önce emin olduğun kısa kelimelerle başla; kesişen harfler uzun kelimeleri kolaylaştırır.</li><li>İpucundaki harf sayısına dikkat et.</li><li>Rekor süre için ipucu kullanmadan çözmen gerekir.</li></ul>
   <h2>Sık sorulan sorular</h2>
@@ -267,8 +270,11 @@ function skorYaz(){ $("s1").textContent=sureYaz(sure); $("s2").textContent=ist.c
 function ciz(){
   const ak=aktifKelime(); if(ak) yon=ak.dy?"d":"y"; const akH=ak?hucreler(ak).map(h=>key(...h)):[];
   $("cng").style.gridTemplateColumns=`repeat(${C},1fr)`; $("cng").style.width=`min(100%,${Math.max(C*44,240)}px)`;
+  const yes=new Set(), kir=new Set();
+  yerler.forEach(y=>{ const hs=hucreler(y).map(x=>key(...x)); if(!hs.every(k=>giris[k])) return; const ok=hs.every(k=>giris[k]===izgara[k]); hs.forEach(k=>(ok?yes:kir).add(k)); });
   let h=""; for(let r=0;r<R;r++) for(let c=0;c<C;c++){ const k=key(r,c); if(!izgara[k]){ h+="<div></div>"; continue; }
     const kl=["h"]; if(akH.includes(k)) kl.push("aktif"); if(secili&&secili[0]===r&&secili[1]===c) kl.push("sec"); if(acilan.has(k)) kl.push("acik"); if(giris[k+"_y"]) kl.push("yanlis");
+    if(kir.has(k)&&!(yes.has(k)&&giris[k]===izgara[k])) kl.push("kirmiziK"); else if(yes.has(k)) kl.push("yesilK");
     h+=`<div class="${kl.join(" ")}" data-k="${k}">${BAS[k]?`<sup>${BAS[k]}</sup>`:""}${giris[k]||""}</div>`; }
   $("cng").innerHTML=h; $("cng").querySelectorAll(".h").forEach(d=>d.onclick=()=>{ const [r,c]=d.dataset.k.split(",").map(Number); if(secili&&secili[0]===r&&secili[1]===c) yon=yon==="y"?"d":"y"; secili=[r,c]; const a=aktifKelime(); if(a&&(a.dy?"d":"y")!==yon){ const b=yerler.find(y=>y!==a&&hucreler(y).some(x=>x[0]===r&&x[1]===c)); if(!b) yon=a.dy?"d":"y"; } ciz(); });
   const li=(dy)=>yerler.filter(y=>y.dy===dy).sort((a,b)=>a.no-b.no).map(y=>`<li data-n="${y.no}" data-d="${dy?1:0}" class="${y===ak?"aktif":""} ${hucreler(y).every(x=>giris[key(...x)]===izgara[key(...x)])?"tamam":""}"><b>${y.no}.</b> ${y.i} (${y.w.length})</li>`).join("");
