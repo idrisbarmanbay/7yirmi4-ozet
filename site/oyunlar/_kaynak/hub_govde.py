@@ -13,7 +13,8 @@ SIRA = sum([g[3] for g in GRUP], [])
 assert sorted(SIRA) == sorted(AD), set(AD) ^ set(SIRA)
 def kartH(s):
     n, d = AD[s]
-    return ('<a class="oy" href="/oyunlar/' + s + '/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    ek = {"kelime-bulmaca":"wordle","2048-oyunu":"sayi birlestirme","mayin-tarlasi":"minesweeper","hafiza-oyunu":"eslestirme memory kart","bir-kelime-bir-islem":"islem sayi","mini-bulmaca":"cengel","futbolcu-tahmin":"futbol galatasaray fenerbahce besiktas trabzonspor","bayrak-baskent":"ulke cografya","plaka-il-bulmaca":"il sehir cografya","atasozu-deyim":"atasozleri deyimler","es-zit-anlamli":"esanlamli zitanlamli","haftanin-haber-quizi":"haber gundem","manset-tamamla":"haber gundem","genel-kultur-yarismasi":"quiz bilgi","bu-kim":"unlu","sudoku":"rakam"}.get(s, "")
+    return ('<a class="oy" data-ara="' + html.escape(n + " " + d + " " + ek + " " + s.replace("-", " ")) + '" href="/oyunlar/' + s + '/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
             + ikon[s] + '</svg></div><div class="yazi"><h3>' + html.escape(n) + '</h3><p>' + html.escape(d) + '</p><span>Hemen oyna</span></div></a>')
 bolumler = "".join('<section class="grup" id="%s"><h2>%s</h2><p class="gacik">%s</p><div class="liste">%s</div></section>' % (k, b, a, "".join(kartH(x) for x in l)) for k, b, a, l in GRUP)
 cipler = "".join('<a href="#%s">%s</a>' % (k, b) for k, b, _, _ in GRUP)
@@ -28,6 +29,7 @@ sss = [("7yirmi4 oyunları ücretsiz mi?", "Evet. Tüm oyunlar tamamen ücretsiz
  ("Çocuklar oynayabilir mi?", "Evet. Hafıza Kartları, 2048, Kelime Avı, Adam Asmaca ve Eş ve Zıt Anlamlı Kelimeler gibi oyunlar her yaşa uygundur.")]
 ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "7yirmi4 Oyunlar – Ücretsiz Online Oyunlar", "url": "https://7yirmi4.com/oyunlar/", "inLanguage": "tr",
       "description": f"{toplam} ücretsiz online kelime, zeka ve bilgi oyunu.", "isPartOf": {"@type": "WebSite", "name": "7yirmi4", "url": "https://7yirmi4.com/"},
+      "potentialAction": {"@type": "SearchAction", "target": "https://7yirmi4.com/oyunlar/?ara={search_term_string}", "query-input": "required name=search_term_string"},
       "mainEntity": {"@type": "ItemList", "numberOfItems": toplam, "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"https://7yirmi4.com/oyunlar/{x}/", "name": AD[x][0]} for i, x in enumerate(SIRA)]}}
 ldb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "7yirmi4", "item": "https://7yirmi4.com/"}, {"@type": "ListItem", "position": 2, "name": "Oyunlar", "item": "https://7yirmi4.com/oyunlar/"}]}
 ldf = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in sss]}
@@ -47,6 +49,7 @@ s = f"""<!DOCTYPE html>
 <style>{CSS_TABAN}
 .hub{{max-width:1120px;margin:0 auto;padding:18px 16px 40px}}
 .hub h1{{font-size:30px;margin:0 0 4px;letter-spacing:-.5px}}.hub .giris{{color:var(--soluk);margin:0 0 12px;max-width:760px}}
+.arama{{position:relative;max-width:520px;margin:0 0 12px}}.arama input{{width:100%;font-size:16px;padding:12px 96px 12px 42px;border:2px solid var(--cizgi);border-radius:999px;background:var(--kart) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%23636875' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m13 13 4 4'/%3E%3C/svg%3E") no-repeat 16px center;color:var(--yazi)}}.arama input:focus{{outline:none;border-color:var(--vurgu)}}.arama span{{position:absolute;right:46px;pointer-events:none;top:50%;transform:translateY(-50%);font-size:13px;color:var(--soluk)}}
 .cip{{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}}.cip a{{padding:7px 14px;border:1px solid var(--cizgi);background:var(--kart);border-radius:999px;font-weight:700;font-size:14px}}.cip a:hover{{border-color:var(--vurgu);color:var(--vurgu)}}
 .grup{{margin:0 0 30px;scroll-margin-top:10px}}.grup>h2{{font-size:23px;margin:0 0 2px}}.gacik{{color:var(--soluk);margin:0 0 12px;font-size:15px}}
 .liste{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}}
@@ -63,7 +66,9 @@ s = f"""<!DOCTYPE html>
   <p style="font-size:13px;color:var(--soluk);margin:0 0 6px"><a href="/">7yirmi4</a> › Oyunlar</p>
   <h1>Ücretsiz Online Oyunlar</h1>
   <p class="giris">{toplam} ücretsiz, üyeliksiz ve sınırsız oyun: kelime oyunları, zeka oyunları, bilgi yarışmaları ve gündem oyunları. Hepsi tarayıcıda açılır; telefon, tablet ve bilgisayarda oynanır.</p>
+  <div class="arama"><input id="oyunAra" type="search" placeholder="Oyun ara… (ör. sudoku, kelime, futbol)" aria-label="Oyun ara" autocomplete="off"><span id="araSonuc"></span></div>
   <div class="cip">{cipler}</div>
+  <p id="sonucYok" hidden style="color:var(--soluk);font-weight:600">Aradığın oyun bulunamadı. Başka bir kelime dene.</p>
   {bolumler}
   <article class="metin">
     <h2>7yirmi4 Oyunlar: indirmeden, üye olmadan oyna</h2>
@@ -83,5 +88,17 @@ s = f"""<!DOCTYPE html>
   </article>
 </main>
 <footer><div class="sar">© 7yirmi4 · <a href="/">Ana sayfa</a> · <a href="/?k=ozet">Günün Özeti</a> · <a href="/?k=analiz">Analiz</a> · <a href="/?k=maclar">Maç Saatleri</a></div></footer>
+<script>
+(function(){{ const g=document.getElementById("oyunAra"), say=document.getElementById("araSonuc"), yok=document.getElementById("sonucYok"), cip=document.querySelector(".cip");
+  const norm=t=>t.toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
+  const kartlar=[...document.querySelectorAll("a.oy")].map(a=>[a,norm(a.dataset.ara)]);
+  function filtre(){{ const q=norm(g.value.trim()); let n=0;
+    kartlar.forEach(([a,t])=>{{ const ok=!q||q.split(/\s+/).every(w=>t.includes(w)); a.style.display=ok?"":"none"; if(ok) n++; }});
+    document.querySelectorAll(".grup").forEach(s=>{{ s.style.display=[...s.querySelectorAll("a.oy")].some(a=>a.style.display!=="none")?"":"none"; }});
+    say.textContent=q?n+" oyun":""; yok.hidden=n>0; cip.style.display=q?"none":""; }}
+  g.addEventListener("input",filtre);
+  const p=new URLSearchParams(location.search).get("ara"); if(p){{ g.value=p; filtre(); }}
+}})();
+</script>
 <script type="application/ld+json">{LDJ}</script>
 </body></html>"""
