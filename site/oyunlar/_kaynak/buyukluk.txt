@@ -1,0 +1,88 @@
+# kategori|ad|değer|birim
+Yüzölçümü|Rusya|17098246|km²
+Yüzölçümü|Kanada|9984670|km²
+Yüzölçümü|ABD|9833517|km²
+Yüzölçümü|Çin|9596961|km²
+Yüzölçümü|Brezilya|8515767|km²
+Yüzölçümü|Avustralya|7692024|km²
+Yüzölçümü|Hindistan|3287263|km²
+Yüzölçümü|Arjantin|2780400|km²
+Yüzölçümü|Kazakistan|2724900|km²
+Yüzölçümü|Cezayir|2381741|km²
+Yüzölçümü|Suudi Arabistan|2149690|km²
+Yüzölçümü|Meksika|1964375|km²
+Yüzölçümü|Endonezya|1904569|km²
+Yüzölçümü|Libya|1759540|km²
+Yüzölçümü|İran|1648195|km²
+Yüzölçümü|Moğolistan|1564110|km²
+Yüzölçümü|Peru|1285216|km²
+Yüzölçümü|Mısır|1002450|km²
+Yüzölçümü|Nijerya|923768|km²
+Yüzölçümü|Pakistan|881913|km²
+Yüzölçümü|Türkiye|783562|km²
+Yüzölçümü|Şili|756102|km²
+Yüzölçümü|Ukrayna|603550|km²
+Yüzölçümü|Kenya|580367|km²
+Yüzölçümü|Tayland|513120|km²
+Yüzölçümü|İspanya|505990|km²
+Yüzölçümü|İsveç|450295|km²
+Yüzölçümü|Japonya|377975|km²
+Yüzölçümü|Almanya|357022|km²
+Yüzölçümü|Norveç|323802|km²
+Yüzölçümü|Polonya|312696|km²
+Yüzölçümü|İtalya|301340|km²
+Yüzölçümü|Birleşik Krallık|242495|km²
+Yüzölçümü|Romanya|238397|km²
+Yüzölçümü|Yunanistan|131957|km²
+Yüzölçümü|Bulgaristan|110879|km²
+Yüzölçümü|Portekiz|92212|km²
+Yüzölçümü|Azerbaycan|86600|km²
+Yüzölçümü|Avusturya|83871|km²
+Yüzölçümü|Gürcistan|69700|km²
+Yüzölçümü|Hollanda|41850|km²
+Yüzölçümü|İsviçre|41285|km²
+Yüzölçümü|Belçika|30528|km²
+Yüzölçümü|Kıbrıs Adası|9251|km²
+Yükseklik|Everest Dağı|8849|m
+Yükseklik|K2 Dağı|8611|m
+Yükseklik|Aconcagua Dağı|6961|m
+Yükseklik|Denali Dağı|6190|m
+Yükseklik|Kilimanjaro Dağı|5895|m
+Yükseklik|Elbruz Dağı|5642|m
+Yükseklik|Ağrı Dağı|5137|m
+Yükseklik|Mont Blanc|4806|m
+Yükseklik|Matterhorn|4478|m
+Yükseklik|Cilo Dağı (Uludoruk)|4135|m
+Yükseklik|Süphan Dağı|4058|m
+Yükseklik|Kaçkar Dağı|3937|m
+Yükseklik|Erciyes Dağı|3917|m
+Yükseklik|Fuji Dağı|3776|m
+Yükseklik|Hasan Dağı|3268|m
+Yükseklik|Olimpos Dağı (Yunanistan)|2917|m
+Yükseklik|Uludağ|2543|m
+Yükseklik|Burç Halife|828|m
+Yükseklik|Shanghai Kulesi|632|m
+Yükseklik|One World Trade Center|541|m
+Yükseklik|Petronas Kuleleri|452|m
+Yükseklik|Empire State Binası|443|m
+Yükseklik|Çamlıca Kulesi|369|m
+Yükseklik|Eyfel Kulesi|330|m
+Uzunluk|Nil Nehri|6650|km
+Uzunluk|Amazon Nehri|6400|km
+Uzunluk|Yangtze Nehri|6300|km
+Uzunluk|Volga Nehri|3530|km
+Uzunluk|Tuna Nehri|2850|km
+Uzunluk|Fırat Nehri|2800|km
+Uzunluk|Ganj Nehri|2525|km
+Uzunluk|Dicle Nehri|1900|km
+Uzunluk|Kızılırmak|1355|km
+Uzunluk|Ren Nehri|1233|km
+Uzunluk|Sakarya Nehri|824|km
+Uzunluk|Sen Nehri|777|km
+Uzunluk|Seyhan Nehri|560|km
+Uzunluk|Yeşilırmak|519|km
+Uzunluk|Ceyhan Nehri|509|km
+Uzunluk|Thames Nehri|346|km
+Uzunluk|Çin Seddi (ana hat)|6259|km
+Uzunluk|İstanbul Boğazı|31|km
+Uzunluk|Çanakkale Boğazı|61|km

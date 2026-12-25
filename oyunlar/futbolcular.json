@@ -1,0 +1,1164 @@
+{
+"guncelleme": "2026-12-25",
+"kaynak": "UEFA.com kadro sayfaları",
+"guncel": [
+{
+"a": "Uğurcan Çakır",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Kaleci",
+"y": 30,
+"f": 1
+},
+{
+"a": "Günay Güvenç",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Kaleci",
+"y": 35,
+"f": 19
+},
+{
+"a": "Jankat Yılmaz",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Kaleci",
+"y": 22,
+"f": 24
+},
+{
+"a": "Enes Büyük",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Kaleci",
+"y": 20,
+"f": 70
+},
+{
+"a": "El Chadaille Bitshiabu",
+"m": "Fransa",
+"t": "Galatasaray",
+"p": "Defans",
+"y": 21,
+"f": 3
+},
+{
+"a": "Ismail Jakobs",
+"m": "Senegal",
+"t": "Galatasaray",
+"p": "Defans",
+"y": 27,
+"f": 4
+},
+{
+"a": "Davinson Sánchez",
+"m": "Kolombiya",
+"t": "Galatasaray",
+"p": "Defans",
+"y": 30,
+"f": 6
+},
+{
+"a": "Roland Sallai",
+"m": "Macaristan",
+"t": "Galatasaray",
+"p": "Defans",
+"y": 29,
+"f": 7
+},
+{
+"a": "Eren Elmalı",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Defans",
+"y": 26,
+"f": 17
+},
+{
+"a": "Abdülkerim Bardakcı",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Defans",
+"y": 32,
+"f": 42
+},
+{
+"a": "Wilfried Singo",
+"m": "Fildişi Sahili",
+"t": "Galatasaray",
+"p": "Defans",
+"y": 26,
+"f": 90
+},
+{
+"a": "Gabriel Sara",
+"m": "Brezilya",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 27,
+"f": 8
+},
+{
+"a": "Lesley Ugochukwu",
+"m": "Fransa",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 22,
+"f": 18
+},
+{
+"a": "İlkay Gündoğan",
+"m": "Almanya",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 36,
+"f": 20
+},
+{
+"a": "Lucas Torreira",
+"m": "Uruguay",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 30,
+"f": 34
+},
+{
+"a": "Berat Luş",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 19,
+"f": 73
+},
+{
+"a": "Renato Nhaga",
+"m": "Gine-Bissau",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 19,
+"f": 74
+},
+{
+"a": "Aleksei Batrakov",
+"m": "Rusya",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 21,
+"f": 83
+},
+{
+"a": "Mario Lemina",
+"m": "Gabon",
+"t": "Galatasaray",
+"p": "Orta saha",
+"y": 33,
+"f": 99
+},
+{
+"a": "Leroy Sané",
+"m": "Almanya",
+"t": "Galatasaray",
+"p": "Forvet",
+"y": 30,
+"f": 10
+},
+{
+"a": "Yunus Akgün",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Forvet",
+"y": 26,
+"f": 11
+},
+{
+"a": "Deniz Gül",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Forvet",
+"y": 22,
+"f": 21
+},
+{
+"a": "Rafael Leão",
+"m": "Portekiz",
+"t": "Galatasaray",
+"p": "Forvet",
+"y": 27,
+"f": 27
+},
+{
+"a": "Victor Osimhen",
+"m": "Nijerya",
+"t": "Galatasaray",
+"p": "Forvet",
+"y": 27,
+"f": 45
+},
+{
+"a": "Barış Alper Yılmaz",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Forvet",
+"y": 26,
+"f": 53
+},
+{
+"a": "Tarık Çetin",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Kaleci",
+"y": 29,
+"f": 13
+},
+{
+"a": "Ederson",
+"m": "Brezilya",
+"t": "Fenerbahçe",
+"p": "Kaleci",
+"y": 33,
+"f": 31
+},
+{
+"a": "Mert Günok",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Kaleci",
+"y": 37,
+"f": 34
+},
+{
+"a": "Archie Brown",
+"m": "İngiltere",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 24,
+"f": 3
+},
+{
+"a": "Yiğit Efe Demir",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 22,
+"f": 14
+},
+{
+"a": "Nathan Aké",
+"m": "Hollanda",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 31,
+"f": 15
+},
+{
+"a": "Mert Müldür",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 27,
+"f": 18
+},
+{
+"a": "Kojo Peprah Oppong",
+"m": "Gana",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 22,
+"f": 21
+},
+{
+"a": "Nélson Semedo",
+"m": "Portekiz",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 33,
+"f": 27
+},
+{
+"a": "Milan Škriniar",
+"m": "Slovakya",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 31,
+"f": 37
+},
+{
+"a": "Ognjen Mimović",
+"m": "Sırbistan",
+"t": "Fenerbahçe",
+"p": "Defans",
+"y": 22,
+"f": 77
+},
+{
+"a": "İsmail Yüksek",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"y": 27,
+"f": 5
+},
+{
+"a": "Mattéo Guendouzi",
+"m": "Fransa",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"y": 27,
+"f": 6
+},
+{
+"a": "İrfan Can Kahveci",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"y": 31,
+"f": 17
+},
+{
+"a": "Levent Mercan",
+"m": "Almanya",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"y": 26,
+"f": 22
+},
+{
+"a": "Bartuğ Elmaz",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"y": 23,
+"f": 28
+},
+{
+"a": "Oğuz Aydın",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"y": 26,
+"f": 70
+},
+{
+"a": "N'Golo Kanté",
+"m": "Fransa",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"y": 35,
+"f": null
+},
+{
+"a": "Kerem Aktürkoğlu",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"y": 28,
+"f": 7
+},
+{
+"a": "Romelu Lukaku",
+"m": "Belçika",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"y": 33,
+"f": 9
+},
+{
+"a": "Marco Asensio",
+"m": "İspanya",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"y": 30,
+"f": 10
+},
+{
+"a": "Mason Greenwood",
+"m": "İngiltere",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"y": 25,
+"f": 11
+},
+{
+"a": "Vedat Muriqi",
+"m": "Kosova",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"y": 32,
+"f": 19
+},
+{
+"a": "Dorgeles Nene",
+"m": "Mali",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"y": 24,
+"f": 45
+},
+{
+"a": "Alexander Nübel",
+"m": "Almanya",
+"t": "Beşiktaş",
+"p": "Kaleci",
+"y": 30,
+"f": 1
+},
+{
+"a": "Doğan Alemdar",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Kaleci",
+"y": 24,
+"f": 80
+},
+{
+"a": "Kassoum Ouattara",
+"m": "Fransa",
+"t": "Beşiktaş",
+"p": "Defans",
+"y": 22,
+"f": 11
+},
+{
+"a": "Taylan Bulut",
+"m": "Almanya",
+"t": "Beşiktaş",
+"p": "Defans",
+"y": 20,
+"f": 22
+},
+{
+"a": "Rıdvan Yılmaz",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Defans",
+"y": 25,
+"f": 33
+},
+{
+"a": "Tiago Djaló",
+"m": "Portekiz",
+"t": "Beşiktaş",
+"p": "Defans",
+"y": 26,
+"f": 35
+},
+{
+"a": "Ümit Akdağ",
+"m": "Romanya",
+"t": "Beşiktaş",
+"p": "Defans",
+"y": 23,
+"f": 50
+},
+{
+"a": "Emirhan Topçu",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Defans",
+"y": 26,
+"f": 53
+},
+{
+"a": "Michael Murillo",
+"m": "Panama",
+"t": "Beşiktaş",
+"p": "Defans",
+"y": 30,
+"f": 62
+},
+{
+"a": "Wilfred Ndidi",
+"m": "Nijerya",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 30,
+"f": 4
+},
+{
+"a": "Salih Özcan",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 28,
+"f": 6
+},
+{
+"a": "Milot Rashica",
+"m": "Kosova",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 30,
+"f": 7
+},
+{
+"a": "Kartal Yılmaz",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 26,
+"f": 8
+},
+{
+"a": "Orkun Kökçü",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 25,
+"f": 10
+},
+{
+"a": "Junior Olaitan",
+"m": "Benin",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 24,
+"f": 15
+},
+{
+"a": "Václav Černý",
+"m": "Çekya",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 29,
+"f": 18
+},
+{
+"a": "Leandro Trossard",
+"m": "Belçika",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 32,
+"f": 19
+},
+{
+"a": "Fabio Miretti",
+"m": "İtalya",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"y": 23,
+"f": 21
+},
+{
+"a": "Oh Hyeon-gyu",
+"m": "Güney Kore",
+"t": "Beşiktaş",
+"p": "Forvet",
+"y": 25,
+"f": 9
+},
+{
+"a": "Ernest Poku",
+"m": "Hollanda",
+"t": "Beşiktaş",
+"p": "Forvet",
+"y": 22,
+"f": 17
+},
+{
+"a": "Dušan Vlahović",
+"m": "Sırbistan",
+"t": "Beşiktaş",
+"p": "Forvet",
+"y": 26,
+"f": 28
+},
+{
+"a": "Semih Kılıçsoy",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Forvet",
+"y": 21,
+"f": 90
+},
+{
+"a": "André Onana",
+"m": "Kamerun",
+"t": "Trabzonspor",
+"p": "Kaleci",
+"y": 30,
+"f": 24
+},
+{
+"a": "Samet Akaydin",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 32,
+"f": 4
+},
+{
+"a": "Stefan Savić",
+"m": "Karadağ",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 35,
+"f": 15
+},
+{
+"a": "Mustafa Eskihellaç",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 29,
+"f": 19
+},
+{
+"a": "Wagner Pina",
+"m": "Yeşil Burun Adaları",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 24,
+"f": 20
+},
+{
+"a": "Chibuike Nwaiwu",
+"m": "Nijerya",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 23,
+"f": 27
+},
+{
+"a": "Cenk Özkacar",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 26,
+"f": 39
+},
+{
+"a": "Arsenii Batahov",
+"m": "Ukrayna",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 24,
+"f": 44
+},
+{
+"a": "Sidny Lopes Cabral",
+"m": "Yeşil Burun Adaları",
+"t": "Trabzonspor",
+"p": "Defans",
+"y": 24,
+"f": 55
+},
+{
+"a": "Batista Mendy",
+"m": "Fransa",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"y": 26,
+"f": 3
+},
+{
+"a": "Fabinho",
+"m": "Brezilya",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"y": 33,
+"f": 6
+},
+{
+"a": "Ernest Muçi",
+"m": "Arnavutluk",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"y": 25,
+"f": 7
+},
+{
+"a": "Benjamin Bouchouari",
+"m": "Belçika",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"y": 25,
+"f": 8
+},
+{
+"a": "Ozan Tufan",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"y": 31,
+"f": 11
+},
+{
+"a": "Tim Jabol-Folcarelli",
+"m": "Fransa",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"y": 27,
+"f": 26
+},
+{
+"a": "Melih Kabasakal",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"y": 30,
+"f": 57
+},
+{
+"a": "Djú Franculino",
+"m": "Gine-Bissau",
+"t": "Trabzonspor",
+"p": "Forvet",
+"y": 22,
+"f": 9
+},
+{
+"a": "Mohamed Salah",
+"m": "Mısır",
+"t": "Trabzonspor",
+"p": "Forvet",
+"y": 34,
+"f": 10
+},
+{
+"a": "Paul Onuachu",
+"m": "Nijerya",
+"t": "Trabzonspor",
+"p": "Forvet",
+"y": 32,
+"f": 30
+},
+{
+"a": "Aral Şimşir",
+"m": "Danimarka",
+"t": "Trabzonspor",
+"p": "Forvet",
+"y": 24,
+"f": 58
+},
+{
+"a": "Noah Saviolo",
+"m": "Portekiz",
+"t": "Trabzonspor",
+"p": "Forvet",
+"y": 22,
+"f": 70
+}
+],
+"efsane": [
+{
+"a": "Metin Oktay",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Forvet",
+"d": 1936
+},
+{
+"a": "Lefter Küçükandonyadis",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"d": 1925
+},
+{
+"a": "Can Bartu",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"d": 1936
+},
+{
+"a": "Turgay Şeren",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Kaleci",
+"d": 1932
+},
+{
+"a": "Cemil Turan",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"d": 1947
+},
+{
+"a": "Fatih Terim",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Defans",
+"d": 1953
+},
+{
+"a": "Şenol Güneş",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Kaleci",
+"d": 1952
+},
+{
+"a": "Tanju Çolak",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Forvet",
+"d": 1963
+},
+{
+"a": "Rıdvan Dilmen",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"d": 1962
+},
+{
+"a": "Aykut Kocaman",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"d": 1965
+},
+{
+"a": "Oğuz Çetin",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"d": 1963
+},
+{
+"a": "Rıza Çalımbay",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Defans",
+"d": 1963
+},
+{
+"a": "Feyyaz Uçar",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Forvet",
+"d": 1963
+},
+{
+"a": "Metin Tekin",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Forvet",
+"d": 1964
+},
+{
+"a": "Hami Mandıralı",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Forvet",
+"d": 1968
+},
+{
+"a": "Hakan Şükür",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Forvet",
+"d": 1971
+},
+{
+"a": "Bülent Korkmaz",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Defans",
+"d": 1968
+},
+{
+"a": "Tugay Kerimoğlu",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Orta saha",
+"d": 1970
+},
+{
+"a": "Sergen Yalçın",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Orta saha",
+"d": 1972
+},
+{
+"a": "Okan Buruk",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Orta saha",
+"d": 1973
+},
+{
+"a": "Rüştü Reçber",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Kaleci",
+"d": 1973
+},
+{
+"a": "Fatih Tekke",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Forvet",
+"d": 1977
+},
+{
+"a": "Nihat Kahveci",
+"m": "Türkiye",
+"t": "Beşiktaş",
+"p": "Forvet",
+"d": 1979
+},
+{
+"a": "Emre Belözoğlu",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"d": 1980
+},
+{
+"a": "Gökdeniz Karadeniz",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Orta saha",
+"d": 1980
+},
+{
+"a": "Volkan Demirel",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Kaleci",
+"d": 1981
+},
+{
+"a": "Tuncay Şanlı",
+"m": "Türkiye",
+"t": "Fenerbahçe",
+"p": "Forvet",
+"d": 1982
+},
+{
+"a": "Burak Yılmaz",
+"m": "Türkiye",
+"t": "Trabzonspor",
+"p": "Forvet",
+"d": 1985
+},
+{
+"a": "Selçuk İnan",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Orta saha",
+"d": 1985
+},
+{
+"a": "Arda Turan",
+"m": "Türkiye",
+"t": "Galatasaray",
+"p": "Orta saha",
+"d": 1987
+},
+{
+"a": "Gheorghe Hagi",
+"m": "Romanya",
+"t": "Galatasaray",
+"p": "Orta saha",
+"d": 1965
+},
+{
+"a": "Alex de Souza",
+"m": "Brezilya",
+"t": "Fenerbahçe",
+"p": "Orta saha",
+"d": 1977
+},
+{
+"a": "Ricardo Quaresma",
+"m": "Portekiz",
+"t": "Beşiktaş",
+"p": "Forvet",
+"d": 1983
+},
+{
+"a": "Wesley Sneijder",
+"m": "Hollanda",
+"t": "Galatasaray",
+"p": "Orta saha",
+"d": 1984
+},
+{
+"a": "Didier Drogba",
+"m": "Fildişi Sahili",
+"t": "Chelsea",
+"p": "Forvet",
+"d": 1978
+},
+{
+"a": "Pelé",
+"m": "Brezilya",
+"t": "Santos",
+"p": "Forvet",
+"d": 1940
+},
+{
+"a": "Diego Maradona",
+"m": "Arjantin",
+"t": "Napoli",
+"p": "Orta saha",
+"d": 1960
+},
+{
+"a": "Johan Cruyff",
+"m": "Hollanda",
+"t": "Ajax",
+"p": "Forvet",
+"d": 1947
+},
+{
+"a": "Franz Beckenbauer",
+"m": "Almanya",
+"t": "Bayern Münih",
+"p": "Defans",
+"d": 1945
+},
+{
+"a": "Gerd Müller",
+"m": "Almanya",
+"t": "Bayern Münih",
+"p": "Forvet",
+"d": 1945
+},
+{
+"a": "Zinedine Zidane",
+"m": "Fransa",
+"t": "Real Madrid",
+"p": "Orta saha",
+"d": 1972
+},
+{
+"a": "Ronaldo Nazário",
+"m": "Brezilya",
+"t": "Real Madrid",
+"p": "Forvet",
+"d": 1976
+},
+{
+"a": "Ronaldinho",
+"m": "Brezilya",
+"t": "Barcelona",
+"p": "Orta saha",
+"d": 1980
+},
+{
+"a": "Thierry Henry",
+"m": "Fransa",
+"t": "Arsenal",
+"p": "Forvet",
+"d": 1977
+},
+{
+"a": "Paolo Maldini",
+"m": "İtalya",
+"t": "Milan",
+"p": "Defans",
+"d": 1968
+},
+{
+"a": "Gianluigi Buffon",
+"m": "İtalya",
+"t": "Juventus",
+"p": "Kaleci",
+"d": 1978
+},
+{
+"a": "Andrea Pirlo",
+"m": "İtalya",
+"t": "Milan",
+"p": "Orta saha",
+"d": 1979
+},
+{
+"a": "Xavi Hernández",
+"m": "İspanya",
+"t": "Barcelona",
+"p": "Orta saha",
+"d": 1980
+},
+{
+"a": "Andrés Iniesta",
+"m": "İspanya",
+"t": "Barcelona",
+"p": "Orta saha",
+"d": 1984
+},
+{
+"a": "Iker Casillas",
+"m": "İspanya",
+"t": "Real Madrid",
+"p": "Kaleci",
+"d": 1981
+},
+{
+"a": "Kaká",
+"m": "Brezilya",
+"t": "Milan",
+"p": "Orta saha",
+"d": 1982
+},
+{
+"a": "Steven Gerrard",
+"m": "İngiltere",
+"t": "Liverpool",
+"p": "Orta saha",
+"d": 1980
+},
+{
+"a": "David Beckham",
+"m": "İngiltere",
+"t": "Manchester United",
+"p": "Orta saha",
+"d": 1975
+},
+{
+"a": "Eric Cantona",
+"m": "Fransa",
+"t": "Manchester United",
+"p": "Forvet",
+"d": 1966
+},
+{
+"a": "Marco van Basten",
+"m": "Hollanda",
+"t": "Milan",
+"p": "Forvet",
+"d": 1964
+},
+{
+"a": "Roberto Baggio",
+"m": "İtalya",
+"t": "Juventus",
+"p": "Forvet",
+"d": 1967
+},
+{
+"a": "Eusébio",
+"m": "Portekiz",
+"t": "Benfica",
+"p": "Forvet",
+"d": 1942
+},
+{
+"a": "Ferenc Puskás",
+"m": "Macaristan",
+"t": "Real Madrid",
+"p": "Forvet",
+"d": 1927
+},
+{
+"a": "Lev Yaşin",
+"m": "SSCB",
+"t": "Dinamo Moskova",
+"p": "Kaleci",
+"d": 1929
+},
+{
+"a": "Alfredo Di Stéfano",
+"m": "Arjantin",
+"t": "Real Madrid",
+"p": "Forvet",
+"d": 1926
+}
+]
+}

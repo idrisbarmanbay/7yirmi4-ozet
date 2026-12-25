@@ -1,0 +1,60 @@
+Metin Oktay|TUR|Galatasaray|F|1936
+Lefter Küçükandonyadis|TUR|Fenerbahçe|F|1925
+Can Bartu|TUR|Fenerbahçe|F|1936
+Turgay Şeren|TUR|Galatasaray|G|1932
+Cemil Turan|TUR|Fenerbahçe|F|1947
+Fatih Terim|TUR|Galatasaray|D|1953
+Şenol Güneş|TUR|Trabzonspor|G|1952
+Tanju Çolak|TUR|Galatasaray|F|1963
+Rıdvan Dilmen|TUR|Fenerbahçe|M|1962
+Aykut Kocaman|TUR|Fenerbahçe|F|1965
+Oğuz Çetin|TUR|Fenerbahçe|M|1963
+Rıza Çalımbay|TUR|Beşiktaş|D|1963
+Feyyaz Uçar|TUR|Beşiktaş|F|1963
+Metin Tekin|TUR|Beşiktaş|F|1964
+Hami Mandıralı|TUR|Trabzonspor|F|1968
+Hakan Şükür|TUR|Galatasaray|F|1971
+Bülent Korkmaz|TUR|Galatasaray|D|1968
+Tugay Kerimoğlu|TUR|Galatasaray|M|1970
+Sergen Yalçın|TUR|Beşiktaş|M|1972
+Okan Buruk|TUR|Galatasaray|M|1973
+Rüştü Reçber|TUR|Fenerbahçe|G|1973
+Fatih Tekke|TUR|Trabzonspor|F|1977
+Nihat Kahveci|TUR|Beşiktaş|F|1979
+Emre Belözoğlu|TUR|Fenerbahçe|M|1980
+Gökdeniz Karadeniz|TUR|Trabzonspor|M|1980
+Volkan Demirel|TUR|Fenerbahçe|G|1981
+Tuncay Şanlı|TUR|Fenerbahçe|F|1982
+Burak Yılmaz|TUR|Trabzonspor|F|1985
+Selçuk İnan|TUR|Galatasaray|M|1985
+Arda Turan|TUR|Galatasaray|M|1987
+Gheorghe Hagi|ROU|Galatasaray|M|1965
+Alex de Souza|BRA|Fenerbahçe|M|1977
+Ricardo Quaresma|POR|Beşiktaş|F|1983
+Wesley Sneijder|NED|Galatasaray|M|1984
+Didier Drogba|CIV|Chelsea|F|1978
+Pelé|BRA|Santos|F|1940
+Diego Maradona|ARG|Napoli|M|1960
+Johan Cruyff|NED|Ajax|F|1947
+Franz Beckenbauer|GER|Bayern Münih|D|1945
+Gerd Müller|GER|Bayern Münih|F|1945
+Zinedine Zidane|FRA|Real Madrid|M|1972
+Ronaldo Nazário|BRA|Real Madrid|F|1976
+Ronaldinho|BRA|Barcelona|M|1980
+Thierry Henry|FRA|Arsenal|F|1977
+Paolo Maldini|ITA|Milan|D|1968
+Gianluigi Buffon|ITA|Juventus|G|1978
+Andrea Pirlo|ITA|Milan|M|1979
+Xavi Hernández|ESP|Barcelona|M|1980
+Andrés Iniesta|ESP|Barcelona|M|1984
+Iker Casillas|ESP|Real Madrid|G|1981
+Kaká|BRA|Milan|M|1982
+Steven Gerrard|ENG|Liverpool|M|1980
+David Beckham|ENG|Manchester United|M|1975
+Eric Cantona|FRA|Manchester United|F|1966
+Marco van Basten|NED|Milan|F|1964
+Roberto Baggio|ITA|Juventus|F|1967
+Eusébio|POR|Benfica|F|1942
+Ferenc Puskás|HUN|Real Madrid|F|1927
+Lev Yaşin|URS|Dinamo Moskova|G|1929
+Alfredo Di Stéfano|ARG|Real Madrid|F|1926

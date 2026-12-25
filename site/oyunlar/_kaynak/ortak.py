@@ -13,6 +13,23 @@ OYUNLAR = [
  ("haftanin-haber-quizi", "Haftanın Haber Quizi", "Bu haftanın gündeminden 12 soru. Haberleri ne kadar takip ettin?"),
  ("dogru-mu-yanlis-mi", "Doğru mu Yanlış mı?", "Bilgi doğru mu yanlış mı? Hızlı karar ver, seriyi uzat."),
  ("hangisi-once-oldu", "Hangisi Önce Oldu?", "İki olaydan hangisinin önce yaşandığını tahmin et."),
+ ("sudoku", "Sudoku", "Kolay, orta ve zor sınırsız sudoku. Not alma ve ipucu desteği."),
+ ("2048-oyunu", "2048", "Kaydır, aynı sayıları birleştir, 2048'e ulaş."),
+ ("mayin-tarlasi", "Mayın Tarlası", "Klasik mayın tarlası; bayrak koy, mayınlara basmadan alanı temizle."),
+ ("hafiza-oyunu", "Hafıza Kartları", "Kartları çevir, eşleri bul. En az hamlede bitir."),
+ ("sayi-bulmaca", "Sayı Bulmaca", "Gizli sayıyı artı ve eksi ipuçlarıyla bul."),
+ ("kelime-avi", "Kelime Avı", "Harf tablosunda gizlenen kelimeleri bul."),
+ ("bir-kelime-bir-islem", "Bir Kelime Bir İşlem", "Harflerden en uzun kelimeyi kur, sayılarla hedefi tuttur."),
+ ("mini-bulmaca", "Mini Bulmaca", "İpuçlarıyla çözülen küçük çengel bulmaca; her seferinde yeni."),
+ ("kelime-zinciri", "Kelime Zinciri", "Son harfle başlayan kelimeyi bul, zinciri koparma."),
+ ("es-zit-anlamli", "Eş ve Zıt Anlamlı", "Kelimenin eş ya da zıt anlamlısını hızlıca seç."),
+ ("atasozu-deyim", "Atasözü ve Deyim Tamamlama", "Eksik kelimeyi bul, atasözünü ve deyimi tamamla."),
+ ("bu-kim", "Bu Kim?", "İpuçlarından ünlü kişiyi tahmin et. Az ipucu, çok puan."),
+ ("bayrak-baskent", "Bayrak ve Başkent", "Bayraktan ülkeyi, ülkeden başkenti bul."),
+ ("plaka-il-bulmaca", "Plaka Kodu: Hangi İl?", "Plaka kodundan ili, ilden plakayı bul; 81 il."),
+ ("futbolcu-tahmin", "Futbolcu Tahmin", "Milliyet, takım, mevki, yaş ipuçlarıyla gizli futbolcuyu bul; güncel kadrolar ve efsaneler."),
+ ("hangisi-daha-buyuk", "Hangisi Daha Büyük?", "Yüzölçümü, yükseklik, uzunluk: hangisi daha büyük?"),
+ ("manset-tamamla", "Manşet Tamamla", "Haftanın gerçek haber başlıklarındaki eksik kelimeyi bul."),
 ]
 
 CSS_TABAN = r"""
@@ -23,7 +40,7 @@ body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.5 system-ui,
 a{color:inherit;text-decoration:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .sar{max-width:1120px;margin:0 auto;padding:0 16px}
-header{background:var(--kart);border-bottom:3px solid var(--vurgu);position:sticky;top:0;z-index:5}
+header{background:var(--kart);border-bottom:3px solid var(--vurgu);position:relative;z-index:5}
 .ust{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
 .logo{font-weight:900;font-size:30px;letter-spacing:-1.5px;line-height:1}
 .logo b{background:var(--vurgu);color:var(--vurgu-yazi);padding:2px 8px;border-radius:6px;margin-right:2px}

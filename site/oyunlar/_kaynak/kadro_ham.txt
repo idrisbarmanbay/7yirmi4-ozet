@@ -1,0 +1,96 @@
+#Galatasaray
+1|G|TUR|Uğurcan Çakır|30
+19|G|TUR|Günay Güvenç|35
+24|G|TUR|Jankat Yılmaz|22
+70|G|TUR|Enes Büyük|20
+3|D|FRA|El Chadaille Bitshiabu|21
+4|D|SEN|Ismail Jakobs|27
+6|D|COL|Davinson Sánchez|30
+7|D|HUN|Roland Sallai|29
+17|D|TUR|Eren Elmalı|26
+42|D|TUR|Abdülkerim Bardakcı|32
+90|D|CIV|Wilfried Singo|26
+8|M|BRA|Gabriel Sara|27
+18|M|FRA|Lesley Ugochukwu|22
+20|M|GER|İlkay Gündoğan|36
+34|M|URU|Lucas Torreira|30
+73|M|TUR|Berat Luş|19
+74|M|GNB|Renato Nhaga|19
+83|M|RUS|Aleksei Batrakov|21
+99|M|GAB|Mario Lemina|33
+10|F|GER|Leroy Sané|30
+11|F|TUR|Yunus Akgün|26
+21|F|TUR|Deniz Gül|22
+27|F|POR|Rafael Leão|27
+45|F|NGA|Victor Osimhen|27
+53|F|TUR|Barış Alper Yılmaz|26
+#Fenerbahçe
+13|G|TUR|Tarık Çetin|29
+31|G|BRA|Ederson|33
+34|G|TUR|Mert Günok|37
+3|D|ENG|Archie Brown|24
+14|D|TUR|Yiğit Efe Demir|22
+15|D|NED|Nathan Aké|31
+18|D|TUR|Mert Müldür|27
+21|D|GHA|Kojo Peprah Oppong|22
+27|D|POR|Nélson Semedo|33
+37|D|SVK|Milan Škriniar|31
+77|D|SRB|Ognjen Mimović|22
+5|M|TUR|İsmail Yüksek|27
+6|M|FRA|Mattéo Guendouzi|27
+17|M|TUR|İrfan Can Kahveci|31
+22|M|GER|Levent Mercan|26
+28|M|TUR|Bartuğ Elmaz|23
+70|M|TUR|Oğuz Aydın|26
+-|M|FRA|N'Golo Kanté|35
+7|F|TUR|Kerem Aktürkoğlu|28
+9|F|BEL|Romelu Lukaku|33
+10|F|ESP|Marco Asensio|30
+11|F|ENG|Mason Greenwood|25
+19|F|KOS|Vedat Muriqi|32
+45|F|MLI|Dorgeles Nene|24
+#Beşiktaş
+1|G|GER|Alexander Nübel|30
+80|G|TUR|Doğan Alemdar|24
+11|D|FRA|Kassoum Ouattara|22
+22|D|GER|Taylan Bulut|20
+33|D|TUR|Rıdvan Yılmaz|25
+35|D|POR|Tiago Djaló|26
+50|D|ROU|Ümit Akdağ|23
+53|D|TUR|Emirhan Topçu|26
+62|D|PAN|Michael Murillo|30
+4|M|NGA|Wilfred Ndidi|30
+6|M|TUR|Salih Özcan|28
+7|M|KOS|Milot Rashica|30
+8|M|TUR|Kartal Yılmaz|26
+10|M|TUR|Orkun Kökçü|25
+15|M|BEN|Junior Olaitan|24
+18|M|CZE|Václav Černý|29
+19|M|BEL|Leandro Trossard|32
+21|M|ITA|Fabio Miretti|23
+9|F|KOR|Oh Hyeon-gyu|25
+17|F|NED|Ernest Poku|22
+28|F|SRB|Dušan Vlahović|26
+90|F|TUR|Semih Kılıçsoy|21
+#Trabzonspor
+24|G|CMR|André Onana|30
+4|D|TUR|Samet Akaydin|32
+15|D|MNE|Stefan Savić|35
+19|D|TUR|Mustafa Eskihellaç|29
+20|D|CPV|Wagner Pina|24
+27|D|NGA|Chibuike Nwaiwu|23
+39|D|TUR|Cenk Özkacar|26
+44|D|UKR|Arsenii Batahov|24
+55|D|CPV|Sidny Lopes Cabral|24
+3|M|FRA|Batista Mendy|26
+6|M|BRA|Fabinho|33
+7|M|ALB|Ernest Muçi|25
+8|M|BEL|Benjamin Bouchouari|25
+11|M|TUR|Ozan Tufan|31
+26|M|FRA|Tim Jabol-Folcarelli|27
+57|M|TUR|Melih Kabasakal|30
+9|F|GNB|Djú Franculino|22
+10|F|EGY|Mohamed Salah|34
+30|F|NGA|Paul Onuachu|32
+58|F|DEN|Aral Şimşir|24
+70|F|POR|Noah Saviolo|22

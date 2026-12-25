@@ -1,0 +1,54 @@
+# ad|kategori|ipucu1 (en zor)|ipucu2|ipucu3|ipucu4 (en kolay)
+Mustafa Kemal Atatürk|Tarih|1881'de Selanik'te doğdu.|Askeri Rüştiye'deki matematik öğretmeni ona ikinci bir ad verdi.|Çanakkale'de Anafartalar Grup Komutanıydı.|Türkiye Cumhuriyeti'nin kurucusu ve ilk Cumhurbaşkanıdır.
+İsmet İnönü|Tarih|1884'te İzmir'de doğdu.|Lozan Konferansı'nda Türk heyetine başkanlık etti.|Soyadını kazandığı bir cepheden aldı.|Türkiye'nin ikinci Cumhurbaşkanıdır.
+Fatih Sultan Mehmet|Tarih|21 yaşında tarihin akışını değiştirdi.|Gemileri karadan yürüttüğü anlatılır.|Osmanlı'nın yedinci padişahıdır.|1453'te İstanbul'u fethetti.
+Kanuni Sultan Süleyman|Tarih|Avrupalılar ona "Muhteşem" der.|Mohaç Meydan Muharebesi'ni kazandı.|46 yıl ile en uzun süre tahtta kalan Osmanlı padişahıdır.|Hürrem Sultan'ın eşidir.
+Mimar Sinan|Sanat|Yeniçeri olarak orduda görev yaptı.|Yüzlerce yapıya imza attı.|"Çıraklık eserim" dediği yapı Şehzade Camii'dir.|Selimiye Camii'ni "ustalık eserim" olarak tanımladı.
+Yunus Emre|Edebiyat|13. ve 14. yüzyıllarda yaşadığı kabul edilir.|Tasavvuf şiirinin en önemli adlarındandır.|Taptuk Emre'nin dervişidir.|"Sevelim sevilelim, dünya kimseye kalmaz" dizesi ona aittir.
+Nazım Hikmet|Edebiyat|1902'de Selanik'te doğdu.|Serbest nazmın Türkçedeki öncülerindendir.|Uzun yıllar hapis yattı ve Moskova'da öldü.|"Memleketimden İnsan Manzaraları"nın şairidir.
+Orhan Pamuk|Edebiyat|İstanbul'da doğdu, mimarlık okudu.|"Kara Kitap" ve "Benim Adım Kırmızı" romanlarını yazdı.|Masumiyet Müzesi'ni kurdu.|2006'da Nobel Edebiyat Ödülü'nü kazanan ilk Türk'tür.
+Yaşar Kemal|Edebiyat|Asıl adı Kemal Sadık Gökçeli'dir.|Çukurova onun romanlarının dünyasıdır.|Bir dönem gazetecilik yaptı.|"İnce Memed" romanının yazarıdır.
+Sabahattin Ali|Edebiyat|1907'de Gümülcine'de doğdu.|Öyküleri ve şiirleriyle de tanınır.|"İçimizdeki Şeytan" romanını yazdı.|"Kürk Mantolu Madonna"nın yazarıdır.
+Aziz Sancar|Bilim|Savur'da doğdu, İstanbul'da tıp okudu.|Hücrelerin kendini nasıl onardığını araştırdı.|ABD'de Kuzey Karolina Üniversitesi'nde çalışıyor.|2015 Nobel Kimya Ödülü'nü kazandı.
+Cahit Arf|Bilim|Selanik doğumlu bir matematikçidir.|Göttingen'de doktora yaptı.|Adını taşıyan "değişmez" ve "halkalar" vardır.|Portresi 10 TL banknotlarda yer aldı.
+Barış Manço|Müzik|Belçika'da sanat eğitimi aldı.|"Adam olacak çocuk" programıyla çocukların sevgilisi oldu.|Yüzük ve uzun saçlarıyla tanınırdı.|"Dönence" ve "Gülpembe" şarkılarını seslendirdi.
+Zeki Müren|Müzik|Bursa'da doğdu.|"Sanat Güneşi" lakabıyla anılır.|Sahne kostümleriyle ünlüdür.|Türk sanat müziğinin en büyük seslerinden biridir.
+Tarkan|Müzik|Almanya'da doğdu.|"Megastar" lakabıyla anılır.|"Şımarık" şarkısı dünya listelerine girdi.|"Kuzu kuzu" ve "Dudu" şarkılarını söyledi.
+Sezen Aksu|Müzik|1954'te Sarayköy'de doğdu.|Yüzlerce şarkının söz ve bestesini yaptı.|"Minik Serçe" olarak anılır.|"Gidiyorum" ve "Firuze" şarkılarıyla tanınır.
+Kemal Sunal|Sinema|İstanbul'da doğdu, Yeşilçam'ın en çok güldüren yüzlerindendir.|Filmlerinde çoğunlukla saf ama iyi kalpli karakterleri oynadı.|"Hababam Sınıfı"nda İnek Şaban'dı.|"Şaban" adıyla özdeşleşmiş komedyendir.
+Türkan Şoray|Sinema|Yeşilçam'ın "Sultan"ı olarak anılır.|Kendi koyduğu oyunculuk kurallarıyla bilinir.|"Selvi Boylum Al Yazmalım"da Asya'yı canlandırdı.|Türk sinemasının en ünlü kadın oyuncularındandır.
+Cem Yılmaz|Sinema|1973'te İstanbul'da doğdu.|Karikatürist olarak başladı.|"G.O.R.A." filminde birden fazla karakteri oynadı.|"Bir Tat Bir Doku" gösterisiyle ünlenen komedyendir.
+Hidayet Türkoğlu|Spor|1979'da İstanbul'da doğdu.|NBA'de Orlando Magic'le parladı.|NBA'de "En Çok Gelişme Gösteren Oyuncu" ödülünü aldı.|Türk basketbolunun en tanınmış isimlerinden "Hedo"dur.
+Naim Süleymanoğlu|Spor|"Cep Herkülü" lakabıyla anılır.|Kendi ağırlığının üç katını kaldırdı.|Üç olimpiyatta altın madalya kazandı.|Efsanevi Türk halterci.
+Hakan Şükür|Spor|Adapazarı'nda doğdu.|Dünya Kupası tarihinin en hızlı golünü attı.|Galatasaray'la UEFA Kupası'nı kazandı.|"Kral" lakaplı santrfor.
+Lefter Küçükandonyadis|Spor|Büyükada'da doğdu.|1950'lerde Fiorentina'da da oynadı.|"Ordinaryüs" lakabıyla anılır.|Fenerbahçe'nin efsane futbolcusudur.
+Albert Einstein|Bilim|1879'da Ulm'de doğdu.|Bir patent ofisinde çalıştı.|1921 Nobel Fizik Ödülü'nü fotoelektrik etki için aldı.|Görelilik kuramının ve E=mc² denkleminin sahibidir.
+Isaac Newton|Bilim|1643'te İngiltere'de doğdu.|Işığın renklere ayrıldığını prizmayla gösterdi.|Kalkülüsün kurucularındandır.|Yerçekimi yasasını ve hareket yasalarını ortaya koydu.
+Marie Curie|Bilim|Varşova'da doğdu, Paris'te çalıştı.|Polonyum ve radyum elementlerini keşfetti.|İki farklı bilim dalında Nobel kazanan ilk kişidir.|Radyoaktivite araştırmalarının öncüsü kadın bilim insanı.
+Galileo Galilei|Bilim|1564'te Pisa'da doğdu.|Jüpiter'in dört büyük uydusunu keşfetti.|Engizisyon tarafından yargılandı.|"Yine de dönüyor" sözü ona atfedilir.
+Charles Darwin|Bilim|Beagle gemisiyle beş yıl dünyayı dolaştı.|Galapagos'taki ispinozları inceledi.|"Türlerin Kökeni" kitabını yazdı.|Doğal seçilim yoluyla evrim kuramını ortaya koydu.
+Nikola Tesla|Bilim|Bugünkü Hırvatistan topraklarında doğdu.|Edison ile rekabeti ünlüdür.|Alternatif akım sistemlerini geliştirdi.|Manyetik akı yoğunluğu birimi onun adını taşır.
+Leonardo da Vinci|Sanat|1452'de Vinci kasabasında doğdu.|Uçan makine çizimleri yaptı.|"Son Akşam Yemeği" freskini yaptı.|"Mona Lisa"nın ressamıdır.
+Vincent van Gogh|Sanat|Hollandalı bir ressamdır.|Hayattayken yalnızca bir tablosunu sattığı söylenir.|Kardeşi Theo'ya yüzlerce mektup yazdı.|"Yıldızlı Gece" tablosunun ressamıdır.
+Pablo Picasso|Sanat|1881'de Málaga'da doğdu.|"Mavi dönem" ve "pembe dönem" geçirdi.|Kübizmin kurucularındandır.|"Guernica" tablosunun ressamıdır.
+Ludwig van Beethoven|Müzik|1770'te Bonn'da doğdu.|İlerleyen yaşlarında işitme yetisini kaybetti.|"Für Elise" onun eseridir.|9. Senfonisi'ndeki "Neşeye Övgü" AB marşıdır.
+Wolfgang Amadeus Mozart|Müzik|Salzburg'da doğdu, çocuk dahi olarak Avrupa'yı gezdi.|35 yaşında öldü.|"Türk Marşı" bölümüyle bilinen sonatı yazdı.|"Sihirli Flüt" operasının bestecisidir.
+William Shakespeare|Edebiyat|Stratford-upon-Avon'da doğdu.|Globe Tiyatrosu ile anılır.|"Olmak ya da olmamak" sözü onun bir oyunundadır.|"Romeo ve Juliet" ve "Hamlet"in yazarıdır.
+Miguel de Cervantes|Edebiyat|İnebahtı Savaşı'nda yaralandı.|Cezayir'de yıllarca esir kaldı.|Modern romanın öncüsü sayılır.|"Don Kişot"un yazarıdır.
+Lev Tolstoy|Edebiyat|Yasnaya Polyana'daki malikânesinde yaşadı.|Kırım Savaşı'na katıldı.|"Anna Karenina"yı yazdı.|"Savaş ve Barış" romanının yazarıdır.
+Fyodor Dostoyevski|Edebiyat|İdam cezasına çarptırıldı, son anda affedildi.|Sibirya'da sürgün yaşadı.|"Karamazov Kardeşler"i yazdı.|"Suç ve Ceza" romanının yazarıdır.
+Napolyon Bonapart|Tarih|Korsika'da doğdu.|Kendi elleriyle taç giydi.|Waterloo'da yenildi.|Fransız imparatoru; Saint Helena'da sürgünde öldü.
+Kristof Kolomb|Tarih|Cenova'da doğduğu kabul edilir.|İspanya Kraliçesi Isabella'nın desteğini aldı.|Santa María gemisiyle yola çıktı.|1492'de Amerika kıtasına ulaştı.
+Nelson Mandela|Tarih|"Madiba" adıyla anılır.|Robben Adası'nda yıllarca hapis yattı.|1993 Nobel Barış Ödülü'nü aldı.|Güney Afrika'nın ilk siyahi devlet başkanıdır.
+Mahatma Gandhi|Tarih|Avukatlık eğitimini Londra'da aldı.|Tuz Yürüyüşü'nü düzenledi.|Şiddetsiz direnişin sembolüdür.|Hindistan'ın bağımsızlık önderidir.
+Neil Armstrong|Bilim|Kore Savaşı'nda pilot olarak görev yaptı.|Gemini 8 görevinde de uçtu.|Apollo 11'in komutanıydı.|Ay'a ayak basan ilk insandır.
+Yuri Gagarin|Bilim|Sovyet pilotudur.|Vostok 1 kapsülüyle uçtu.|108 dakikalık bir uçuşla tarihe geçti.|Uzaya çıkan ilk insandır.
+Pelé|Spor|Asıl adı Edson Arantes do Nascimento'dur.|Santos'ta uzun yıllar oynadı.|Üç Dünya Kupası kazanan tek futbolcudur.|"Futbolun Kralı" olarak anılan Brezilyalı efsane.
+Diego Maradona|Spor|Buenos Aires'te doğdu.|Napoli'yi İtalya şampiyonu yaptı.|"Tanrı'nın Eli" golüyle anılır.|1986 Dünya Kupası'nı kazanan Arjantinli efsane.
+Michael Jordan|Spor|1963'te Brooklyn'de doğdu.|Bir dönem beyzbol oynadı.|Chicago Bulls'la altı NBA şampiyonluğu kazandı.|23 numaralı formasıyla basketbolun en büyüğü sayılır.
+Muhammed Ali|Spor|Doğum adı Cassius Clay'dir.|1960 Roma Olimpiyatları'nda altın madalya kazandı.|"Kelebek gibi uçar, arı gibi sokarım" dedi.|Üç kez dünya ağır siklet şampiyonu olan boksör.
+Usain Bolt|Spor|Jamaikalıdır.|"Şimşek" pozuyla tanınır.|Olimpiyatlarda sekiz altın madalya kazandı.|100 metre dünya rekoru 9,58 saniye ile onundur.
+Steve Jobs|Teknoloji|Evlat edinilerek büyüdü.|Pixar'ın büyümesinde rol oynadı.|Kurduğu şirketten bir dönem uzaklaştırıldı.|iPhone'u tanıtan Apple'ın kurucu ortağıdır.
+Bill Gates|Teknoloji|Harvard'dan ayrıldı.|Paul Allen ile birlikte çalıştı.|Uzun yıllar dünyanın en zengin insanı oldu.|Microsoft'un kurucu ortağıdır.
+Charlie Chaplin|Sinema|Londra'da yoksul bir ailede doğdu.|Sessiz sinemanın en büyük yıldızlarındandır.|"Diktatör" filminde Hitler'i hicvetti.|Melon şapkalı, bastonlu "Şarlo" karakterinin yaratıcısı.
+Walt Disney|Sinema|Chicago'da doğdu.|İlk uzun metrajlı çizgi filmlerden birini yaptı.|Kendi adını taşıyan tema parkları vardır.|Mickey Mouse'un yaratıcısıdır.

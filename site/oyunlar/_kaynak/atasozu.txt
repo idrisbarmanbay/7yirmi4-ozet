@@ -1,0 +1,118 @@
+# tür(A=atasözü, D=deyim)|metin (eksik kelime ___)|cevap|anlam
+A|Damlaya damlaya ___ olur.|göl|Küçük birikimler zamanla büyük bir varlık oluşturur.
+A|Ak akçe kara ___ içindir.|gün|Biriktirilen para zor günlerde işe yarar.
+A|Ağaç yaşken ___.|eğilir|Eğitim küçük yaşta verilmelidir.
+A|Bugünün işini ___ bırakma.|yarına|Yapılacak işi ertelememek gerekir.
+A|Sakla samanı, gelir ___.|zamanı|Gereksiz görünen şeyler bir gün işe yarayabilir.
+A|Komşu komşunun ___ muhtaçtır.|külüne|Komşular en küçük şeyde bile birbirine muhtaçtır.
+A|Bin bilsen de bir bilene ___.|danış|Ne kadar bilgili olursan ol, bilene danışmalısın.
+A|Üzüm üzüme baka baka ___.|kararır|İnsanlar birlikte oldukları kişilerden etkilenir.
+A|Ayağını yorganına göre ___.|uzat|Harcamalarını gelirine göre yapmalısın.
+A|Su testisi su yolunda ___.|kırılır|Tehlikeli işle uğraşan zarar görebilir.
+A|Tatlı dil yılanı ___ çıkarır.|deliğinden|Güzel söz en inatçı insanı bile yumuşatır.
+A|Sabreden ___ ermiş.|derviş|Sabırlı olan sonunda amacına ulaşır.
+A|Ne ekersen onu ___.|biçersin|Yaptığın her şeyin karşılığını görürsün.
+A|Yalancının mumu yatsıya kadar ___.|yanar|Yalan uzun süre gizli kalmaz.
+A|İşleyen demir ___.|ışıldar|Çalışan insan gelişir, değer kazanır.
+A|Gülü seven ___ katlanır.|dikenine|Bir şeyi seven onun zorluklarına da katlanır.
+A|Acele işe ___ karışır.|şeytan|Aceleyle yapılan iş hatalı olur.
+A|Bir elin nesi var, iki elin ___ var.|sesi|Birlikte çalışmak daha çok başarı getirir.
+A|Dost kara günde ___.|belli olur|Gerçek dost zor zamanda anlaşılır.
+A|Söz gümüşse sükût ___.|altındır|Bazen susmak konuşmaktan daha değerlidir.
+A|Her yokuşun bir ___ vardır.|inişi|Zor günlerin ardından kolay günler gelir.
+A|Ateş düştüğü yeri ___.|yakar|Acıyı en çok başına gelen hisseder.
+A|Dereyi görmeden paçaları ___.|sıvama|Bir şey kesinleşmeden hazırlığa girişme.
+A|Görünen köy ___ istemez.|kılavuz|Apaçık olan şey için kanıt gerekmez.
+A|Hatasız kul ___.|olmaz|Herkes hata yapabilir.
+A|İnsan yedisinde ne ise ___ de odur.|yetmişinde|Küçükken edinilen huy kolay değişmez.
+A|Kervan yolda ___.|düzülür|İşler yapılırken zamanla yoluna girer.
+A|Mum dibine ___ vermez.|ışık|Kişi uzağa yararlı olur da yakınındakine olmaz.
+A|Nerede birlik orada ___.|dirlik|Birlik olan topluluk huzurlu olur.
+A|Öfkeyle kalkan zararla ___.|oturur|Öfkeyle yapılan iş zarar getirir.
+A|Paranı ver, düdüğü ___.|çal|Bir şeye sahip olmak için bedelini ödemelisin.
+A|Rüzgâr eken ___ biçer.|fırtına|Kötülük eden daha büyük kötülükle karşılaşır.
+A|Sona kalan ___ kalır.|dona|Fırsatları kaçıran sonunda zarar görür.
+A|Taş yerinde ___.|ağırdır|İnsan kendi yerinde değerlidir.
+A|Yuvayı dişi ___ yapar.|kuş|Aileyi bir arada tutan büyük ölçüde kadındır.
+A|Zararın neresinden dönülse ___.|kârdır|Hatadan bir an önce dönmek kazançtır.
+A|Az olsun, ___ olsun.|öz|Az ama kaliteli olan şey daha iyidir.
+A|Balık baştan ___.|kokar|Bozulma önce yönetimden başlar.
+A|Çivi çiviyi ___.|söker|Bir sorun benzer bir yolla çözülür.
+A|Dağ dağa kavuşmaz, ___ insana kavuşur.|insan|İnsanlar bir gün yeniden karşılaşabilir.
+A|El elden üstündür, ___ kadar.|arşa|Her zaman daha iyisi vardır.
+A|Gülme komşuna, ___ başına.|gelir|Başkasının derdine gülen aynı derde düşebilir.
+A|Her işte bir ___ vardır.|hayır|Kötü görünen olaylar bile iyi sonuç doğurabilir.
+A|Isıracak it ___ göstermez.|dişini|Zarar verecek kişi niyetini belli etmez.
+A|Kaz gelecek yerden ___ esirgenmez.|tavuk|Büyük kazanç için küçük fedakârlık yapılır.
+A|Lafla peynir gemisi ___.|yürümez|Yalnızca konuşmakla iş olmaz.
+A|Meyve veren ağaç ___.|taşlanır|Başarılı kişiler daha çok eleştirilir.
+A|Ne doğrarsan aşına, o çıkar ___.|kaşığına|Ne kadar emek verirsen o kadar karşılık alırsın.
+A|Önce düşün, sonra ___.|söyle|Konuşmadan önce düşünmek gerekir.
+A|Sütten ağzı yanan yoğurdu ___ yer.|üfleyerek|Bir kez zarar gören çok dikkatli davranır.
+A|Tilkinin dönüp dolaşıp geleceği yer ___ dükkânıdır.|kürkçü|Kötü yoldaki kişi sonunda yakalanır.
+A|Yerin kulağı ___.|vardır|Gizli konuşulan şey bile duyulabilir.
+A|Akıl akıldan ___.|üstündür|Danışarak daha iyi çözüm bulunur.
+A|Ayıkla pirincin ___.|taşını|İşler karıştı, düzeltmek zor.
+A|Bal tutan parmağını ___.|yalar|Değerli işle uğraşan ondan pay alır.
+A|Bir musibet bin ___ yeğdir.|nasihatten|Kötü bir olay çok öğüt kadar ders verir.
+A|Çok bilen çok ___.|yanılır|Her şeyi bildiğini sanan sık hata yapar.
+A|Davulun sesi uzaktan ___ gelir.|hoş|Bir şeyin zorluğu içinde olmayınca anlaşılmaz.
+A|Eğri otur, ___ konuş.|doğru|Her koşulda doğruyu söylemek gerekir.
+A|Güvenme varlığa, ___ darlığa.|düşersin|Zenginliğe güvenip savurgan olan zor duruma düşer.
+A|İki karpuz bir koltuğa ___.|sığmaz|Aynı anda iki büyük işle uğraşılmaz.
+A|Keskin sirke ___ zarar.|küpüne|Öfkeli kişi en çok kendine zarar verir.
+A|Kızım sana söylüyorum, gelinim sen ___.|anla|Dolaylı yoldan bir şey anlatmak.
+D|Etekleri zil ___.|çalmak|Çok sevinmek.
+D|Ağzı kulaklarına ___.|varmak|Çok sevinmek.
+D|Burnundan kıl ___.|aldırmamak|Çok gururlu olmak, kimseye boyun eğmemek.
+D|Kulak ___.|vermek|Dikkatle dinlemek.
+D|Göz ___.|atmak|Kısaca bakmak, göz gezdirmek.
+D|Pireyi ___ yapmak.|deve|Küçük bir şeyi çok büyütmek.
+D|Dil ___.|dökmek|Birini ikna etmek için çok konuşmak.
+D|Eli ___ olmak.|açık|Cömert olmak.
+D|Etekleri ___.|tutuşmak|Çok telaşlanmak.
+D|Gözden ___.|düşmek|Değerini kaybetmek.
+D|Kafa ___.|patlatmak|Bir sorun üzerinde çok düşünmek.
+D|Ateş ___.|püskürmek|Çok öfkelenmek.
+D|Ayağını denk ___.|almak|Dikkatli davranmak.
+D|Baltayı taşa ___.|vurmak|Yanlış söz söyleyip ortamı germek.
+D|Burnu ___ olmak.|havada|Kibirli olmak.
+D|Can ___ dinlemek.|kulağıyla|Çok dikkatli dinlemek.
+D|Dört ___ koşmak.|nala|Büyük bir istekle, hızla gitmek.
+D|Elini sallasa ___.|ellisi|Bir şeyi çok kolay bulabilmek.
+D|Gözünü ___ sakınmamak.|budaktan|Hiçbir tehlikeden korkmamak.
+D|Havanda ___ dövmek.|su|Boşuna uğraşmak.
+D|İğne ile ___ kazmak.|kuyu|Çok zor bir işi sabırla yapmak.
+D|Kılı kırk ___.|yarmak|Çok titiz davranmak.
+D|Kulağına ___ olmak.|küpe|Bir olaydan ders almak.
+D|Nabzına göre ___ vermek.|şerbet|Herkese hoşuna gidecek şekilde davranmak.
+D|Pabucu dama ___.|atılmak|Gözden düşmek, yerini başkasına kaptırmak.
+D|Sütten çıkmış ___ kaşık.|ak|Hiç kusuru yokmuş gibi davranmak.
+D|Taş ___ olmak.|kesilmek|Şaşkınlıktan donup kalmak.
+D|Tepesi ___.|atmak|Birden çok sinirlenmek.
+D|Yüzü ___ olmak.|kızarmak|Utanmak.
+D|Zılgıt ___.|yemek|Azar işitmek.
+D|Baklayı ağzından ___.|çıkarmak|Gizli tutulan şeyi söylemek.
+D|Armudun ___ üzümün çöpü.|sapı|Bahane bulup kusur aramak.
+D|Ayvayı ___.|yemek|Kötü bir duruma düşmek.
+D|Çam ___.|devirmek|Yanlış söz söyleyip birini kırmak.
+D|Dananın kuyruğu ___.|kopmak|Beklenen kötü an gelmek.
+D|Eşek ___ yapmak.|şakası|Ağır, kaba şaka yapmak.
+D|Gözü ___.|kesmemek|Bir şeyi yapabileceğine inanmamak.
+D|Hapı ___.|yutmak|Kötü bir duruma düşmek.
+D|İpe un ___.|sermek|Bahane bularak işi yapmamak.
+D|Kaş yapayım derken ___ çıkarmak.|göz|Düzelteyim derken daha kötü yapmak.
+D|Kırk dereden ___ getirmek.|su|Gereksiz yere uzun uzun konuşmak, bahane uydurmak.
+D|Leb demeden ___ anlamak.|leblebiyi|Çok çabuk anlamak.
+D|Mürekkep ___.|yalamak|Okumuş, bilgili olmak.
+D|Ödü ___.|kopmak|Çok korkmak.
+D|Pişmiş ___ gibi sırıtmak.|kelle|Yersiz yere gülmek.
+D|Sinek ___.|avlamak|Hiç iş olmamak, boş oturmak.
+D|Yaş tahtaya ___.|basmak|Kolayca aldatılmak.
+D|Zurnanın ___ dediği yer.|zırt|İşin en can alıcı noktası.
+D|Abayı ___.|yakmak|Birine âşık olmak.
+D|Çenesi ___.|düşmek|Çok konuşmak.
+D|Dilinde ___ bitmek.|tüy|Aynı şeyi söylemekten yorulmak.
+D|Göze ___.|girmek|Beğenilmek, takdir kazanmak.
+D|Hem suçlu hem ___.|güçlü|Suçlu olduğu hâlde haklı gibi davranmak.
+D|Kulak ___.|asmamak|Söyleneni önemsememek.

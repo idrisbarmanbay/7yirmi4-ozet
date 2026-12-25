@@ -1,0 +1,112 @@
+Türkiye|Ankara|tr|1
+Almanya|Berlin|de|1
+Fransa|Paris|fr|1
+İtalya|Roma|it|1
+İspanya|Madrid|es|1
+Birleşik Krallık|Londra|gb|1
+Amerika Birleşik Devletleri|Washington|us|1
+Rusya|Moskova|ru|1
+Çin|Pekin|cn|1
+Japonya|Tokyo|jp|1
+Brezilya|Brasília|br|1
+Arjantin|Buenos Aires|ar|1
+Kanada|Ottawa|ca|1
+Avustralya|Kanberra|au|1
+Hindistan|Yeni Delhi|in|1
+Mısır|Kahire|eg|1
+Yunanistan|Atina|gr|1
+Azerbaycan|Bakü|az|1
+Portekiz|Lizbon|pt|1
+Hollanda|Amsterdam|nl|1
+Belçika|Brüksel|be|1
+İsviçre|Bern|ch|1
+Meksika|Meksiko|mx|1
+Güney Kore|Seul|kr|1
+Suudi Arabistan|Riyad|sa|1
+İran|Tahran|ir|1
+Irak|Bağdat|iq|1
+Suriye|Şam|sy|1
+Ukrayna|Kiev|ua|1
+Polonya|Varşova|pl|1
+Avusturya|Viyana|at|1
+İsveç|Stockholm|se|1
+Norveç|Oslo|no|1
+Danimarka|Kopenhag|dk|1
+Finlandiya|Helsinki|fi|1
+İrlanda|Dublin|ie|2
+Macaristan|Budapeşte|hu|2
+Çekya|Prag|cz|2
+Romanya|Bükreş|ro|2
+Bulgaristan|Sofya|bg|2
+Sırbistan|Belgrad|rs|2
+Hırvatistan|Zagreb|hr|2
+Bosna-Hersek|Saraybosna|ba|2
+Arnavutluk|Tiran|al|2
+Kuzey Makedonya|Üsküp|mk|2
+Kosova|Priştine|xk|2
+Gürcistan|Tiflis|ge|2
+Ermenistan|Erivan|am|2
+Kazakistan|Astana|kz|2
+Özbekistan|Taşkent|uz|2
+Türkmenistan|Aşkabat|tm|2
+Kırgızistan|Bişkek|kg|2
+Pakistan|İslamabad|pk|2
+Afganistan|Kabil|af|2
+Endonezya|Cakarta|id|2
+Malezya|Kuala Lumpur|my|2
+Tayland|Bangkok|th|2
+Vietnam|Hanoi|vn|2
+Filipinler|Manila|ph|2
+Ürdün|Amman|jo|2
+Lübnan|Beyrut|lb|2
+Katar|Doha|qa|2
+Birleşik Arap Emirlikleri|Abu Dabi|ae|2
+Kuveyt|Kuveyt|kw|2
+Fas|Rabat|ma|2
+Cezayir|Cezayir|dz|2
+Tunus|Tunus|tn|2
+Libya|Trablus|ly|2
+Nijerya|Abuja|ng|2
+Güney Afrika|Pretoria|za|2
+Kenya|Nairobi|ke|2
+Etiyopya|Addis Ababa|et|2
+Şili|Santiago|cl|2
+Kolombiya|Bogota|co|2
+Peru|Lima|pe|2
+Küba|Havana|cu|2
+Yeni Zelanda|Wellington|nz|2
+Venezuela|Karakas|ve|3
+Ekvador|Quito|ec|3
+Bolivya|Sucre|bo|3
+Paraguay|Asunción|py|3
+Uruguay|Montevideo|uy|3
+Jamaika|Kingston|jm|3
+Gana|Akra|gh|3
+Senegal|Dakar|sn|3
+Kamerun|Yaunde|cm|3
+Fildişi Sahili|Yamusukro|ci|3
+Tanzanya|Dodoma|tz|3
+Sudan|Hartum|sd|3
+Somali|Mogadişu|so|3
+Moğolistan|Ulan Batur|mn|3
+Nepal|Katmandu|np|3
+Bangladeş|Dakka|bd|3
+Sri Lanka|Sri Jayawardenepura Kotte|lk|3
+Myanmar|Neypyido|mm|3
+Kamboçya|Phnom Penh|kh|3
+Tacikistan|Duşanbe|tj|3
+Umman|Maskat|om|3
+Yemen|Sana|ye|3
+Bahreyn|Manama|bh|3
+İzlanda|Reykjavik|is|3
+Estonya|Tallinn|ee|3
+Letonya|Riga|lv|3
+Litvanya|Vilnius|lt|3
+Slovakya|Bratislava|sk|3
+Slovenya|Ljubljana|si|3
+Karadağ|Podgorica|me|3
+Moldova|Kişinev|md|3
+Belarus|Minsk|by|3
+Lüksemburg|Lüksemburg|lu|3
+Malta|Valletta|mt|3
+Kuzey Kıbrıs Türk Cumhuriyeti|Lefkoşa|-|2

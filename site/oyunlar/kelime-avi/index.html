@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelime Avı Oyunu – Online Kelime Bulmaca (Word Search) | 7yirmi4</title>
+<meta name="description" content="Kelime avı oyna: harf tablosunda gizli kelimeleri bul. 456 Türkçe kelime, kategoriler, kolay-orta-zor seviye. Ücretsiz, sınırsız online kelime bulmaca.">
+<meta name="keywords" content="kelime avı, kelime bulmaca, kelime avı oyunu, word search, harf tablosu, gizli kelime bulma, kelime oyunu">
+<link rel="canonical" href="https://7yirmi4.com/oyunlar/kelime-avi/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:site_name" content="7yirmi4"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Kelime Avı Oyunu – Online Kelime Bulmaca (Word Search) | 7yirmi4"><meta property="og:description" content="Kelime avı oyna: harf tablosunda gizli kelimeleri bul. 456 Türkçe kelime, kategoriler, kolay-orta-zor seviye. Ücretsiz, sınırsız online kelime bulmaca.">
+<meta property="og:url" content="https://7yirmi4.com/oyunlar/kelime-avi/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#d4121e">
+<style>
+:root{--zemin:#f4f2ee;--kart:#fff;--yazi:#16181d;--soluk:#636875;--cizgi:#e2ded6;--vurgu:#d4121e;--vurgu-yazi:#fff;--yesil:#1f8a4c;--sari:#c99a06}
+@media(prefers-color-scheme:dark){:root{--zemin:#0f1114;--kart:#181b20;--yazi:#eceef2;--soluk:#9aa0ad;--cizgi:#282c34;--vurgu:#ff3b47;--yesil:#3fbf74;--sari:#d9ab1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sar{max-width:1120px;margin:0 auto;padding:0 16px}
+header{background:var(--kart);border-bottom:3px solid var(--vurgu);position:relative;z-index:5}
+.ust{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:900;font-size:30px;letter-spacing:-1.5px;line-height:1}
+.logo b{background:var(--vurgu);color:var(--vurgu-yazi);padding:2px 8px;border-radius:6px;margin-right:2px}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav a{padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;color:var(--soluk)}
+nav a.secili{background:var(--yazi);color:var(--zemin)}
+@media(min-width:760px){nav{flex-wrap:wrap;row-gap:4px}}
+@media(max-width:640px){.sar{padding:0 10px}.logo{font-size:26px}}
+.oyun{max-width:620px;margin:0 auto;padding:16px 14px 8px}
+.yol{font-size:13px;color:var(--soluk);margin:0 0 6px}.yol a:hover{color:var(--vurgu)}
+h1{font-size:28px;line-height:1.15;margin:0 0 4px;letter-spacing:-.5px}
+.alt{color:var(--soluk);margin:0 0 12px;font-size:15px}
+.seviye{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 10px}
+.seviye button{padding:10px 6px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;line-height:1.2}
+.seviye button small{display:block;font-weight:500;font-size:11.5px;color:var(--soluk);margin-top:2px}
+.seviye button.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.seviye button.secili small{color:#ffe1e3}
+.kategoriler{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.kategoriler button{flex:none;padding:6px 12px;border:1px solid var(--cizgi);background:var(--kart);color:var(--soluk);border-radius:999px;font-size:13px;font-weight:600;cursor:pointer}
+.kategoriler button.secili{background:var(--yazi);border-color:var(--yazi);color:var(--zemin)}
+.skor{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.skor div{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:6px 4px;text-align:center}
+.skor b{display:block;font-size:19px;font-variant-numeric:tabular-nums;line-height:1.2}.skor span{font-size:11.5px;color:var(--soluk)}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:14px}
+.kust{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soluk);gap:8px;margin-bottom:8px}
+.etiket{background:var(--vurgu);color:#fff;font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.3px}
+.btn{padding:11px 20px;border-radius:999px;border:1px solid var(--vurgu);background:var(--vurgu);color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.btn.ikincil{background:transparent;color:var(--vurgu)}
+.dugmeler{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.sonuc{display:none;text-align:center;padding:12px 4px 2px}.sonuc.goster{display:block}
+.sonuc h2{margin:0 0 2px;font-size:22px}.sonuc p{margin:0 0 12px;color:var(--soluk)}
+.sure{height:6px;background:var(--cizgi);border-radius:9px;overflow:hidden;margin:0 0 12px}
+.sure i{display:block;height:100%;background:var(--vurgu);width:100%;transition:width .25s linear}
+.secenek{display:grid;gap:8px}
+.secenek button{text-align:left;padding:13px 14px;border:1px solid var(--cizgi);background:var(--zemin);color:var(--yazi);border-radius:12px;font-size:16px;font-weight:600;cursor:pointer;line-height:1.3}
+.secenek button:hover:not(:disabled){border-color:var(--vurgu)}
+.secenek button.dogru{background:var(--yesil);border-color:var(--yesil);color:#fff}
+.secenek button.yanlis{background:var(--vurgu);border-color:var(--vurgu);color:#fff}
+.secenek button:disabled{cursor:default}
+.soru{font-size:20px;font-weight:700;line-height:1.35;margin:4px 0 14px}
+.aciklama{display:none;margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--zemin);font-size:14.5px;color:var(--yazi)}
+.aciklama.goster{display:block}
+.aciklama a{color:var(--vurgu);font-weight:600}
+.perde{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.perde.acik{display:flex}
+.panel{background:var(--kart);color:var(--yazi);width:100%;max-width:520px;border-radius:18px 18px 0 0;padding:16px 16px 22px;max-height:92vh;overflow:auto}
+.panel h3{margin:0 0 10px;font-size:18px;display:flex;justify-content:space-between;align-items:center}
+.panel h3 button{border:0;background:none;color:var(--soluk);font-size:26px;line-height:1;cursor:pointer}
+.onizleme{display:block;width:44%;max-width:200px;margin:0 auto 12px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.platform{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.platform button,.platform a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border:1px solid var(--cizgi);border-radius:12px;background:var(--zemin);color:var(--yazi);font-size:12.5px;font-weight:600;cursor:pointer;text-align:center}
+.platform .ana{grid-column:1/-1;flex-direction:row;justify-content:center;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);border:0;color:#fff;font-size:15px;padding:13px}
+.platform i{font-style:normal;font-size:20px;line-height:1}
+.not{font-size:12px;color:var(--soluk);margin:10px 0 0;text-align:center}
+.bildirim{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--yazi);color:var(--zemin);padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:30}
+.bildirim.goster{opacity:1;transform:translateX(-50%)}
+.seo{max-width:760px;margin:0 auto;padding:18px 16px 40px;line-height:1.65}
+.seo h2{font-size:21px;margin:26px 0 8px;line-height:1.25}.seo h3{font-size:17px;margin:18px 0 4px}
+.seo ul,.seo ol{padding-left:20px}
+.seo table{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);font-size:14.5px}
+.seo th,.seo td{padding:8px 10px;border-bottom:1px solid var(--cizgi);text-align:left}
+.diger{display:flex;flex-wrap:wrap;gap:8px}.diger a{padding:7px 14px;border:1px solid var(--cizgi);border-radius:999px;background:var(--kart);font-weight:600;font-size:14px}.diger a:hover{border-color:var(--vurgu);color:var(--vurgu)}
+footer{border-top:1px solid var(--cizgi);padding:18px 0 28px;color:var(--soluk);font-size:13px;text-align:center}
+footer a{color:var(--vurgu);font-weight:600}
+@media(max-width:420px){h1{font-size:24px}.soru{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="sar"><div class="ust"><a class="logo" href="/" aria-label="7yirmi4 ana sayfa"><b>7</b>yirmi4</a></div><nav aria-label="Bölümler"><a href="/">Tümü</a><a href="/?k=ozet">Günün Özeti</a><a href="/?k=analiz">Analiz</a><a href="/oyunlar/" class="secili">Oyunlar</a><a href="/?k=maclar">Maç Saatleri</a><a href="/?k=rehber">Rehber</a><a href="/?k=gundem">Gündem</a><a href="/?k=ekonomi">Ekonomi</a><a href="/?k=dunya">Dünya</a><a href="/?k=spor">Spor</a><a href="/?k=teknoloji">Teknoloji</a><a href="/?k=siyaset">Siyaset</a><a href="/?k=saglik">Sağlık</a><a href="/?k=magazin">Magazin</a><a href="/?k=yasam">Yaşam</a><a href="/?k=kultur">Kültür-Sanat</a></nav></div></header>
+<main class="oyun">
+  <p class="yol"><a href="/">7yirmi4</a> › <a href="/oyunlar/">Oyunlar</a> › Kelime Avı</p>
+  <h1>Kelime Avı</h1>
+  <p class="alt">Harf tablosuna gizlenen kelimeleri bul.</p>
+  <div class="seviye" role="group" aria-label="Zorluk seviyesi">
+    <button data-s="kolay">Kolay<small>8×8 · 6 kelime</small></button>
+    <button data-s="orta">Orta<small>10×10 · 8 kelime</small></button>
+    <button data-s="zor">Zor<small>12×12 · 10 kelime, her yön</small></button>
+  </div>
+  <div class="kategoriler" id="kategoriler"></div>
+  <div class="skor"><div><b id="s1">0</b><span>Süre</span></div><div><b id="s2">0</b><span>Bulunan</span></div><div><b id="s3">0</b><span>Tamamlanan</span></div><div><b id="s4">0</b><span>En iyi süre</span></div></div>
+  <style>
+  .avi{display:grid;width:min(100%,480px);margin:0 auto 10px;background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden;user-select:none;touch-action:none}
+  .avi div{aspect-ratio:1;display:grid;place-items:center;font-weight:800;font-size:clamp(13px,4.4vw,22px);cursor:pointer}
+  .avi div.sec{background:rgba(212,18,30,.25)} .avi div.bul{background:rgba(31,138,76,.22);color:var(--yesil)}
+  .liste{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 6px}
+  .liste span{padding:4px 10px;border-radius:999px;border:1px solid var(--cizgi);font-weight:700;font-size:13.5px;background:var(--kart)}
+  .liste span.bul{text-decoration:line-through;color:var(--soluk);background:rgba(31,138,76,.1)}
+  </style>
+  <section class="kart" aria-live="polite">
+    <div class="kust"><span class="etiket" id="etiket"></span><span>Sürükle ya da baş ve son harfe dokun</span></div>
+    <div class="avi" id="avi"></div>
+    <div class="liste" id="liste"></div>
+    <div class="sonuc" id="sonuc"><h2 id="sonucBaslik"></h2><p id="sonucMetin"></p>
+      <div class="dugmeler"><button class="btn" id="sonraki">Yeni tablo →</button><button class="btn ikincil" id="paylasAc">Paylaş</button></div></div>
+  </section>
+</main>
+
+<div class="perde" id="perde" role="dialog" aria-modal="true" aria-labelledby="pb">
+  <div class="panel">
+    <h3><span id="pb">Sonucunu paylaş</span><button id="kapat" aria-label="Kapat">×</button></h3>
+    <img class="onizleme" id="onizleme" alt="Paylaşım görseli önizlemesi">
+    <div class="platform">
+      <button class="ana" id="hikaye"><i>◎</i> Instagram / hikayede paylaş</button>
+      <a id="wa" target="_blank" rel="noopener"><i>💬</i>WhatsApp</a>
+      <a id="tw" target="_blank" rel="noopener"><i>𝕏</i>X</a>
+      <a id="fb" target="_blank" rel="noopener"><i>f</i>Facebook</a>
+      <a id="tg" target="_blank" rel="noopener"><i>✈</i>Telegram</a>
+      <button id="indir"><i>⬇</i>Görseli indir</button>
+      <button id="kopyala"><i>⧉</i>Metni kopyala</button>
+    </div>
+    <p class="not">Telefonda "hikayede paylaş" ile Instagram, WhatsApp, Facebook ve TikTok hikayelerine görsel olarak gönderebilirsin. Bilgisayarda görseli indirip paylaşabilirsin.</p>
+  </div>
+</div>
+<div class="bildirim" id="bildirim"></div>
+
+<article class="seo">
+  <h2>Kelime avı oyunu nedir?</h2>
+  <p>Kelime avı (kelime bulmaca, word search), harf tablosuna gizlenmiş kelimeleri bulduğun klasik bir bulmacadır. 7yirmi4 sürümünde genel kültür, spor, coğrafya, bilim ve daha birçok kategoriden 456 Türkçe kelime vardır; her tablo yeniden üretilir, oyun sınırsızdır.</p>
+  <h2>Nasıl oynanır?</h2>
+  <ol><li>Seviye ve kategori seç.</li><li>Bulduğun kelimenin ilk harfinden son harfine parmağını ya da fareni sürükle. İstersen önce ilk harfe, sonra son harfe dokunabilirsin.</li><li>Doğru kelime yeşile boyanır ve listede üstü çizilir. Tüm kelimeleri bulduğunda tablo tamamlanır.</li></ol>
+  <h2>Seviyeler</h2>
+  <ul><li><strong>Kolay:</strong> 8×8 tablo, kelimeler soldan sağa ve yukarıdan aşağı.</li><li><strong>Orta:</strong> 10×10 tablo, çapraz kelimeler de var.</li><li><strong>Zor:</strong> 12×12 tablo, kelimeler sekiz yönde ve tersten de yazılabilir.</li></ul>
+  <h2>Sık sorulan sorular</h2>
+<h3>Kelime avı ücretsiz mi?</h3><p>Evet, ücretsiz ve sınırsızdır.</p><h3>Kelimeler tersten yazılır mı?</h3><p>Zor seviyede kelimeler sağdan sola, aşağıdan yukarı ve çapraz da yazılabilir.</p><h3>Telefonda nasıl seçerim?</h3><p>Parmağını ilk harften son harfe sürükle ya da sırayla ilk ve son harfe dokun.</p>
+  <h2>Diğer oyunlar</h2>
+  <div class="diger"><a href="/oyunlar/adam-asmaca/">Adam Asmaca</a><a href="/oyunlar/kelime-bulmaca/">5 Harfli Kelime Bulmaca</a><a href="/oyunlar/karisik-harf/">Karışık Harf</a><a href="/oyunlar/genel-kultur-yarismasi/">Genel Kültür Yarışması</a><a href="/oyunlar/haftanin-haber-quizi/">Haftanın Haber Quizi</a><a href="/oyunlar/dogru-mu-yanlis-mi/">Doğru mu Yanlış mı?</a><a href="/oyunlar/hangisi-once-oldu/">Hangisi Önce Oldu?</a><a href="/oyunlar/sudoku/">Sudoku</a><a href="/oyunlar/2048-oyunu/">2048</a><a href="/oyunlar/mayin-tarlasi/">Mayın Tarlası</a><a href="/oyunlar/hafiza-oyunu/">Hafıza Kartları</a><a href="/oyunlar/sayi-bulmaca/">Sayı Bulmaca</a><a href="/oyunlar/bir-kelime-bir-islem/">Bir Kelime Bir İşlem</a><a href="/oyunlar/mini-bulmaca/">Mini Bulmaca</a><a href="/oyunlar/kelime-zinciri/">Kelime Zinciri</a><a href="/oyunlar/es-zit-anlamli/">Eş ve Zıt Anlamlı</a><a href="/oyunlar/atasozu-deyim/">Atasözü ve Deyim Tamamlama</a><a href="/oyunlar/bu-kim/">Bu Kim?</a><a href="/oyunlar/bayrak-baskent/">Bayrak ve Başkent</a><a href="/oyunlar/plaka-il-bulmaca/">Plaka Kodu: Hangi İl?</a><a href="/oyunlar/futbolcu-tahmin/">Futbolcu Tahmin</a><a href="/oyunlar/hangisi-daha-buyuk/">Hangisi Daha Büyük?</a><a href="/oyunlar/manset-tamamla/">Manşet Tamamla</a></div>
+</article>
+<footer><div class="sar">© 7yirmi4 · <a href="/">Ana sayfa</a> · <a href="/oyunlar/">Tüm oyunlar</a></div></footer>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["VideoGame", "WebApplication"], "name": "7yirmi4 Kelime Avı", "url": "https://7yirmi4.com/oyunlar/kelime-avi/", "description": "Kelime avı oyna: harf tablosunda gizli kelimeleri bul. 456 Türkçe kelime, kategoriler, kolay-orta-zor seviye. Ücretsiz, sınırsız online kelime bulmaca.", "inLanguage": "tr", "genre": ["Kelime oyunu"], "gamePlatform": "Web tarayıcı", "applicationCategory": "GameApplication", "operatingSystem": "Tümü", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}, "publisher": {"@type": "Organization", "name": "7yirmi4", "url": "https://7yirmi4.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "7yirmi4", "item": "https://7yirmi4.com/"}, {"@type": "ListItem", "position": 2, "name": "Oyunlar", "item": "https://7yirmi4.com/oyunlar/"}, {"@type": "ListItem", "position": 3, "name": "Kelime Avı", "item": "https://7yirmi4.com/oyunlar/kelime-avi/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kelime avı ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, ücretsiz ve sınırsızdır."}}, {"@type": "Question", "name": "Kelimeler tersten yazılır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Zor seviyede kelimeler sağdan sola, aşağıdan yukarı ve çapraz da yazılabilir."}}, {"@type": "Question", "name": "Telefonda nasıl seçerim?", "acceptedAnswer": {"@type": "Answer", "text": "Parmağını ilk harften son harfe sürükle ya da sırayla ilk ve son harfe dokun."}}]}]</script>
+<script>
+{
+const OYUN = "kelime-avi"; const SITE = "https://7yirmi4.com/oyunlar/kelime-avi/";
+
+const $ = id => document.getElementById(id);
+const tr = s => s.toLocaleUpperCase("tr-TR");
+const karistir = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+function depo(k,v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem("7y4-"+OYUN+"-"+k)); localStorage.setItem("7y4-"+OYUN+"-"+k, JSON.stringify(v)); }catch(e){ return null; } }
+function bildir(m){ const b=$("bildirim"); b.textContent=m; b.classList.add("goster"); setTimeout(()=>b.classList.remove("goster"),2000); }
+const P = (()=>{
+  let blob=null, metin="";
+  function gorsel(o){
+    const c=document.createElement("canvas"); c.width=1080; c.height=1920; const g=c.getContext("2d");
+    const gr=g.createLinearGradient(0,0,0,1920); gr.addColorStop(0,"#e01b28"); gr.addColorStop(1,"#8f0a13");
+    g.fillStyle=gr; g.fillRect(0,0,1080,1920);
+    g.fillStyle="rgba(255,255,255,.06)"; g.font="900 150px system-ui,Arial";
+    "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ".split("").forEach((h,i)=>g.fillText(h,(i%6)*190+10,260+Math.floor(i/6)*330));
+    g.textAlign="center";
+    g.fillStyle="#fff"; g.beginPath(); g.roundRect(390,150,300,120,24); g.fill();
+    g.fillStyle="#d4121e"; g.font="900 96px system-ui,Arial"; g.fillText("7",462,245);
+    g.fillStyle="#16181d"; g.font="900 64px system-ui,Arial"; g.fillText("yirmi4",585,236);
+    g.fillStyle="#fff"; g.font="900 104px system-ui,Arial";
+    o.baslik.forEach((s,i)=>g.fillText(s,540,460+i*120));
+    const y0=460+o.baslik.length*120-40;
+    g.font="700 46px system-ui,Arial"; g.fillStyle="rgba(255,255,255,.85)"; g.fillText(o.alt||"",540,y0+40);
+    if(o.cizim) o.cizim(g, y0+100);
+    const kutu=(x,y,deger,etiket)=>{ g.fillStyle="rgba(255,255,255,.14)"; g.beginPath(); g.roundRect(x,y,300,220,28); g.fill(); g.fillStyle="#fff"; g.font="900 96px system-ui,Arial"; g.fillText(String(deger),x+150,y+125); g.font="600 34px system-ui,Arial"; g.fillStyle="rgba(255,255,255,.85)"; g.fillText(etiket,x+150,y+180); };
+    o.kutular.slice(0,3).forEach((k,i)=>kutu(60+i*330,1270,k[0],k[1]));
+    g.fillStyle="#fff"; g.font="800 56px system-ui,Arial"; g.fillText(o.davet||"Sen de dene!",540,1640);
+    g.fillStyle="#fff"; g.beginPath(); g.roundRect(170,1690,740,100,50); g.fill();
+    g.fillStyle="#d4121e"; g.font="800 44px system-ui,Arial"; g.fillText("7yirmi4.com/oyunlar",540,1756);
+    return c;
+  }
+  function ac(o){
+    metin=o.metin; const c=gorsel(o); $("onizleme").src=c.toDataURL("image/png"); c.toBlob(b=>blob=b,"image/png");
+    const t=encodeURIComponent(metin), u=encodeURIComponent(SITE);
+    $("wa").href="https://wa.me/?text="+t; $("tw").href="https://twitter.com/intent/tweet?text="+t;
+    $("fb").href="https://www.facebook.com/sharer/sharer.php?u="+u; $("tg").href="https://t.me/share/url?url="+u+"&text="+t;
+    $("perde").classList.add("acik");
+  }
+  function indir(){ try{ const a=document.createElement("a"); a.href=$("onizleme").src; a.download="7yirmi4-"+OYUN+".png"; document.body.appendChild(a); a.click(); a.remove(); bildir("Görsel indirildi"); }catch(e){ bildir("İndirilemedi"); } }
+  $("kapat").onclick=()=>$("perde").classList.remove("acik");
+  $("perde").onclick=e=>{ if(e.target.id==="perde") $("perde").classList.remove("acik"); };
+  $("indir").onclick=indir;
+  $("kopyala").onclick=async()=>{ try{ await navigator.clipboard.writeText(metin); bildir("Metin kopyalandı"); }catch(e){ bildir("Kopyalanamadı"); } };
+  $("hikaye").onclick=async()=>{
+    try{ if(blob){ const f=new File([blob],"7yirmi4-"+OYUN+".png",{type:"image/png"});
+      if(navigator.canShare && navigator.canShare({files:[f]})){ await navigator.share({files:[f], text:metin}); return; } } }
+    catch(e){ if(e && e.name==="AbortError") return; }
+    indir(); bildir("Görseli indirip hikayene ekleyebilirsin");
+  };
+  return {ac, acik:()=>$("perde").classList.contains("acik")};
+})();
+
+const KEL=[{"w":"DEPREM","i":"Fay hattının kırılmasıyla olur","k":"Gündem"},{"w":"METEOROLOJİ","i":"Hava durumunu bildiren kurum","k":"Gündem"},{"w":"SAĞANAK","i":"Kısa süreli kuvvetli yağış","k":"Gündem"},{"w":"İTFAİYE","i":"Yangına koşan ekip","k":"Gündem"},{"w":"AMBULANS","i":"Hastayı hastaneye taşır","k":"Gündem"},{"w":"KARNE","i":"Dönem sonunda öğrenciye verilir","k":"Gündem"},{"w":"METROBÜS","i":"İstanbul'un ayrı yolda giden otobüsü","k":"Gündem"},{"w":"VAPUR","i":"Boğaz'da yolcu taşır","k":"Gündem"},{"w":"KÖPRÜ","i":"İki yakayı birleştirir","k":"Gündem"},{"w":"TÜNEL","i":"Dağın içinden geçer","k":"Gündem"},{"w":"OTOYOL","i":"Gişeli hızlı yol","k":"Gündem"},{"w":"BAYRAM","i":"Tatil ve ziyaret günleri","k":"Gündem"},{"w":"YILBAŞI","i":"Takvim yaprağı değişir","k":"Gündem"},{"w":"GÖKKUŞAĞI","i":"Yağmurdan sonra yedi renk","k":"Gündem"},{"w":"SEL","i":"Aşırı yağışla gelen su baskını","k":"Gündem"},{"w":"HEYELAN","i":"Toprak kayması","k":"Gündem"},{"w":"FIRTINA","i":"Kuvvetli rüzgar","k":"Gündem"},{"w":"SİS","i":"Görüşü kapatan bulut","k":"Gündem"},{"w":"DOLU","i":"Buz taneli yağış","k":"Gündem"},{"w":"ÇIĞ","i":"Dağdan kopan kar kütlesi","k":"Gündem"},{"w":"TATBİKAT","i":"Afet provası","k":"Gündem"},{"w":"MUHTAR","i":"Mahallenin seçilmiş temsilcisi","k":"Gündem"},{"w":"EHLİYET","i":"Araç kullanma belgesi","k":"Gündem"},{"w":"PASAPORT","i":"Yurt dışına çıkış belgesi","k":"Gündem"},{"w":"VİZE","i":"Başka ülkeye giriş izni","k":"Gündem"},{"w":"ADRES","i":"Evin yeri","k":"Gündem"},{"w":"MANŞET","i":"Gazetenin en büyük başlığı","k":"Gündem"},{"w":"GAZETECİ","i":"Haber peşinde koşar","k":"Gündem"},{"w":"MUHABİR","i":"Olay yerinden haber verir","k":"Gündem"},{"w":"ROPÖRTAJ","i":"Soru cevap görüşmesi","k":"Gündem"},{"w":"MECLİS","i":"Yasalar burada çıkar","k":"Siyaset"},{"w":"SEÇİM","i":"Sandık kurulur","k":"Siyaset"},{"w":"ANAYASA","i":"Devletin temel kanunu","k":"Siyaset"},{"w":"BELEDİYE","i":"Şehrin hizmetlerini yürütür","k":"Siyaset"},{"w":"MİLLETVEKİLİ","i":"Halkın Meclis'teki temsilcisi","k":"Siyaset"},{"w":"KABİNE","i":"Bakanlar topluluğu","k":"Siyaset"},{"w":"CUMHURBAŞKANI","i":"Devletin başı","k":"Siyaset"},{"w":"BAKAN","i":"Bakanlığın başındaki kişi","k":"Siyaset"},{"w":"VALİ","i":"İli yöneten devlet görevlisi","k":"Siyaset"},{"w":"KAYMAKAM","i":"İlçeyi yöneten devlet görevlisi","k":"Siyaset"},{"w":"SANDIK","i":"Oy pusulasının atıldığı kutu","k":"Siyaset"},{"w":"SEÇMEN","i":"Oy kullanan vatandaş","k":"Siyaset"},{"w":"MUHALEFET","i":"İktidarda olmayan partiler","k":"Siyaset"},{"w":"İKTİDAR","i":"Hükümeti kuran taraf","k":"Siyaset"},{"w":"KOALİSYON","i":"Birden fazla partinin hükümeti","k":"Siyaset"},{"w":"REFERANDUM","i":"Halk oylaması","k":"Siyaset"},{"w":"KOMİSYON","i":"Uzman milletvekillerinden oluşan kurul","k":"Siyaset"},{"w":"DOKUNULMAZLIK","i":"Milletvekilinin yargı kalkanı","k":"Siyaset"},{"w":"KURULTAY","i":"Partinin büyük kongresi","k":"Siyaset"},{"w":"BÜTÇE","i":"Meclis her yıl onaylar","k":"Siyaset"},{"w":"DİPLOMAT","i":"Ülkesini yurt dışında temsil eder","k":"Siyaset"},{"w":"BÜYÜKELÇİ","i":"Elçiliğin başındaki kişi","k":"Siyaset"},{"w":"KONSOLOSLUK","i":"Yurt dışındaki vatandaşa hizmet eder","k":"Siyaset"},{"w":"DEMOKRASİ","i":"Halkın yönetimi","k":"Siyaset"},{"w":"CUMHURİYET","i":"1923'te ilan edildi","k":"Siyaset"},{"w":"YARGITAY","i":"Yüksek temyiz mahkemesi","k":"Siyaset"},{"w":"DANIŞTAY","i":"İdari yargının en üst mercii","k":"Siyaset"},{"w":"SAYIŞTAY","i":"Kamu harcamalarını denetler","k":"Siyaset"},{"w":"MİTİNG","i":"Meydanda siyasi toplantı","k":"Siyaset"},{"w":"ENFLASYON","i":"Fiyatlar genel olarak artar","k":"Ekonomi"},{"w":"FAİZ","i":"Paranın kirası","k":"Ekonomi"},{"w":"BORSA","i":"Hisseler burada alınıp satılır","k":"Ekonomi"},{"w":"DÖVİZ","i":"Yabancı para","k":"Ekonomi"},{"w":"İHRACAT","i":"Yurt dışına satış","k":"Ekonomi"},{"w":"İTHALAT","i":"Yurt dışından alım","k":"Ekonomi"},{"w":"VERGİ","i":"Devletin gelir kaynağı","k":"Ekonomi"},{"w":"KDV","i":"Alışverişte fiyata eklenen vergi","k":"Ekonomi"},{"w":"KİRA","i":"Ev sahibine ödenir","k":"Ekonomi"},{"w":"MEVDUAT","i":"Bankadaki birikim","k":"Ekonomi"},{"w":"TEMETTÜ","i":"Şirketin ortaklarına dağıttığı kâr","k":"Ekonomi"},{"w":"BÜYÜME","i":"GSYH'nin artışı","k":"Ekonomi"},{"w":"DURGUNLUK","i":"Ekonominin yavaşlaması","k":"Ekonomi"},{"w":"İŞSİZLİK","i":"İş arayıp bulamama durumu","k":"Ekonomi"},{"w":"FATURA","i":"Elektrik, su, doğalgaz belgesi","k":"Ekonomi"},{"w":"AKARYAKIT","i":"Benzin ve motorin","k":"Ekonomi"},{"w":"MOTORİN","i":"Dizel yakıt","k":"Ekonomi"},{"w":"ZAM","i":"Fiyat artışı","k":"Ekonomi"},{"w":"İNDİRİM","i":"Fiyat düşüşü","k":"Ekonomi"},{"w":"KAMPANYA","i":"Süreli fiyat fırsatı","k":"Ekonomi"},{"w":"TAKSİT","i":"Borcun bölünmüş ödemesi","k":"Ekonomi"},{"w":"BANKA","i":"Para yatırılan kurum","k":"Ekonomi"},{"w":"KUMBARA","i":"Bozuk paraların evi","k":"Ekonomi"},{"w":"BİRİKİM","i":"Kenara ayrılan para","k":"Ekonomi"},{"w":"YATIRIM","i":"Gelecek için para yatırma","k":"Ekonomi"},{"w":"ŞİRKET","i":"Ticari kuruluş","k":"Ekonomi"},{"w":"GİRİŞİMCİ","i":"Kendi işini kuran kişi","k":"Ekonomi"},{"w":"ESNAF","i":"Mahalle dükkanının sahibi","k":"Ekonomi"},{"w":"SÜPERMARKET","i":"Büyük market","k":"Ekonomi"},{"w":"TÜKETİCİ","i":"Ürünü satın alan kişi","k":"Ekonomi"},{"w":"TAHVİL","i":"Borçlanma senedi","k":"Ekonomi"},{"w":"HAZİNE","i":"Devletin kasası","k":"Ekonomi"},{"w":"MAAŞ","i":"Aylık ücret","k":"Ekonomi"},{"w":"İKRAMİYE","i":"Ek ödeme","k":"Ekonomi"},{"w":"SGK","i":"Sosyal güvenlik kurumu","k":"Ekonomi"},{"w":"ATEŞKES","i":"Silahlar susar","k":"Dünya"},{"w":"DİPLOMASİ","i":"Ülkeler arası ilişkiler sanatı","k":"Dünya"},{"w":"NATO","i":"Kuzey Atlantik ittifakı","k":"Dünya"},{"w":"ZİRVE","i":"Liderler bir araya gelir","k":"Dünya"},{"w":"YAPTIRIM","i":"Ekonomik baskı aracı","k":"Dünya"},{"w":"GÖÇMEN","i":"Ülkesini terk eden kişi","k":"Dünya"},{"w":"MÜLTECİ","i":"Savaştan kaçan kişi","k":"Dünya"},{"w":"KREMLİN","i":"Moskova'daki yönetim merkezi","k":"Dünya"},{"w":"BRÜKSEL","i":"AB'nin başkenti sayılır","k":"Dünya"},{"w":"CENEVRE","i":"BM ofislerinin bulunduğu İsviçre kenti","k":"Dünya"},{"w":"KIZILDENİZ","i":"Afrika ile Arabistan arasında","k":"Dünya"},{"w":"KARADENİZ","i":"Kuzey komşumuz deniz","k":"Dünya"},{"w":"AKDENİZ","i":"Güney sahillerimizin denizi","k":"Dünya"},{"w":"AMAZON","i":"Dünyanın en büyük yağmur ormanı","k":"Dünya"},{"w":"HİMALAYALAR","i":"Everest'in bulunduğu sıradağlar","k":"Dünya"},{"w":"KUTUP","i":"Buzullarla kaplı uç bölge","k":"Dünya"},{"w":"BUZUL","i":"Eriyen dev buz kütlesi","k":"Dünya"},{"w":"PETROL","i":"Kara altın","k":"Dünya"},{"w":"DOĞALGAZ","i":"Boru hatlarıyla taşınan yakıt","k":"Dünya"},{"w":"BÜYÜKELÇİLİK","i":"Bir ülkenin başka başkentteki temsilciliği","k":"Dünya"},{"w":"BAŞKENT","i":"Bir ülkenin yönetim merkezi","k":"Dünya"},{"w":"GÜMRÜK","i":"Sınırdaki eşya denetimi","k":"Dünya"},{"w":"KITA","i":"Asya, Avrupa, Afrika","k":"Dünya"},{"w":"EKVATOR","i":"Dünyayı ikiye bölen hayali çizgi","k":"Dünya"},{"w":"KIZILAY","i":"Yardım kuruluşu","k":"Dünya"},{"w":"PENALTI","i":"Beyaz noktadan atılır","k":"Spor"},{"w":"OFSAYT","i":"Hakem yardımcısının bayrağı kalkar","k":"Spor"},{"w":"KALECİ","i":"Elini kullanabilen tek oyuncu","k":"Spor"},{"w":"HAKEM","i":"Düdük onda","k":"Spor"},{"w":"TRİBÜN","i":"Taraftarın yeri","k":"Spor"},{"w":"ŞAMPİYON","i":"Sezon sonunda kupayı kaldırır","k":"Spor"},{"w":"DERBİ","i":"Aynı şehrin rakipleri","k":"Spor"},{"w":"KORNER","i":"Köşe vuruşu","k":"Spor"},{"w":"FORVET","i":"Golcü oyuncu","k":"Spor"},{"w":"TRANSFER","i":"Oyuncu kulüp değiştirir","k":"Spor"},{"w":"UZATMA","i":"Normal sürenin ardından","k":"Spor"},{"w":"KAPTAN","i":"Kolunda pazubant taşır","k":"Spor"},{"w":"STOPER","i":"Savunmanın merkezindeki oyuncu","k":"Spor"},{"w":"KANAT","i":"Çizgiye yakın oynayan oyuncu","k":"Spor"},{"w":"FRİKİK","i":"Serbest vuruşun diğer adı","k":"Spor"},{"w":"ASİST","i":"Gol pasını veren","k":"Spor"},{"w":"VAR","i":"Video yardımcı hakem","k":"Spor"},{"w":"FİKSTÜR","i":"Maç takvimi","k":"Spor"},{"w":"STADYUM","i":"Maçların oynandığı yer","k":"Spor"},{"w":"BASKETBOL","i":"Potaya atılan top","k":"Spor"},{"w":"VOLEYBOL","i":"File üstünden oynanır","k":"Spor"},{"w":"SMAÇ","i":"Voleybolun sert vuruşu","k":"Spor"},{"w":"ÜÇLÜK","i":"Basketbolda uzak atış","k":"Spor"},{"w":"RİBAUND","i":"Basketbolda sekeni toplama","k":"Spor"},{"w":"TENİS","i":"Raket ve kortla oynanır","k":"Spor"},{"w":"GÜREŞ","i":"Ata sporu","k":"Spor"},{"w":"OKÇULUK","i":"Yay ve okla hedefe atış","k":"Spor"},{"w":"YÜZME","i":"Havuzda yapılan spor","k":"Spor"},{"w":"MARATON","i":"Kırk iki kilometrelik koşu","k":"Spor"},{"w":"OLİMPİYAT","i":"Dört yılda bir yapılan büyük oyunlar","k":"Spor"},{"w":"MADALYA","i":"Altın, gümüş, bronz","k":"Spor"},{"w":"PİST","i":"Yarışların yapıldığı yol","k":"Spor"},{"w":"SATRANÇ","i":"Şah mat","k":"Spor"},{"w":"BİSİKLET","i":"İki tekerli yarış aracı","k":"Spor"},{"w":"KAYAK","i":"Karlı dağlarda yapılır","k":"Spor"},{"w":"BAŞROL","i":"Dizinin baş oyuncusu","k":"Magazin"},{"w":"DİZİ","i":"Haftalık bölümlerle yayınlanır","k":"Magazin"},{"w":"REYTİNG","i":"İzlenme ölçüsü","k":"Magazin"},{"w":"YARIŞMA","i":"Kazananı olan program","k":"Magazin"},{"w":"SUNUCU","i":"Programı yöneten kişi","k":"Magazin"},{"w":"ŞARKICI","i":"Sahnede şarkı söyler","k":"Magazin"},{"w":"KONSER","i":"Canlı müzik gösterisi","k":"Magazin"},{"w":"ALBÜM","i":"Şarkılardan oluşan koleksiyon","k":"Magazin"},{"w":"KLİP","i":"Şarkının videosu","k":"Magazin"},{"w":"SAHNE","i":"Sanatçının performans alanı","k":"Magazin"},{"w":"PAPARAZZİ","i":"Ünlülerin peşindeki fotoğrafçı","k":"Magazin"},{"w":"DÜĞÜN","i":"Evlilik kutlaması","k":"Magazin"},{"w":"NİŞAN","i":"Evlilik öncesi söz töreni","k":"Magazin"},{"w":"BALAYI","i":"Evlilik sonrası tatil","k":"Magazin"},{"w":"BOŞANMA","i":"Evliliğin sona ermesi","k":"Magazin"},{"w":"OSCAR","i":"Sinemanın en ünlü ödülü","k":"Magazin"},{"w":"SİNEMA","i":"Beyaz perde","k":"Magazin"},{"w":"GİŞE","i":"Bilet satış yeri","k":"Magazin"},{"w":"FRAGMAN","i":"Filmin tanıtım videosu","k":"Magazin"},{"w":"YÖNETMEN","i":"Filmi yöneten kişi","k":"Magazin"},{"w":"SENARYO","i":"Filmin yazılı metni","k":"Magazin"},{"w":"TAKİPÇİ","i":"Hesabı izleyen kişi","k":"Magazin"},{"w":"FENOMEN","i":"Sosyal medyada çok tanınan kişi","k":"Magazin"},{"w":"HAYRAN","i":"Sanatçının sıkı takipçisi","k":"Magazin"},{"w":"STİL","i":"Giyim tarzı","k":"Magazin"},{"w":"MODA","i":"Dönemin geçerli tarzı","k":"Magazin"},{"w":"DEFİLE","i":"Podyumda kıyafet gösterisi","k":"Magazin"},{"w":"MANKEN","i":"Podyumda yürür","k":"Magazin"},{"w":"KUAFÖR","i":"Saç tasarımcısı","k":"Magazin"},{"w":"MAKYAJ","i":"Yüz güzelleştirme","k":"Magazin"},{"w":"GÖZLÜK","i":"Güneşe karşı ünlülerin aksesuarı","k":"Magazin"},{"w":"TATİL","i":"Ünlülerin yaz kaçamağı","k":"Magazin"},{"w":"YAT","i":"Lüks deniz teknesi","k":"Magazin"},{"w":"BODRUM","i":"Ünlülerin yaz adresi","k":"Magazin"},{"w":"SKANDAL","i":"Olay yaratan gelişme","k":"Magazin"},{"w":"DEDİKODU","i":"Kulaktan kulağa söylenti","k":"Magazin"},{"w":"KOSTÜM","i":"Rol için giyilen kıyafet","k":"Magazin"},{"w":"GRİP","i":"Kış aylarının virüsü","k":"Sağlık"},{"w":"AŞI","i":"Hastalığa karşı koruma","k":"Sağlık"},{"w":"ATEŞ","i":"Vücut sıcaklığının yükselmesi","k":"Sağlık"},{"w":"ÖKSÜRÜK","i":"Boğaz tahrişinin işareti","k":"Sağlık"},{"w":"VİTAMİN","i":"Vücudun ihtiyaç duyduğu besin öğesi","k":"Sağlık"},{"w":"BAĞIŞIKLIK","i":"Vücudun savunma sistemi","k":"Sağlık"},{"w":"TANSİYON","i":"Kan basıncı","k":"Sağlık"},{"w":"KOLESTEROL","i":"Kandaki yağ değeri","k":"Sağlık"},{"w":"UYKU","i":"Günde yedi sekiz saat önerilir","k":"Sağlık"},{"w":"EGZERSİZ","i":"Düzenli hareket","k":"Sağlık"},{"w":"DİYETİSYEN","i":"Beslenme uzmanı","k":"Sağlık"},{"w":"ECZACI","i":"İlaçları verir","k":"Sağlık"},{"w":"REÇETE","i":"Doktorun yazdığı ilaç listesi","k":"Sağlık"},{"w":"MUAYENE","i":"Doktor kontrolü","k":"Sağlık"},{"w":"RANDEVU","i":"Hastaneye gitmeden önce alınır","k":"Sağlık"},{"w":"AMELİYAT","i":"Cerrahi müdahale","k":"Sağlık"},{"w":"HEMŞİRE","i":"Hastaya bakım veren sağlıkçı","k":"Sağlık"},{"w":"CERRAH","i":"Ameliyat yapan doktor","k":"Sağlık"},{"w":"RÖNTGEN","i":"Kemikleri gösteren çekim","k":"Sağlık"},{"w":"TAHLİL","i":"Kan ya da idrar testi","k":"Sağlık"},{"w":"ANTİBİYOTİK","i":"Bakterilere karşı ilaç","k":"Sağlık"},{"w":"ALERJİ","i":"Bağışıklığın aşırı tepkisi","k":"Sağlık"},{"w":"ASTIM","i":"Nefes darlığı hastalığı","k":"Sağlık"},{"w":"MİGREN","i":"Şiddetli baş ağrısı","k":"Sağlık"},{"w":"FİZYOTERAPİ","i":"Hareket ve rehabilitasyon tedavisi","k":"Sağlık"},{"w":"STRES","i":"Modern hayatın yükü","k":"Sağlık"},{"w":"MEDİTASYON","i":"Zihni sakinleştirme","k":"Sağlık"},{"w":"LİF","i":"Sindirime iyi gelir","k":"Sağlık"},{"w":"PROTEİN","i":"Kasların yapı taşı","k":"Sağlık"},{"w":"KALSİYUM","i":"Kemikleri güçlendirir","k":"Sağlık"},{"w":"YÜRÜYÜŞ","i":"En basit egzersiz","k":"Sağlık"},{"w":"HİJYEN","i":"Temizlik kuralları","k":"Sağlık"},{"w":"MASKE","i":"Ağız ve burnu kapatır","k":"Sağlık"},{"w":"UYDU","i":"Yörüngede döner","k":"Teknoloji"},{"w":"ŞİFRE","i":"Hesabın anahtarı","k":"Teknoloji"},{"w":"İNTERNET","i":"Ağların ağı","k":"Teknoloji"},{"w":"ROBOT","i":"Komutla çalışan makine","k":"Teknoloji"},{"w":"BİLGİSAYAR","i":"Masanın üstündeki işlemci","k":"Teknoloji"},{"w":"TABLET","i":"Dokunmatik büyük ekran","k":"Teknoloji"},{"w":"UYGULAMA","i":"Telefona indirilen program","k":"Teknoloji"},{"w":"YAZILIM","i":"Bilgisayara ne yapacağını söyler","k":"Teknoloji"},{"w":"DONANIM","i":"Elle tutulan parçalar","k":"Teknoloji"},{"w":"İŞLEMCİ","i":"Bilgisayarın beyni","k":"Teknoloji"},{"w":"KLAVYE","i":"Tuşlarla yazı yazılır","k":"Teknoloji"},{"w":"FARE","i":"İmleci hareket ettirir","k":"Teknoloji"},{"w":"HOPARLÖR","i":"Ses çıkarır","k":"Teknoloji"},{"w":"KULAKLIK","i":"Sesi yalnızca sen duyarsın","k":"Teknoloji"},{"w":"BATARYA","i":"Enerjiyi depolar","k":"Teknoloji"},{"w":"VİRÜS","i":"Bilgisayarı bozan zararlı yazılım","k":"Teknoloji"},{"w":"GÜNCELLEME","i":"Yazılımın yeni sürümü","k":"Teknoloji"},{"w":"MODEM","i":"İnternet sinyalini eve dağıtır","k":"Teknoloji"},{"w":"DRON","i":"Uzaktan kumandalı hava aracı","k":"Teknoloji"},{"w":"ROKET","i":"Uzaya fırlatılır","k":"Teknoloji"},{"w":"KOD","i":"Programcının yazdığı satırlar","k":"Teknoloji"},{"w":"PROGRAMCI","i":"Yazılım geliştirir","k":"Teknoloji"},{"w":"KAREKOD","i":"Telefonla okutulan kare","k":"Teknoloji"},{"w":"KAHVALTI","i":"Günün ilk öğünü","k":"Yaşam"},{"w":"SİMİT","i":"Susamlı halka","k":"Yaşam"},{"w":"ÇAY","i":"İnce belli bardakta içilir","k":"Yaşam"},{"w":"BAKLAVA","i":"Şerbetli tatlı","k":"Yaşam"},{"w":"MANTI","i":"Küçük hamur bohçaları","k":"Yaşam"},{"w":"LAHMACUN","i":"İnce hamurlu kıymalı","k":"Yaşam"},{"w":"KÖFTE","i":"Kıymadan yapılır","k":"Yaşam"},{"w":"PİLAV","i":"Pirinçten yapılır","k":"Yaşam"},{"w":"DOLMA","i":"İçi doldurulmuş sebze","k":"Yaşam"},{"w":"BÖREK","i":"Yufkadan yapılır","k":"Yaşam"},{"w":"AŞURE","i":"Kırk malzemeli tatlı","k":"Yaşam"},{"w":"LOKUM","i":"Gül aromalı şekerleme","k":"Yaşam"},{"w":"PİKNİK","i":"Doğada yemek","k":"Yaşam"},{"w":"KAMP","i":"Çadırla doğada konaklama","k":"Yaşam"},{"w":"BAHÇE","i":"Çiçek ve sebze yetiştirilen alan","k":"Yaşam"},{"w":"SAKSI","i":"İçinde çiçek büyür","k":"Yaşam"},{"w":"KEDİ","i":"Miyavlar","k":"Yaşam"},{"w":"KÖPEK","i":"Havlar","k":"Yaşam"},{"w":"AKVARYUM","i":"Balıkların camdan evi","k":"Yaşam"},{"w":"KÜTÜPHANE","i":"Kitapların evi","k":"Yaşam"},{"w":"YOGA","i":"Esneme ve nefes egzersizi","k":"Yaşam"},{"w":"SAHİL","i":"Denizle kumun buluştuğu yer","k":"Yaşam"},{"w":"ŞEMSİYE","i":"Yağmurdan korur","k":"Yaşam"},{"w":"MONT","i":"Kışlık dış giysi","k":"Yaşam"},{"w":"ATKI","i":"Boynu sıcak tutar","k":"Yaşam"},{"w":"ELDİVEN","i":"Elleri ısıtır","k":"Yaşam"},{"w":"BULAŞIK","i":"Yemekten sonra yıkanır","k":"Yaşam"},{"w":"TEMİZLİK","i":"Evin bakımı","k":"Yaşam"},{"w":"TARİF","i":"Yemek yapım talimatı","k":"Yaşam"},{"w":"FIRIN","i":"Ekmek burada pişer","k":"Yaşam"},{"w":"MUTFAK","i":"Yemeğin yapıldığı oda","k":"Yaşam"},{"w":"BALKON","i":"Evin açık havadaki köşesi","k":"Yaşam"},{"w":"KOMŞU","i":"Yan dairede oturan","k":"Yaşam"},{"w":"MAHALLE","i":"Komşuların yaşadığı semt","k":"Yaşam"},{"w":"HEDİYE","i":"Paketlenip verilir","k":"Yaşam"},{"w":"TİYATRO","i":"Sahnede canlı oyun","k":"Kültür Sanat"},{"w":"OPERA","i":"Şarkılı sahne eseri","k":"Kültür Sanat"},{"w":"BALE","i":"Dansla anlatılan hikaye","k":"Kültür Sanat"},{"w":"ORKESTRA","i":"Şefin yönettiği müzisyenler","k":"Kültür Sanat"},{"w":"SENFONİ","i":"Orkestra için büyük eser","k":"Kültür Sanat"},{"w":"BAĞLAMA","i":"Telli halk çalgısı","k":"Kültür Sanat"},{"w":"NEY","i":"Kamıştan yapılan üflemeli çalgı","k":"Kültür Sanat"},{"w":"KEMAN","i":"Yay ile çalınır","k":"Kültür Sanat"},{"w":"PİYANO","i":"Siyah beyaz tuşlu çalgı","k":"Kültür Sanat"},{"w":"DAVUL","i":"Bayramlarda ve ramazanda çalınır","k":"Kültür Sanat"},{"w":"RESSAM","i":"Tuval üzerine çalışır","k":"Kültür Sanat"},{"w":"TUVAL","i":"Resmin yapıldığı bez","k":"Kültür Sanat"},{"w":"HEYKEL","i":"Taş ya da metalden sanat eseri","k":"Kültür Sanat"},{"w":"MÜZE","i":"Eserlerin sergilendiği yer","k":"Kültür Sanat"},{"w":"SERGİ","i":"Eserlerin gösterimi","k":"Kültür Sanat"},{"w":"GALERİ","i":"Sanat eserlerinin satıldığı mekan","k":"Kültür Sanat"},{"w":"ROMAN","i":"Uzun düzyazı eser","k":"Kültür Sanat"},{"w":"ŞİİR","i":"Dizelerden oluşur","k":"Kültür Sanat"},{"w":"ŞAİR","i":"Şiir yazar","k":"Kültür Sanat"},{"w":"YAZAR","i":"Kitap yazar","k":"Kültür Sanat"},{"w":"YAYINEVİ","i":"Kitapları basar","k":"Kültür Sanat"},{"w":"EBRU","i":"Su üzerine boyayla yapılan sanat","k":"Kültür Sanat"},{"w":"MİNYATÜR","i":"Küçük boyutlu resim sanatı","k":"Kültür Sanat"},{"w":"ÇİNİ","i":"Desenli seramik","k":"Kültür Sanat"},{"w":"HALI","i":"El dokuması yer örtüsü","k":"Kültür Sanat"},{"w":"KİLİM","i":"Havsız dokuma","k":"Kültür Sanat"},{"w":"KARAGÖZ","i":"Gölge oyunu kahramanı","k":"Kültür Sanat"},{"w":"MEDDAH","i":"Tek kişilik hikaye anlatıcısı","k":"Kültür Sanat"},{"w":"DESTAN","i":"Kahramanlık anlatısı","k":"Kültür Sanat"},{"w":"MASAL","i":"Bir varmış bir yokmuş","k":"Kültür Sanat"},{"w":"FESTİVAL","i":"Sanat ve müzik şenliği","k":"Kültür Sanat"},{"w":"FOTOĞRAF","i":"Anı ölümsüzleştirir","k":"Kültür Sanat"},{"w":"BELGESEL","i":"Gerçek olayları anlatan film","k":"Kültür Sanat"},{"w":"ANİMASYON","i":"Çizgi film","k":"Kültür Sanat"},{"w":"MİMAR","i":"Binaları tasarlar","k":"Kültür Sanat"},{"w":"KAPADOKYA","i":"Peri bacalarıyla ünlü","k":"Kültür Sanat"},{"w":"GÖBEKLİTEPE","i":"Bilinen en eski tapınak alanı","k":"Kültür Sanat"},{"w":"AYASOFYA","i":"İstanbul'un bin beş yüz yıllık yapısı","k":"Kültür Sanat"},{"w":"ATOM","i":"Maddenin yapı taşı","k":"Bilim"},{"w":"MOLEKÜL","i":"Atomların birleşimi","k":"Bilim"},{"w":"HÜCRE","i":"Canlının en küçük birimi","k":"Bilim"},{"w":"GEN","i":"Kalıtım bilgisi taşır","k":"Bilim"},{"w":"DNA","i":"Çift sarmal yapı","k":"Bilim"},{"w":"EVRİM","i":"Canlıların zamanla değişimi","k":"Bilim"},{"w":"FOTOSENTEZ","i":"Bitkilerin besin üretimi","k":"Bilim"},{"w":"OKSİJEN","i":"Soluduğumuz gaz","k":"Bilim"},{"w":"KARBONDİOKSİT","i":"Verdiğimiz nefes","k":"Bilim"},{"w":"YERÇEKİMİ","i":"Elmayı yere düşürür","k":"Bilim"},{"w":"GEZEGEN","i":"Yıldızın etrafında döner","k":"Bilim"},{"w":"GALAKSİ","i":"Milyarlarca yıldız","k":"Bilim"},{"w":"SAMANYOLU","i":"Bizim galaksimiz","k":"Bilim"},{"w":"TELESKOP","i":"Uzak cisimleri yakınlaştırır","k":"Bilim"},{"w":"MİKROSKOP","i":"Küçük şeyleri büyütür","k":"Bilim"},{"w":"LABORATUVAR","i":"Deneylerin yapıldığı yer","k":"Bilim"},{"w":"DENEY","i":"Bilimsel test","k":"Bilim"},{"w":"HİPOTEZ","i":"Test edilecek varsayım","k":"Bilim"},{"w":"MATEMATİK","i":"Sayıların bilimi","k":"Bilim"},{"w":"GEOMETRİ","i":"Şekillerin bilimi","k":"Bilim"},{"w":"FİZİK","i":"Madde ve enerjinin bilimi","k":"Bilim"},{"w":"KİMYA","i":"Maddelerin dönüşümü","k":"Bilim"},{"w":"BİYOLOJİ","i":"Canlıların bilimi","k":"Bilim"},{"w":"ASTRONOMİ","i":"Gök cisimlerinin bilimi","k":"Bilim"},{"w":"JEOLOJİ","i":"Yer bilimi","k":"Bilim"},{"w":"ELEKTRİK","i":"Kablolardan akan enerji","k":"Bilim"},{"w":"MIKNATIS","i":"Demiri çeker","k":"Bilim"},{"w":"VOLKAN","i":"Lav püskürtür","k":"Bilim"},{"w":"FOSİL","i":"Taşlaşmış canlı kalıntısı","k":"Bilim"},{"w":"DİNOZOR","i":"Milyonlarca yıl önce yaşadı","k":"Bilim"},{"w":"EKOSİSTEM","i":"Canlı ve cansız çevre bütünü","k":"Bilim"},{"w":"BİYOÇEŞİTLİLİK","i":"Canlı türlerinin zenginliği","k":"Bilim"},{"w":"NÖRON","i":"Sinir hücresi","k":"Bilim"},{"w":"BEYİN","i":"Düşünme merkezi","k":"Bilim"},{"w":"KALP","i":"Kanı pompalar","k":"Bilim"},{"w":"İSKELET","i":"Vücudun kemik çatısı","k":"Bilim"},{"w":"ELEMENT","i":"Tek tür atomdan oluşan madde","k":"Bilim"},{"w":"KUANTUM","i":"Atom altı dünyanın fiziği","k":"Bilim"},{"w":"ANKARA","i":"Türkiye'nin başkenti","k":"Genel Kültür"},{"w":"İSTANBUL","i":"İki kıtaya yayılan şehir","k":"Genel Kültür"},{"w":"ATATÜRK","i":"Cumhuriyet'in kurucusu","k":"Genel Kültür"},{"w":"MEVLANA","i":"Konya'daki büyük mutasavvıf","k":"Genel Kültür"},{"w":"KANUNİ","i":"Muhteşem Süleyman'ın lakabı","k":"Genel Kültür"},{"w":"OSMANLI","i":"Altı yüz yıllık imparatorluk","k":"Genel Kültür"},{"w":"SELÇUKLU","i":"Malazgirt zaferini kazanan devlet","k":"Genel Kültür"},{"w":"MALAZGİRT","i":"1071 zaferi","k":"Genel Kültür"},{"w":"ÇANAKKALE","i":"Geçilmez dediğimiz cephe","k":"Genel Kültür"},{"w":"LOZAN","i":"Barış antlaşmasının imzalandığı İsviçre kenti","k":"Genel Kültür"},{"w":"TBMM","i":"23 Nisan 1920'de açıldı","k":"Genel Kültür"},{"w":"KIZILIRMAK","i":"Türkiye'nin en uzun nehri","k":"Genel Kültür"},{"w":"FIRAT","i":"Mezopotamya'nın iki nehrinden biri","k":"Genel Kültür"},{"w":"DİCLE","i":"Fırat'ın kardeşi nehir","k":"Genel Kültür"},{"w":"PAMUKKALE","i":"Beyaz travertenleriyle ünlü","k":"Genel Kültür"},{"w":"TRUVA","i":"Tahta atıyla ünlü antik kent","k":"Genel Kültür"},{"w":"BOĞAZİÇİ","i":"İstanbul'u ikiye ayırır","k":"Genel Kültür"},{"w":"SEKİZ","i":"Ahtapotun kol sayısı","k":"Genel Kültür"},{"w":"YEDİ","i":"Haftadaki gün sayısı","k":"Genel Kültür"},{"w":"YÜZYIL","i":"Yüz yıllık dönem","k":"Genel Kültür"},{"w":"EKİNOKS","i":"Gece ile gündüzün eşitlendiği gün","k":"Genel Kültür"},{"w":"EINSTEIN","i":"Görelilik kuramının sahibi","k":"Genel Kültür"},{"w":"ARŞİMET","i":"Buldum diye bağırdığı anlatılır","k":"Genel Kültür"},{"w":"GALİLEO","i":"Dünya yine de dönüyor","k":"Genel Kültür"},{"w":"EDİSON","i":"Ampulü geliştirdi","k":"Genel Kültür"},{"w":"MOZART","i":"Çocuk dahi besteci","k":"Genel Kültür"},{"w":"BEETHOVEN","i":"Sağır olduğu hâlde beste yaptı","k":"Genel Kültür"},{"w":"SHAKESPEARE","i":"Hamlet'in yazarı","k":"Genel Kültür"},{"w":"CERVANTES","i":"Don Kişot'un yazarı","k":"Genel Kültür"},{"w":"TOLSTOY","i":"Savaş ve Barış'ın yazarı","k":"Genel Kültür"},{"w":"PİRAMİTLER","i":"Mısır'daki firavun mezarları","k":"Genel Kültür"},{"w":"KOLEZYUM","i":"Roma'daki antik arena","k":"Genel Kültür"},{"w":"PENGUEN","i":"Uçamayan kutup kuşu","k":"Genel Kültür"},{"w":"ZÜRAFA","i":"En uzun boylu kara hayvanı","k":"Genel Kültür"},{"w":"FİL","i":"En büyük kara hayvanı","k":"Genel Kültür"},{"w":"ÇİTA","i":"En hızlı kara hayvanı","k":"Genel Kültür"},{"w":"KARTAL","i":"Gökyüzünün avcısı","k":"Genel Kültür"},{"w":"BAYKUŞ","i":"Gece uyumayan kuş","k":"Genel Kültür"},{"w":"YUNUS","i":"Zeki deniz memelisi","k":"Genel Kültür"},{"w":"KARINCA","i":"Çalışkanlığın sembolü","k":"Genel Kültür"},{"w":"KELEBEK","i":"Tırtılken başlar","k":"Genel Kültür"},{"w":"ARSLAN","i":"Ormanlar kralı denir","k":"Genel Kültür"},{"w":"LALE","i":"İstanbul'un bahar çiçeği","k":"Genel Kültür"},{"w":"ZEYTİN","i":"Ege'nin ağacı","k":"Genel Kültür"},{"w":"ÇINAR","i":"Asırlık gölgeli ağaç","k":"Genel Kültür"},{"w":"SEKOYA","i":"Dünyanın en uzun ağaçlarından","k":"Genel Kültür"},{"w":"KAKTÜS","i":"Çölde yaşayan dikenli bitki","k":"Genel Kültür"},{"w":"ELMAS","i":"En sert doğal madde","k":"Genel Kültür"},{"w":"ALTIN","i":"Sarı değerli maden","k":"Genel Kültür"},{"w":"GÜMÜŞ","i":"Gri parlak değerli maden","k":"Genel Kültür"},{"w":"BAKIR","i":"Elektrik kablolarının metali","k":"Genel Kültür"},{"w":"DEMİR","i":"Çeliğin ana maddesi","k":"Genel Kültür"},{"w":"BOR","i":"Türkiye'nin rezervleriyle öne çıkan madeni","k":"Genel Kültür"},{"w":"GÜNEŞ","i":"Bize en yakın yıldız","k":"Genel Kültür"},{"w":"AY","i":"Dünya'nın uydusu","k":"Genel Kültür"},{"w":"MARS","i":"Kızıl gezegen","k":"Genel Kültür"},{"w":"JÜPİTER","i":"En büyük gezegen","k":"Genel Kültür"},{"w":"SATÜRN","i":"Halkalarıyla ünlü gezegen","k":"Genel Kültür"},{"w":"VENÜS","i":"Çoban yıldızı","k":"Genel Kültür"},{"w":"MERKÜR","i":"Güneş'e en yakın gezegen","k":"Genel Kültür"},{"w":"DÜNYA","i":"Üzerinde yaşadığımız gezegen","k":"Genel Kültür"},{"w":"TAKIMYILDIZ","i":"Yıldızlardan oluşan şekil","k":"Genel Kültür"},{"w":"ALFABE","i":"Harflerin sırası","k":"Genel Kültür"},{"w":"SÖZLÜK","i":"Kelimelerin anlamını verir","k":"Genel Kültür"},{"w":"ANSİKLOPEDİ","i":"Her konuda bilgi kitabı","k":"Genel Kültür"},{"w":"ATASÖZÜ","i":"Damlaya damlaya göl olur","k":"Genel Kültür"},{"w":"DEYİM","i":"Etekleri zil çalmak","k":"Genel Kültür"},{"w":"BİLMECE","i":"Bil bakalım ne","k":"Genel Kültür"},{"w":"TEKERLEME","i":"Hızlı söylenmesi zor söz","k":"Genel Kültür"},{"w":"PUSULA","i":"Kuzeyi gösterir","k":"Genel Kültür"},{"w":"HARİTA","i":"Dünyanın kağıt üstündeki hali","k":"Genel Kültür"},{"w":"KÜRE","i":"Dünyanın masa üstü modeli","k":"Genel Kültür"},{"w":"TAKVİM","i":"Günleri gösterir","k":"Genel Kültür"},{"w":"MATBAA","i":"Gutenberg'in icadı","k":"Genel Kültür"},{"w":"TELEFON","i":"Graham Bell'in icadı","k":"Genel Kültür"},{"w":"ÇARK","i":"İnsanlığın en eski icatlarından","k":"Genel Kültür"},{"w":"PENİSİLİN","i":"Fleming'in bulduğu ilaç","k":"Genel Kültür"},{"w":"OLİMPOS","i":"Yunan tanrılarının dağı","k":"Genel Kültür"},{"w":"ZEUS","i":"Yunan tanrılarının başı","k":"Genel Kültür"},{"w":"HERKÜL","i":"On iki görevi olan kahraman","k":"Genel Kültür"},{"w":"KÖROĞLU","i":"Bolu Beyi'ne kafa tutan halk kahramanı","k":"Genel Kültür"},{"w":"KELOĞLAN","i":"Masalların kurnaz kahramanı","k":"Genel Kültür"},{"w":"FUZULİ","i":"Leyla ile Mecnun'un şairi","k":"Genel Kültür"},{"w":"BARBAROS","i":"Preveze zaferinin amirali","k":"Genel Kültür"},{"w":"HEZARFEN","i":"Galata Kulesi'nden uçtuğu anlatılır","k":"Genel Kültür"},{"w":"DOLMABAHÇE","i":"Boğaz kıyısındaki saray","k":"Genel Kültür"},{"w":"KAPALIÇARŞI","i":"Dünyanın en eski çarşılarından","k":"Genel Kültür"},{"w":"UNESCO","i":"Dünya mirası listesini tutar","k":"Genel Kültür"},{"w":"MİLYON","i":"Altı sıfırlı sayı","k":"Genel Kültür"},{"w":"MİLYAR","i":"Dokuz sıfırlı sayı","k":"Genel Kültür"},{"w":"ÜÇGEN","i":"Üç kenarlı şekil","k":"Genel Kültür"},{"w":"KARE","i":"Dört kenarı eşit","k":"Genel Kültür"},{"w":"DAİRE","i":"Yarıçapı olan şekil","k":"Genel Kültür"},{"w":"GÖKDELEN","i":"Bulutlara uzanan bina","k":"Genel Kültür"},{"w":"DENİZFENERİ","i":"Gemilere yol gösterir","k":"Genel Kültür"},{"w":"DENİZALTI","i":"Su altında giden gemi","k":"Genel Kültür"},{"w":"UÇAK","i":"Wright kardeşlerin uçurduğu","k":"Genel Kültür"},{"w":"TREN","i":"Raylarda gider","k":"Genel Kültür"}];const KATS=["Genel Kültür","Bilim","Dünya","Ekonomi","Gündem","Kültür Sanat","Magazin","Sağlık","Siyaset","Spor","Teknoloji","Yaşam"];
+
+let ayar = depo("ayar") || {seviye:"orta"};
+const SEVAD={kolay:"Kolay",orta:"Orta",zor:"Zor"};
+function seviyeKur(cb){ document.querySelectorAll(".seviye button").forEach(b=>{ b.classList.toggle("secili", b.dataset.s===ayar.seviye); b.onclick=()=>{ ayar.seviye=b.dataset.s; depo("ayar",ayar); seviyeKur(cb); cb(); }; }); }
+function sonucGoster(b,m){ $("sonucBaslik").textContent=b; $("sonucMetin").textContent=m; $("sonuc").classList.add("goster"); }
+function sonucGizle(){ $("sonuc").classList.remove("goster"); }
+const sureYaz = s => Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function siradan(havuz, anahtar, kimlik){
+  const g=new Set(depo("g-"+anahtar)||[]); let aday=havuz.filter(x=>!g.has(kimlik(x)));
+  if(!aday.length){ g.clear(); aday=havuz.slice(); }
+  const sec=aday[Math.floor(Math.random()*aday.length)]; g.add(kimlik(sec)); depo("g-"+anahtar,[...g]); return sec; }
+
+const AY={kolay:[8,6,[[0,1],[1,0]]],orta:[10,8,[[0,1],[1,0],[1,1]]],zor:[12,10,[[0,1],[1,0],[1,1],[-1,1],[0,-1],[-1,0],[-1,-1],[1,-1]]]};
+let kat=depo("kat")||"Karışık", N=8, harf=[], kelimeler=[], bulunan=new Set(), bulHucre=new Set(), bas=-1, sec=[], sure=0, zam=null, bitti=false;
+let ist=depo("ist")||{tamam:0,enIyi:{}};
+function katKur(){ const k=["Karışık",...KATS]; $("kategoriler").innerHTML=k.map(x=>`<button class="${x===kat?"secili":""}" data-k="${x}">${x}</button>`).join("");
+  $("kategoriler").querySelectorAll("button").forEach(b=>b.onclick=()=>{ kat=b.dataset.k; depo("kat",kat); katKur(); yeni(); }); }
+function yeni(){
+  const [n,adet,yon]=AY[ayar.seviye]; N=n; clearInterval(zam); zam=null; sure=0; bitti=false; bulunan=new Set(); bulHucre=new Set(); sec=[]; bas=-1; sonucGizle();
+  for(let deneme=0;deneme<30;deneme++){
+    harf=Array(N*N).fill(""); kelimeler=[];
+    const havuz=karistir(KEL.filter(x=>(kat==="Karışık"||x.k===kat)&&x.w.length>=3&&x.w.length<=N));
+    for(const x of havuz){ if(kelimeler.length>=adet) break; if(kelimeler.some(k=>k.w===x.w)) continue; if(yerlestir(x.w,yon)) kelimeler.push(x); }
+    if(kelimeler.length>=Math.min(adet,4)) break;
+  }
+  harf=harf.map(h=>h||ALF[Math.floor(Math.random()*ALF.length)]);
+  $("etiket").textContent=kat; $("avi").style.gridTemplateColumns=`repeat(${N},1fr)`; ciz();
+}
+const ALF="AAABCÇDEEEFGĞHIIİİKKLLMMNNOÖPRRSSŞTTUUÜVYZ";
+function yerlestir(w,yon){
+  for(let t=0;t<120;t++){ const [dr,dc]=yon[Math.floor(Math.random()*yon.length)]; const r0=Math.floor(Math.random()*N), c0=Math.floor(Math.random()*N);
+    const re=r0+dr*(w.length-1), ce=c0+dc*(w.length-1); if(re<0||re>=N||ce<0||ce>=N) continue;
+    let ok=true; for(let i=0;i<w.length;i++){ const h=harf[(r0+dr*i)*N+c0+dc*i]; if(h&&h!==w[i]){ ok=false; break; } }
+    if(!ok) continue; for(let i=0;i<w.length;i++) harf[(r0+dr*i)*N+c0+dc*i]=w[i]; return true; }
+  return false;
+}
+function skorYaz(){ $("s1").textContent=sureYaz(sure); $("s2").textContent=bulunan.size+"/"+kelimeler.length; $("s3").textContent=ist.tamam; const e=ist.enIyi[ayar.seviye]; $("s4").textContent=e?sureYaz(e):"-"; }
+function ciz(){
+  $("avi").innerHTML=harf.map((h,i)=>`<div data-i="${i}" class="${bulHucre.has(i)?"bul":""} ${sec.includes(i)?"sec":""}">${h}</div>`).join("");
+  $("liste").innerHTML=kelimeler.map(k=>`<span class="${bulunan.has(k.w)?"bul":""}" title="${k.i}">${k.w}</span>`).join(""); skorYaz();
+}
+function hat(a,b){ const ra=Math.floor(a/N), ca=a%N, rb=Math.floor(b/N), cb=b%N, dr=Math.sign(rb-ra), dc=Math.sign(cb-ca), L=Math.max(Math.abs(rb-ra),Math.abs(cb-ca));
+  if(!(ra===rb||ca===cb||Math.abs(rb-ra)===Math.abs(cb-ca))) return [a]; return [...Array(L+1)].map((_,i)=>(ra+dr*i)*N+ca+dc*i); }
+function secCiz(){ $("avi").querySelectorAll("div").forEach((d,i)=>d.classList.toggle("sec",sec.includes(i))); }
+function bitir(){
+  const s=sec.map(i=>harf[i]).join(""), ters=[...s].reverse().join("");
+  const k=kelimeler.find(k=>!bulunan.has(k.w)&&(k.w===s||k.w===ters));
+  if(k){ bulunan.add(k.w); sec.forEach(i=>bulHucre.add(i)); bildir(k.w+" ✓"); }
+  sec=[]; bas=-1; ciz();
+  if(bulunan.size===kelimeler.length&&!bitti){ bitti=true; clearInterval(zam); ist.tamam++; const e=ist.enIyi[ayar.seviye]; const rekor=!e||sure<e; if(rekor) ist.enIyi[ayar.seviye]=sure; depo("ist",ist); skorYaz();
+    sonucGoster(rekor?"Yeni rekor! 🏆":"Hepsini buldun! 🎉", `${kelimeler.length} kelime ${sureYaz(sure)} sürede bulundu`); }
+}
+function baslat(){ if(!zam&&!bitti) zam=setInterval(()=>{ if(!bitti){ sure++; skorYaz(); } },1000); }
+const hucre=e=>{ const el=document.elementFromPoint(e.clientX,e.clientY); return el&&el.parentElement===$("avi")?+el.dataset.i:-1; };
+let surukle=false, hareketti=false;
+$("avi").addEventListener("pointerdown",e=>{ const i=hucre(e); if(i<0||bitti) return; baslat(); e.preventDefault();
+  if(bas>=0&&!surukle){ sec=hat(bas,i); hareketti=true; bitir(); return; }
+  bas=i; sec=[i]; surukle=true; hareketti=false; secCiz(); });
+$("avi").addEventListener("pointermove",e=>{ if(!surukle) return; const i=hucre(e); if(i<0) return; if(i!==bas) hareketti=true; sec=hat(bas,i); secCiz(); });
+addEventListener("pointerup",()=>{ if(!surukle) return; surukle=false; if(hareketti) bitir(); });
+$("sonraki").onclick=yeni;
+$("paylasAc").onclick=()=>P.ac({baslik:["KELİME","AVI"], alt:SEVAD[ayar.seviye]+" · "+kat, kutular:[[bulunan.size+"/"+kelimeler.length,"Bulunan"],[sureYaz(sure),"Süre"],[ist.tamam,"Tamamlanan"]], davet:"Sen kaç saniyede bulursun?",
+  metin:`7yirmi4 Kelime Avı (${SEVAD[ayar.seviye]}) 🔎 ${bulunan.size}/${kelimeler.length} kelime · ${sureYaz(sure)}\nSen de dene 👉 ${SITE}`});
+katKur(); seviyeKur(yeni); yeni();
+
+}
+</script>
+</body>
+</html>
