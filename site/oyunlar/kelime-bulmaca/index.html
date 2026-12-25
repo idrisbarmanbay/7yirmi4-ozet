@@ -22,7 +22,7 @@ body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.5 system-ui,
 a{color:inherit;text-decoration:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .sar{max-width:1120px;margin:0 auto;padding:0 16px}
-header{background:var(--kart);border-bottom:3px solid var(--vurgu);position:sticky;top:0;z-index:5}
+header{background:var(--kart);border-bottom:3px solid var(--vurgu);position:relative;z-index:5}
 .ust{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
 .logo{font-weight:900;font-size:30px;letter-spacing:-1.5px;line-height:1}
 .logo b{background:var(--vurgu);color:var(--vurgu-yazi);padding:2px 8px;border-radius:6px;margin-right:2px}
@@ -94,10 +94,16 @@ footer a{color:var(--vurgu);font-weight:600}
 <main class="oyun">
   <p class="yol"><a href="/">7yirmi4</a> › <a href="/oyunlar/">Oyunlar</a> › 5 Harfli Kelime Bulmaca</p>
   <h1>5 Harfli Kelime Bulmaca</h1>
-  <p class="alt">5 harfi yaz, tahminin kendiliğinden gönderilsin. Renkler sana yol gösterir; 6 denemede kelimeyi bul.</p>
+  <p class="alt">5 harfi yaz, satırın yanındaki ONAYLA düğmesine bas. Renkler sana yol gösterir; 6 denemede kelimeyi bul.</p>
   <style>
-  .izgara{display:grid;grid-template-rows:repeat(6,1fr);gap:6px;width:min(330px,100%,calc((100vh - 330px) * .83));width:min(330px,100%,calc((100dvh - 330px) * .83));margin:4px auto 12px}
-  .satir{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+  .izgara{display:grid;grid-template-rows:repeat(6,1fr);gap:6px;width:min(410px,100%,calc((100vh - 330px) * .83 + 80px));width:min(410px,100%,calc((100dvh - 330px) * .83 + 80px));margin:4px auto 12px}
+  .satir{display:grid;grid-template-columns:repeat(5,1fr) 74px;gap:6px;align-items:center}
+  .onay{height:100%;max-height:64px;border:0;border-radius:10px;background:var(--vurgu);color:#fff;font-weight:800;font-size:13px;cursor:pointer;padding:0 4px;line-height:1.15}
+  .onay:disabled{background:var(--cizgi);color:var(--soluk);cursor:default}
+  .onay.hazir{animation:nabiz 1s infinite}
+  .ust-arac{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 8px}
+  .ust-arac .lejant{margin:0;justify-content:flex-start}
+  #yeniBtn{flex:none;padding:7px 12px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:999px;font-weight:700;font-size:13px;cursor:pointer}
   .satir.salla{animation:salla .4s}
   @keyframes salla{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
   .kutu{aspect-ratio:1;border:2px solid var(--cizgi);border-radius:8px;display:grid;place-items:center;font-size:clamp(18px,7vw,28px);font-weight:900;background:var(--kart)}
@@ -111,6 +117,8 @@ footer a{color:var(--vurgu);font-weight:600}
   .sira button.genis{max-width:70px;flex:1.6 1 0;font-size:12px}
   .sira button.y{background:var(--yesil);color:#fff}.sira button.s{background:var(--sari);color:#fff}.sira button.g{background:var(--soluk);color:#fff;opacity:.6}
   .sira button.yok{opacity:.3;cursor:default}
+  #girBtn:disabled{opacity:.35;cursor:default} #girBtn.hazir{animation:nabiz 1s infinite}
+  @keyframes nabiz{50%{transform:scale(1.06)}}
   .istat{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 10px}
   .istat div{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:6px 4px;text-align:center}.istat b{display:block;font-size:19px}.istat span{font-size:11.5px;color:var(--soluk)}
   .lejant{display:flex;gap:10px;justify-content:center;font-size:12.5px;color:var(--soluk);margin:0 0 8px;flex-wrap:wrap}
@@ -118,7 +126,7 @@ footer a{color:var(--vurgu);font-weight:600}
   </style>
   <div class="istat"><div><b id="oynanan">0</b><span>Oynanan</span></div><div><b id="oran">0</b><span>Kazanma %</span></div><div><b id="seri">0</b><span>Seri</span></div><div><b id="enIyi">0</b><span>En iyi seri</span></div></div>
   <section class="kart" id="oyunKart" aria-live="polite">
-    <div class="lejant"><span><i style="background:var(--yesil)"></i>Doğru yerde</span><span><i style="background:var(--sari)"></i>Kelimede var, yeri yanlış</span><span><i style="background:var(--soluk)"></i>Kelimede yok</span></div>
+    <div class="ust-arac"><div class="lejant"><span><i style="background:var(--yesil)"></i>Doğru yerde</span><span><i style="background:var(--sari)"></i>Kelimede var, yeri yanlış</span><span><i style="background:var(--soluk)"></i>Kelimede yok</span></div></div>
     <input id="gizli" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" aria-label="Tahmin yaz" value=" " style="position:absolute;opacity:0;width:1px;height:1px;font-size:16px;border:0;padding:0;pointer-events:none">
     <div class="izgara" id="izgara" style="cursor:text" title="Yazmak için dokun"></div>
     <p id="durumYazi" role="status" style="min-height:22px;margin:-4px 0 8px;text-align:center;font-weight:700;font-size:14px;color:var(--vurgu)"></p>
@@ -150,7 +158,7 @@ footer a{color:var(--vurgu);font-weight:600}
   <h2>5 harfli kelime bulmaca nedir?</h2>
   <p>6 denemede 5 harfli gizli Türkçe kelimeyi bulmaya çalıştığın, Wordle benzeri bir <strong>kelime tahmin oyunu</strong>dur. Her tahminden sonra harfler renklenir ve sana ipucu verir. 7yirmi4 sürümünde kelime sınırı yoktur: bir kelimeyi bitirince hemen yenisine geçebilirsin.</p>
   <h2>Nasıl oynanır?</h2>
-  <ol><li>Türkçe Q klavyeyle 5 harfli bir kelime yaz; 5. harfi yazınca tahminin kendiliğinden gönderilir, Enter'a basmana gerek yok.</li><li><strong>Yeşil</strong>: harf kelimede var ve doğru yerde. <strong>Sarı</strong>: harf kelimede var ama başka yerde. <strong>Gri</strong>: harf kelimede yok.</li><li>İpuçlarını kullanarak 6 deneme içinde kelimeyi bul.</li><li>Harfler renklenince bir sonraki tahmini alt satıra yazmaya devam et.</li></ol>
+  <ol><li>Türkçe Q klavyeyle 5 harfli bir kelime yaz ve satırın sağındaki kırmızı "ONAYLA" düğmesine bas (bilgisayarda Enter da olur).</li><li>Oyun bitince "Yeni kelime" ile sıradaki kelimeye geç.</li><li><strong>Yeşil</strong>: harf kelimede var ve doğru yerde. <strong>Sarı</strong>: harf kelimede var ama başka yerde. <strong>Gri</strong>: harf kelimede yok.</li><li>İpuçlarını kullanarak 6 deneme içinde kelimeyi bul.</li><li>Harfler renklenince bir sonraki tahmini alt satıra yazmaya devam et.</li></ol>
   <h2>Taktikler</h2>
   <ul><li>İlk tahminde farklı ünlüler ve sık ünsüzler içeren kelimeler seç: "KALEM", "DENİZ", "ORMAN" gibi.</li><li>Gri harfleri bir daha kullanma; sarı harfleri farklı konumlarda dene.</li><li>Türkçede aynı harf bir kelimede iki kez geçebilir; bunu unutma.</li></ul>
   <h2>Sonucunu paylaş</h2>
@@ -227,8 +235,11 @@ function renkler(t){ const r=Array(5).fill("g"), kalan={}; for(let i=0;i<5;i++){
   for(let i=0;i<5;i++){ if(r[i]!=="y" && kalan[t[i]]>0){ r[i]="s"; kalan[t[i]]--; } } return r; }
 function ciz(){
   let h=""; for(let s=0;s<6;s++){ const t=tahminler[s]; const w = t ? t : (s===tahminler.length ? yazilan : ""); const r = t ? renkler(t) : null;
-    h+=`<div class="satir" id="s${s}">`+[0,1,2,3,4].map(i=>`<div class="kutu ${r?r[i]:(w[i]?"dolu":"")}">${w[i]||""}</div>`).join("")+"</div>"; }
+    const aktif = !bitti && s===tahminler.length;
+    const ek = aktif ? `<button type="button" class="onay ${w.length===5?"hazir":""}" ${w.length<5?"disabled":""} aria-label="Tahmini onayla">ONAYLA<br>✓</button>` : "<span></span>";
+    h+=`<div class="satir" id="s${s}">`+[0,1,2,3,4].map(i=>`<div class="kutu ${r?r[i]:(w[i]?"dolu":"")}">${w[i]||""}</div>`).join("")+ek+"</div>"; }
   $("izgara").innerHTML=h;
+  const ob=$("izgara").querySelector(".onay"); if(ob) ob.onclick=e=>{ e.stopPropagation(); tus("ENTER"); };
 }
 function klavye(){
   const sira=QDUZEN.map((r,ri)=>{ let b=[...r].map(c=>ALFABE.includes(c)?`<button data-h="${c}" class="${durum[c]||""}">${c}</button>`:`<button class="yok" disabled aria-hidden="true">${c}</button>`).join("");
@@ -239,7 +250,7 @@ function tus(h){
   if(bitti){ if(h==="ENTER") yeni(); else durumYaz("Oyun bitti — Yeni kelime'ye bas"); return; }
   if(h==="SIL"){ yazilan=yazilan.slice(0,-1); ciz(); return; }
   if(h==="ENTER"){ gonder(); return; }
-  if(yazilan.length<5 && ALFABE.includes(h)){ yazilan+=h; ciz(); if(yazilan.length===5){ const n=tahminler.length; setTimeout(()=>{ if(!bitti && yazilan.length===5 && tahminler.length===n) gonder(); },250); } }
+  if(yazilan.length<5 && ALFABE.includes(h)){ yazilan+=h; ciz(); }
 }
 function durumYaz(m){ const d=$("durumYazi"); d.textContent=m||""; clearTimeout(durumYaz.z); if(m) durumYaz.z=setTimeout(()=>d.textContent="",2500); }
 window.addEventListener("error",e=>{ durumYaz("Hata: "+(e.message||"bilinmeyen")+" — sayfayı yenileyin"); });
@@ -260,6 +271,7 @@ function bitir(ok){
 }
 function izgaraMetni(){ return tahminler.map(t=>renkler(t).map(c=>c==="y"?"🟩":c==="s"?"🟨":"⬜").join("")).join("\n"); }
 $("sonraki").onclick=yeni;
+
 $("paylasAc").onclick=()=>{ const ok=tahminler[tahminler.length-1]===hedef; P.ac({baslik:["5 HARFLİ","KELİME"], alt:(ok?tahminler.length:"X")+"/6 deneme",
   cizim:(g,y)=>{ const k=56, b=8, x0=540-(5*k+4*b)/2; tahminler.forEach((t,s)=>renkler(t).forEach((c,i)=>{ g.fillStyle=c==="y"?"#1f8a4c":c==="s"?"#c99a06":"rgba(255,255,255,.35)"; g.beginPath(); g.roundRect(x0+i*(k+b), y+s*(k+b), k, k, 10); g.fill(); })); },
   kutular:[[ist.oynanan,"Oynanan"],["%"+(ist.oynanan?Math.round(100*ist.kazanilan/ist.oynanan):0),"Kazanma"],[ist.enIyi,"En iyi seri"]], davet:"Sen kaç denemede bulursun?",
@@ -272,7 +284,7 @@ document.addEventListener("keydown",e=>{ if(P.acik()||e.ctrlKey||e.metaKey||e.al
   if(e.key==="Enter"){ e.preventDefault(); if(bitti) yeni(); else tus("ENTER"); return; } if(e.key==="Backspace"){ e.preventDefault(); tus("SIL"); return; }
   const h=tr(e.key); if(h.length===1) tus(h); });
 yeni();
-if(innerWidth<700 && !location.hash) setTimeout(()=>{ try{ const hd=document.querySelector("header"); const ust=(hd&&getComputedStyle(hd).position.match(/sticky|fixed/))?hd.offsetHeight:0; scrollTo(0,$("oyunKart").getBoundingClientRect().top+scrollY-ust-6); }catch(e){} },150);
+if(!location.hash && $("oyunKart").getBoundingClientRect().bottom > innerHeight) setTimeout(()=>{ try{ const hd=document.querySelector("header"); const ust=(hd&&getComputedStyle(hd).position.match(/sticky|fixed/))?hd.offsetHeight:0; scrollTo(0,$("oyunKart").getBoundingClientRect().top+scrollY-ust-6); }catch(e){} },150);
 
 }
 </script>
