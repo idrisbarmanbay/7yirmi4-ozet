@@ -1,46 +1,6 @@
 {
- "guncelleme": "2026-12-24T12:00:00+03:00",
+ "guncelleme": "2026-12-25T16:30:00+03:00",
  "maclar": [
-  {
-   "t": "2026-12-24",
-   "s": "13:00",
-   "lig": "Ziraat Türkiye Kupası",
-   "ev": "Gaziantep FK",
-   "dep": "Balıkesirspor",
-   "kanal": ""
-  },
-  {
-   "t": "2026-12-24",
-   "s": "15:00",
-   "lig": "Ziraat Türkiye Kupası",
-   "ev": "Keçiörengücü",
-   "dep": "Kocaelispor",
-   "kanal": ""
-  },
-  {
-   "t": "2026-12-24",
-   "s": "17:00",
-   "lig": "Ziraat Türkiye Kupası",
-   "ev": "Göztepe",
-   "dep": "Arca Çorum FK",
-   "kanal": "A Haber"
-  },
-  {
-   "t": "2026-12-24",
-   "s": "19:00",
-   "lig": "Ziraat Türkiye Kupası",
-   "ev": "Trabzonspor",
-   "dep": "Sebatspor",
-   "kanal": "A Spor"
-  },
-  {
-   "t": "2026-12-24",
-   "s": "20:30",
-   "lig": "Ziraat Türkiye Kupası",
-   "ev": "Beşiktaş",
-   "dep": "Eskişehirspor",
-   "kanal": "A Haber"
-  },
   {
    "t": "2026-12-26",
    "s": "15:30",

@@ -130,7 +130,57 @@
    "kanal": "ATV",
    "durum": "bitti",
    "skor": "7-0"
+  },
+  {
+   "t": "2026-12-24",
+   "s": "13:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Gaziantep FK",
+   "dep": "Balıkesirspor",
+   "kanal": "",
+   "durum": "bitti",
+   "skor": "5-0"
+  },
+  {
+   "t": "2026-12-24",
+   "s": "15:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Keçiörengücü",
+   "dep": "Kocaelispor",
+   "kanal": "",
+   "durum": "bitti",
+   "skor": "2-4"
+  },
+  {
+   "t": "2026-12-24",
+   "s": "17:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Göztepe",
+   "dep": "Arca Çorum FK",
+   "kanal": "A Haber",
+   "durum": "bitti",
+   "skor": "0-1"
+  },
+  {
+   "t": "2026-12-24",
+   "s": "19:00",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Trabzonspor",
+   "dep": "Sebatspor",
+   "kanal": "A Spor",
+   "durum": "bitti",
+   "skor": "4-1"
+  },
+  {
+   "t": "2026-12-24",
+   "s": "20:30",
+   "lig": "Ziraat Türkiye Kupası",
+   "ev": "Beşiktaş",
+   "dep": "Eskişehirspor",
+   "kanal": "A Haber",
+   "durum": "bitti",
+   "skor": "5-0"
   }
  ],
- "guncelleme": "2026-12-24T12:00:00+03:00"
+ "guncelleme": "2026-12-25T16:30:00+03:00"
 }
