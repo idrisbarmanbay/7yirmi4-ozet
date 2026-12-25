@@ -239,7 +239,9 @@ function ciz(){
     const ek = aktif ? `<button type="button" class="onay ${w.length===5?"hazir":""}" ${w.length<5?"disabled":""} aria-label="Tahmini onayla">ONAYLA<br>✓</button>` : "<span></span>";
     h+=`<div class="satir" id="s${s}">`+[0,1,2,3,4].map(i=>`<div class="kutu ${r?r[i]:(w[i]?"dolu":"")}">${w[i]||""}</div>`).join("")+ek+"</div>"; }
   $("izgara").innerHTML=h;
-  const ob=$("izgara").querySelector(".onay"); if(ob) ob.onclick=e=>{ e.stopPropagation(); tus("ENTER"); };
+  const ob=$("izgara").querySelector(".onay");
+  if(ob){ const tut=e=>e.preventDefault(); ob.addEventListener("pointerdown",tut); ob.addEventListener("mousedown",tut); ob.addEventListener("touchstart",tut,{passive:false});
+    ob.addEventListener("touchend",e=>{ e.preventDefault(); e.stopPropagation(); onayla(); }); ob.onclick=e=>{ e.stopPropagation(); onayla(); }; }
 }
 function klavye(){
   const sira=QDUZEN.map((r,ri)=>{ let b=[...r].map(c=>ALFABE.includes(c)?`<button data-h="${c}" class="${durum[c]||""}">${c}</button>`:`<button class="yok" disabled aria-hidden="true">${c}</button>`).join("");
@@ -277,7 +279,12 @@ $("paylasAc").onclick=()=>{ const ok=tahminler[tahminler.length-1]===hedef; P.ac
   kutular:[[ist.oynanan,"Oynanan"],["%"+(ist.oynanan?Math.round(100*ist.kazanilan/ist.oynanan):0),"Kazanma"],[ist.enIyi,"En iyi seri"]], davet:"Sen kaç denemede bulursun?",
   metin:`7yirmi4 5 Harfli Kelime ${ok?tahminler.length:"X"}/6\n${izgaraMetni()}\n${SITE}`}); };
 const gz=$("gizli");
-$("izgara").addEventListener("click",()=>{ try{ gz.focus({preventScroll:true}); }catch(e){} });
+let klavyeAcik=false;
+gz.addEventListener("focus",()=>klavyeAcik=true); gz.addEventListener("blur",()=>{ setTimeout(()=>{ if(document.activeElement!==gz) klavyeAcik=false; },50); });
+function odakla(){ try{ gz.focus({preventScroll:true}); }catch(e){} }
+function onayla(){ const acik = klavyeAcik || document.activeElement===gz; tus("ENTER"); if(acik && !bitti) odakla(); }
+$("izgara").addEventListener("click",odakla);
+$("klavye").addEventListener("mousedown",e=>{ if(document.activeElement===gz) e.preventDefault(); });
 gz.addEventListener("input",()=>{ const v=gz.value; if(v.length===0) tus("SIL"); else [...v.replace(/^ /,"")].forEach(c=>{ const h=tr(c); if(h.trim()) tus(h); }); gz.value=" "; });
 document.addEventListener("keydown",e=>{ if(P.acik()||e.ctrlKey||e.metaKey||e.altKey) return;
   if(e.target===gz && e.key!=="Enter") return;
