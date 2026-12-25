@@ -1,0 +1,160 @@
+# soru|doğru|yanlış|yanlış|yanlış|seviye(k,o,z)|kategori
+Türkiye'nin başkenti neresidir?|Ankara|İstanbul|İzmir|Bursa|k|Coğrafya
+Türkiye Cumhuriyeti hangi yıl ilan edildi?|1923|1920|1919|1938|k|Tarih
+İstiklal Marşı'nın şairi kimdir?|Mehmet Akif Ersoy|Namık Kemal|Ziya Gökalp|Tevfik Fikret|k|Edebiyat
+Bir yılda kaç ay vardır?|12|10|11|13|k|Genel
+Dünya'nın uydusunun adı nedir?|Ay|Mars|Venüs|Titan|k|Bilim
+Suyun kimyasal formülü nedir?|H2O|CO2|O2|NaCl|k|Bilim
+Futbolda bir takım sahaya kaç oyuncuyla çıkar?|11|10|9|12|k|Spor
+Türkiye'nin en yüksek dağı hangisidir?|Ağrı Dağı|Erciyes|Uludağ|Kaçkar|k|Coğrafya
+İstanbul'u fetheden padişah kimdir?|Fatih Sultan Mehmet|Kanuni Sultan Süleyman|Yavuz Sultan Selim|II. Murad|k|Tarih
+Gökkuşağında kaç renk vardır?|7|5|6|8|k|Genel
+Mona Lisa tablosunu kim yaptı?|Leonardo da Vinci|Michelangelo|Van Gogh|Picasso|k|Sanat
+Güneş'e en yakın gezegen hangisidir?|Merkür|Venüs|Mars|Dünya|k|Bilim
+Bir haftada kaç gün vardır?|7|5|6|8|k|Genel
+Türk bayrağında hangi semboller bulunur?|Ay ve yıldız|Güneş ve yıldız|Ay ve güneş|İki yıldız|k|Genel
+Cumhuriyet Bayramı hangi gün kutlanır?|29 Ekim|23 Nisan|19 Mayıs|30 Ağustos|k|Tarih
+23 Nisan hangi bayramdır?|Ulusal Egemenlik ve Çocuk Bayramı|Cumhuriyet Bayramı|Zafer Bayramı|Gençlik ve Spor Bayramı|k|Tarih
+En büyük okyanus hangisidir?|Pasifik Okyanusu|Atlas Okyanusu|Hint Okyanusu|Arktik Okyanusu|k|Coğrafya
+İnsan vücudunda kanı pompalayan organ hangisidir?|Kalp|Akciğer|Karaciğer|Böbrek|k|Bilim
+Fransa'nın başkenti neresidir?|Paris|Lyon|Marsilya|Nice|k|Coğrafya
+Hangisi bir memeli hayvandır?|Yunus|Köpekbalığı|Ahtapot|Kaplumbağa|k|Bilim
+Basketbolda uzak mesafeden atılan basket kaç sayıdır?|3|2|1|4|k|Spor
+Hangisi Türkiye'nin komşusu değildir?|Mısır|Yunanistan|Gürcistan|İran|k|Coğrafya
+Bitkiler besin üretmek için hangi süreci kullanır?|Fotosentez|Solunum|Sindirim|Mayalanma|k|Bilim
+Dünya'nın en uzun boylu kara hayvanı hangisidir?|Zürafa|Fil|Deve|At|k|Bilim
+Bir futbol maçı normal sürede kaç dakikadır?|90|80|100|120|k|Spor
+Hangisi bir renk değildir?|Kare|Mavi|Sarı|Mor|k|Genel
+Kırkpınar hangi sporla ünlüdür?|Yağlı güreş|Okçuluk|Cirit|Binicilik|k|Spor
+Nasreddin Hoca hangi ilimizle özdeşleşmiştir?|Akşehir|Konya merkez|Sivas|Kayseri|k|Edebiyat
+Türkiye'nin en kalabalık şehri hangisidir?|İstanbul|Ankara|İzmir|Antalya|k|Coğrafya
+Hangisi Karadeniz Bölgesi'nde yer alır?|Trabzon|Antalya|Konya|Van|k|Coğrafya
+Kırmızı ve sarının karışımından hangi renk elde edilir?|Turuncu|Yeşil|Mor|Kahverengi|k|Genel
+Pusula hangi yönü gösterir?|Kuzey|Güney|Doğu|Batı|k|Genel
+Mevlana'nın türbesi hangi şehirdedir?|Konya|Bursa|Edirne|Kayseri|k|Tarih
+Hangi hayvan "çölün gemisi" olarak bilinir?|Deve|At|Fil|Eşek|k|Genel
+Dünya'nın en büyük kıtası hangisidir?|Asya|Afrika|Avrupa|Kuzey Amerika|k|Coğrafya
+Atatürk hangi şehirde doğdu?|Selanik|İstanbul|Ankara|Manastır|k|Tarih
+Çanakkale Savaşı hangi yıl kazanıldı?|1915|1912|1918|1922|k|Tarih
+Olimpiyat Oyunları kaç yılda bir yapılır?|4|2|3|5|k|Spor
+Saatte kaç dakika vardır?|60|100|30|90|k|Genel
+Hangi gezegen "Kızıl Gezegen" olarak bilinir?|Mars|Jüpiter|Satürn|Venüs|k|Bilim
+Ampulü geliştirmesiyle tanınan mucit kimdir?|Thomas Edison|Isaac Newton|Albert Einstein|Galileo Galilei|k|Bilim
+Hamlet'in yazarı kimdir?|William Shakespeare|Charles Dickens|Victor Hugo|Goethe|k|Edebiyat
+Türkiye'nin en büyük gölü hangisidir?|Van Gölü|Tuz Gölü|Beyşehir Gölü|Eğirdir Gölü|k|Coğrafya
+İtalya'nın başkenti neresidir?|Roma|Milano|Venedik|Napoli|k|Coğrafya
+Hangisi bir müzik aletidir?|Bağlama|Pergel|Gönye|Terazi|k|Sanat
+Aşağıdakilerden hangisi bir asal sayıdır?|7|9|15|21|k|Bilim
+Penguenler çoğunlukla hangi yarım kürede yaşar?|Güney|Kuzey|İkisinde de eşit|Hiçbiri|k|Bilim
+Türkiye kaç ile sahiptir?|81|80|79|82|k|Coğrafya
+Malazgirt Savaşı hangi yıl yapıldı?|1071|1176|1299|1453|o|Tarih
+Osmanlı Devleti hangi yıl kuruldu?|1299|1071|1326|1453|o|Tarih
+Lozan Antlaşması hangi yıl imzalandı?|1923|1920|1919|1925|o|Tarih
+TBMM hangi tarihte açıldı?|23 Nisan 1920|29 Ekim 1923|19 Mayıs 1919|30 Ağustos 1922|o|Tarih
+Türkiye'de kadınlara milletvekili seçme ve seçilme hakkı hangi yıl tanındı?|1934|1923|1930|1946|o|Tarih
+Türkiye'nin en uzun nehri hangisidir?|Kızılırmak|Fırat|Sakarya|Yeşilırmak|o|Coğrafya
+Avustralya'nın başkenti neresidir?|Kanberra|Sidney|Melbourne|Perth|o|Coğrafya
+Kanada'nın başkenti neresidir?|Ottava|Toronto|Vancouver|Montreal|o|Coğrafya
+Japonya'nın para birimi nedir?|Yen|Yuan|Won|Rupi|o|Genel
+Periyodik tabloda "Fe" hangi elementtir?|Demir|Flor|Fosfor|Fermiyum|o|Bilim
+Işık hızı yaklaşık saniyede kaç kilometredir?|300.000|30.000|3.000.000|150.000|o|Bilim
+İnsan vücudundaki en büyük organ hangisidir?|Deri|Karaciğer|Beyin|Akciğer|o|Bilim
+Görelilik kuramını kim geliştirdi?|Albert Einstein|Isaac Newton|Nikola Tesla|Stephen Hawking|o|Bilim
+DNA'nın açık adı nedir?|Deoksiribonükleik asit|Dinamik nükleer asit|Diribonükleik amino|Deoksi nitro asit|o|Bilim
+Nobel ödülü alan ilk Türk kimdir?|Orhan Pamuk|Aziz Sancar|Yaşar Kemal|Nazım Hikmet|o|Edebiyat
+Aziz Sancar Nobel ödülünü hangi alanda aldı?|Kimya|Fizik|Tıp|Barış|o|Bilim
+Suç ve Ceza romanının yazarı kimdir?|Dostoyevski|Tolstoy|Çehov|Puşkin|o|Edebiyat
+Çalıkuşu romanının yazarı kimdir?|Reşat Nuri Güntekin|Halide Edib Adıvar|Yakup Kadri Karaosmanoğlu|Peyami Safa|o|Edebiyat
+İnce Memed romanının yazarı kimdir?|Yaşar Kemal|Orhan Kemal|Kemal Tahir|Sabahattin Ali|o|Edebiyat
+Kürk Mantolu Madonna kimin eseridir?|Sabahattin Ali|Oğuz Atay|Ahmet Hamdi Tanpınar|Sait Faik|o|Edebiyat
+Seyahatname'nin yazarı kimdir?|Evliya Çelebi|Katip Çelebi|Piri Reis|Naima|o|Edebiyat
+Süleymaniye Camii'nin mimarı kimdir?|Mimar Sinan|Mimar Kemaleddin|Sedefkar Mehmet Ağa|Mimar Hayreddin|o|Sanat
+Sultanahmet Camii'nin mimarı kimdir?|Sedefkar Mehmet Ağa|Mimar Sinan|Mimar Kemaleddin|Davut Ağa|o|Sanat
+Yıldızlı Gece tablosunun ressamı kimdir?|Vincent van Gogh|Claude Monet|Salvador Dali|Rembrandt|o|Sanat
+Kaplumbağa Terbiyecisi tablosunun ressamı kimdir?|Osman Hamdi Bey|Şeker Ahmet Paşa|İbrahim Çallı|Fikret Mualla|o|Sanat
+Türkiye'nin en büyük adası hangisidir?|Gökçeada|Bozcaada|Marmara Adası|Büyükada|o|Coğrafya
+Pamukkale travertenleri hangi ildedir?|Denizli|Muğla|Aydın|Burdur|o|Coğrafya
+Peri bacaları hangi bölgeyle ünlüdür?|Kapadokya|Pamukkale|Efes|Safranbolu|o|Coğrafya
+Hangisi bir soy gazdır?|Neon|Oksijen|Azot|Hidrojen|o|Bilim
+Suyun deniz seviyesinde kaynama noktası kaç °C'dir?|100|90|80|120|o|Bilim
+Bir üçgenin iç açıları toplamı kaç derecedir?|180|90|270|360|o|Bilim
+Futbolda Dünya Kupası kaç yılda bir düzenlenir?|4|2|3|5|o|Spor
+Voleybolda bir takım sahada kaç oyuncuyla oynar?|6|5|7|11|o|Spor
+Tenis turnuvası Wimbledon hangi ülkede yapılır?|İngiltere|Fransa|ABD|Avustralya|o|Spor
+Maratonun resmi mesafesi yaklaşık kaç kilometredir?|42|21|50|35|o|Spor
+Hangi ülke "Güneşin doğduğu ülke" olarak anılır?|Japonya|Çin|Kore|Tayland|o|Coğrafya
+Mısır piramitleri hangi şehrin yakınındadır?|Kahire|İskenderiye|Luksor|Asvan|o|Tarih
+Truva antik kenti hangi ilimizdedir?|Çanakkale|İzmir|Balıkesir|Aydın|o|Tarih
+Efes antik kenti hangi ilimizdedir?|İzmir|Aydın|Muğla|Manisa|o|Tarih
+Göbeklitepe hangi ilimizdedir?|Şanlıurfa|Mardin|Diyarbakır|Gaziantep|o|Tarih
+Türkiye'de Soyadı Kanunu hangi yıl çıktı?|1934|1926|1928|1938|o|Tarih
+Harf İnkılabı hangi yıl yapıldı?|1928|1923|1925|1934|o|Tarih
+İnsanın kaç adet kromozomu vardır?|46|23|44|48|o|Bilim
+Dünya'nın en derin okyanus çukuru hangisidir?|Mariana Çukuru|Porto Riko Çukuru|Java Çukuru|Tonga Çukuru|o|Coğrafya
+Amazon Nehri hangi kıtadadır?|Güney Amerika|Afrika|Asya|Kuzey Amerika|o|Coğrafya
+Dünya'nın en büyük çölü (sıcak çöller arasında) hangisidir?|Sahra|Gobi|Kalahari|Atacama|o|Coğrafya
+Satranç tahtasında kaç kare vardır?|64|48|81|100|o|Genel
+Beethoven'ın hangi duyusunu ilerleyen yaşlarda kaybettiği bilinir?|İşitme|Görme|Koku|Tat|o|Sanat
+Romeo ve Juliet hangi şehirde geçer?|Verona|Venedik|Roma|Floransa|o|Edebiyat
+Hangi gezegen halkalarıyla en ünlüsüdür?|Satürn|Jüpiter|Uranüs|Neptün|o|Bilim
+Ozon tabakası bizi en çok neye karşı korur?|Morötesi ışınlar|Kızılötesi ışınlar|Meteorlar|Rüzgar|o|Bilim
+Kıbrıs Barış Harekâtı hangi yıl yapıldı?|1974|1964|1983|1960|o|Tarih
+Birleşmiş Milletler hangi yıl kuruldu?|1945|1919|1950|1939|o|Tarih
+Berlin Duvarı hangi yıl yıkıldı?|1989|1991|1985|1979|o|Tarih
+Ay'a ilk ayak basan insan kimdir?|Neil Armstrong|Yuri Gagarin|Buzz Aldrin|Michael Collins|o|Bilim
+Uzaya çıkan ilk insan kimdir?|Yuri Gagarin|Neil Armstrong|Alan Shepard|John Glenn|o|Bilim
+Matbaayı Avrupa'da yaygınlaştıran kişi kimdir?|Johannes Gutenberg|Martin Luther|Leonardo da Vinci|Galileo|o|Tarih
+Penisilini keşfeden bilim insanı kimdir?|Alexander Fleming|Louis Pasteur|Robert Koch|Marie Curie|o|Bilim
+Hangi organ insülin üretir?|Pankreas|Karaciğer|Böbrek|Mide|o|Bilim
+Hangisi Türkiye'nin coğrafi bölgelerinden biri değildir?|Kuzey Anadolu Bölgesi|Ege Bölgesi|Akdeniz Bölgesi|Marmara Bölgesi|o|Coğrafya
+Türkiye'nin yüz ölçümü bakımından en büyük ili hangisidir?|Konya|Sivas|Ankara|Erzurum|z|Coğrafya
+Türkiye'nin yüz ölçümü bakımından en küçük ili hangisidir?|Yalova|Kilis|Bartın|Bayburt|z|Coğrafya
+Amasya Genelgesi hangi yıl yayımlandı?|1919|1920|1918|1921|z|Tarih
+Sakarya Meydan Muharebesi hangi yıl yapıldı?|1921|1920|1922|1919|z|Tarih
+Kurtuluş Savaşı'nda Mudanya Ateşkesi hangi yıl imzalandı?|1922|1921|1923|1920|z|Tarih
+Kanuni Sultan Süleyman hangi seferde vefat etti?|Zigetvar|Mohaç|Viyana|Belgrad|z|Tarih
+Preveze Deniz Savaşı'nı kazanan Osmanlı amirali kimdir?|Barbaros Hayreddin Paşa|Piri Reis|Turgut Reis|Kılıç Ali Paşa|z|Tarih
+Tanzimat Fermanı hangi yıl ilan edildi?|1839|1856|1876|1908|z|Tarih
+I. Meşrutiyet hangi yıl ilan edildi?|1876|1839|1908|1856|z|Tarih
+Kutadgu Bilig'in yazarı kimdir?|Yusuf Has Hacib|Kaşgarlı Mahmud|Edip Ahmet|Ahmet Yesevi|z|Edebiyat
+Divanu Lügati't-Türk'ün yazarı kimdir?|Kaşgarlı Mahmud|Yusuf Has Hacib|Ali Şir Nevai|Fuzuli|z|Edebiyat
+"Saatleri Ayarlama Enstitüsü" kimin romanıdır?|Ahmet Hamdi Tanpınar|Oğuz Atay|Yusuf Atılgan|Peyami Safa|z|Edebiyat
+"Tutunamayanlar" kimin romanıdır?|Oğuz Atay|Yusuf Atılgan|Bilge Karasu|Orhan Pamuk|z|Edebiyat
+"Yüzyıllık Yalnızlık" romanının yazarı kimdir?|Gabriel García Márquez|Jorge Luis Borges|Pablo Neruda|Isabel Allende|z|Edebiyat
+Periyodik tabloda "Au" sembolü hangi elementi gösterir?|Altın|Gümüş|Alüminyum|Argon|z|Bilim
+Periyodik tabloda "Ag" sembolü hangi elementi gösterir?|Gümüş|Altın|Argon|Arsenik|z|Bilim
+Periyodik tablonun ilk elementi hangisidir?|Hidrojen|Helyum|Lityum|Oksijen|z|Bilim
+Güneş Sistemi'nin en büyük gezegeni hangisidir?|Jüpiter|Satürn|Neptün|Uranüs|z|Bilim
+Ses en hızlı hangi ortamda yayılır?|Katı|Sıvı|Gaz|Boşluk|z|Bilim
+Mutlak sıfır kaç santigrat derecedir?|-273,15|-100|-460|0|z|Bilim
+İnsan iskeletinde yetişkinlerde yaklaşık kaç kemik bulunur?|206|186|226|300|z|Bilim
+"Vatan Yahut Silistre" oyununun yazarı kimdir?|Namık Kemal|Şinasi|Ziya Paşa|Abdülhak Hamit Tarhan|z|Edebiyat
+İlk Türkçe gazete olan Takvim-i Vekayi hangi yıl yayımlandı?|1831|1860|1876|1908|z|Tarih
+Türkiye NATO'ya hangi yıl üye oldu?|1952|1945|1949|1960|z|Tarih
+Avrupa Birliği'nin para birimi avro hangi yıl tedavüle girdi (banknot olarak)?|2002|1999|1995|2005|z|Genel
+Güney Afrika'nın ilk siyahi devlet başkanı kimdir?|Nelson Mandela|Desmond Tutu|Thabo Mbeki|Jacob Zuma|z|Tarih
+Dünya'nın en yüksek dağı Everest hangi sıradağlardadır?|Himalayalar|And Dağları|Alpler|Kafkaslar|z|Coğrafya
+Dünyanın en uzun nehri olarak genellikle kabul edilen nehir hangisidir?|Nil|Amazon|Yangtze|Mississippi|z|Coğrafya
+Hangi ülkenin hem Avrupa'da hem Asya'da toprağı vardır?|Rusya|İran|Mısır|Ukrayna|z|Coğrafya
+Yunan mitolojisinde tanrıların babası sayılan baş tanrı kimdir?|Zeus|Apollon|Poseidon|Hermes|z|Edebiyat
+Hititlerin başkenti neresidir?|Hattuşa|Gordion|Sardes|Truva|z|Tarih
+Frigyaların başkenti neresidir?|Gordion|Hattuşa|Sardes|Milet|z|Tarih
+Lidyalılar hangi buluşla tanınır?|Parayı ilk kullanmaları|Yazıyı bulmaları|Takvimi bulmaları|Pusulayı bulmaları|z|Tarih
+Futbolda Ballon d'Or ödülü ilk hangi yıl verildi?|1956|1930|1970|1950|z|Spor
+FIFA Dünya Kupası ilk kez hangi yıl düzenlendi?|1930|1950|1924|1934|z|Spor
+Türkiye A Milli Futbol Takımı Dünya Kupası'nda üçüncü olduğu turnuva hangi yıl yapıldı?|2002|1954|2006|1998|z|Spor
+Galatasaray UEFA Kupası'nı hangi yıl kazandı?|2000|1999|2001|1996|z|Spor
+Pi sayısının ilk dört basamağı nedir?|3,141|3,142|3,124|3,214|z|Bilim
+Bir ışık yılı neyin ölçüsüdür?|Uzaklık|Zaman|Hız|Parlaklık|z|Bilim
+Rönesans hangi ülkede başlamıştır?|İtalya|Fransa|İngiltere|Almanya|z|Tarih
+Fransız İhtilali hangi yıl başladı?|1789|1776|1815|1848|z|Tarih
+Amerika Birleşik Devletleri bağımsızlık bildirgesini hangi yıl ilan etti?|1776|1789|1812|1865|z|Tarih
+"Sefiller" romanının yazarı kimdir?|Victor Hugo|Alexandre Dumas|Emile Zola|Balzac|z|Edebiyat
+"Don Kişot" romanının yazarı kimdir?|Miguel de Cervantes|Lope de Vega|Dante|Boccaccio|z|Edebiyat
+İlahi Komedya'nın yazarı kimdir?|Dante Alighieri|Petrarca|Boccaccio|Machiavelli|z|Edebiyat
+İnsan gözünde renkleri algılayan hücreler hangileridir?|Koni hücreleri|Çubuk hücreleri|Nöronlar|Akyuvarlar|z|Bilim
+Kan gruplarını keşfeden bilim insanı kimdir?|Karl Landsteiner|Louis Pasteur|Gregor Mendel|Robert Koch|z|Bilim
+Kalıtım yasalarını bezelyelerle ortaya koyan kimdir?|Gregor Mendel|Charles Darwin|Louis Pasteur|James Watson|z|Bilim
+Türkiye'nin ilk kadın pilotu kimdir?|Sabiha Gökçen|Halide Edib|Bedriye Tahir|Leman Bozkurt|z|Tarih
+Dolmabahçe Sarayı hangi padişah döneminde yapıldı?|Abdülmecid|Abdülhamid II|Mahmud II|Abdülaziz|z|Tarih
+Osmanlı'da ilk anayasa olan Kanun-i Esasi hangi yıl ilan edildi?|1876|1839|1908|1921|z|Tarih

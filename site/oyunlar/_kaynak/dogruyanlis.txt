@@ -1,0 +1,138 @@
+# önerme|D veya Y|açıklama|kategori
+Türkiye'nin başkenti Ankara'dır.|D|Ankara 13 Ekim 1923'te başkent oldu.|Coğrafya
+İstanbul Türkiye'nin başkentidir.|Y|Başkent Ankara'dır; İstanbul en kalabalık şehirdir.|Coğrafya
+Güneş bir yıldızdır.|D|Güneş, Güneş Sistemi'nin merkezindeki yıldızdır.|Bilim
+Ay kendi ışığını üretir.|Y|Ay, Güneş'ten aldığı ışığı yansıtır.|Bilim
+Yunuslar memelidir.|D|Yunuslar akciğerle nefes alır ve yavrularını emzirir.|Bilim
+Köpekbalıkları memelidir.|Y|Köpekbalıkları kıkırdaklı balıklardır.|Bilim
+Su 100 derecede kaynar (deniz seviyesinde).|D|Deniz seviyesinde suyun kaynama noktası 100 °C'dir.|Bilim
+Bir yılda 13 ay vardır.|Y|Miladi takvimde bir yıl 12 aydır.|Genel
+Çanakkale Savaşı 1915'te kazanıldı.|D|18 Mart 1915 deniz zaferiyle anılır.|Tarih
+Cumhuriyet 1920'de ilan edildi.|Y|Cumhuriyet 29 Ekim 1923'te ilan edildi; 1920'de TBMM açıldı.|Tarih
+İstiklal Marşı'nı Mehmet Akif Ersoy yazdı.|D|Marş 12 Mart 1921'de kabul edildi.|Edebiyat
+Mona Lisa'yı Michelangelo yaptı.|Y|Mona Lisa, Leonardo da Vinci'nin eseridir.|Sanat
+Everest dünyanın en yüksek dağıdır.|D|Deniz seviyesinden yüksekliği 8.800 metreyi aşar.|Coğrafya
+Pasifik dünyanın en küçük okyanusudur.|Y|Pasifik en büyük okyanustur; en küçüğü Arktik'tir.|Coğrafya
+İnsan kalbinin dört odacığı vardır.|D|İki kulakçık ve iki karıncıktan oluşur.|Bilim
+Örümcekler böcektir.|Y|Örümcekler sekiz bacaklı eklembacaklılardır; böceklerin altı bacağı vardır.|Bilim
+Ahtapotun sekiz kolu vardır.|D|Ahtapot adı da sekiz ayaklı anlamına gelir.|Bilim
+Penguenler uçabilir.|Y|Penguenler uçamaz ama çok iyi yüzer.|Bilim
+Mars'a Kızıl Gezegen denir.|D|Yüzeyindeki demir oksit kızıl görünmesini sağlar.|Bilim
+Jüpiter Güneş Sistemi'nin en küçük gezegenidir.|Y|Jüpiter en büyük gezegendir; en küçüğü Merkür'dür.|Bilim
+Fatih Sultan Mehmet İstanbul'u 1453'te fethetti.|D|Fetih 29 Mayıs 1453'te gerçekleşti.|Tarih
+Malazgirt Savaşı 1453'te yapıldı.|Y|Malazgirt Savaşı 1071'de yapıldı.|Tarih
+Futbolda bir takım sahaya 11 oyuncuyla çıkar.|D|Kaleci dahil 11 oyuncu.|Spor
+Basketbolda her basket 3 sayıdır.|Y|Basket 2 sayı, üç sayı çizgisinin dışından 3 sayı, serbest atış 1 sayıdır.|Spor
+Olimpiyatlar dört yılda bir yapılır.|D|Yaz ve Kış Oyunları ikişer yıl arayla, her biri dört yılda bir yapılır.|Spor
+Voleybolda takımlar sahada 7 oyuncuyla oynar.|Y|Voleybolda sahada 6 oyuncu bulunur.|Spor
+Van Gölü Türkiye'nin en büyük gölüdür.|D|Yaklaşık 3.700 km² yüzölçümüyle en büyük göldür.|Coğrafya
+Kızılırmak Türkiye'nin en uzun nehridir.|D|Tamamı Türkiye sınırları içinde akan en uzun nehirdir.|Coğrafya
+Fırat Nehri Karadeniz'e dökülür.|Y|Fırat, Dicle ile birleşerek Basra Körfezi'ne dökülür.|Coğrafya
+Türkiye'de 81 il vardır.|D|Son kurulan iller Kilis, Osmaniye ve Düzce'dir.|Coğrafya
+Türkiye'nin en büyük ili yüzölçümü bakımından Ankara'dır.|Y|Yüzölçümü en büyük il Konya'dır.|Coğrafya
+Nazım Hikmet bir şairdir.|D|Memleketimden İnsan Manzaraları şairin önemli eserlerindendir.|Edebiyat
+Çalıkuşu'nu Halide Edib Adıvar yazdı.|Y|Çalıkuşu, Reşat Nuri Güntekin'in romanıdır.|Edebiyat
+Orhan Pamuk Nobel Edebiyat Ödülü aldı.|D|2006'da Nobel Edebiyat Ödülü'ne layık görüldü.|Edebiyat
+Aziz Sancar Nobel Fizik Ödülü aldı.|Y|Aziz Sancar 2015'te Nobel Kimya Ödülü aldı.|Bilim
+Süleymaniye Camii'nin mimarı Mimar Sinan'dır.|D|Cami 1550-1557 arasında inşa edildi.|Sanat
+Ampulü Isaac Newton geliştirdi.|Y|Ampulün yaygınlaşmasında Thomas Edison'un çalışmaları öne çıkar.|Bilim
+Işık sesten daha hızlıdır.|D|Işık saniyede yaklaşık 300 bin km, ses havada yaklaşık 343 metre yol alır.|Bilim
+Ses boşlukta yayılabilir.|Y|Ses yayılmak için madde ister; boşlukta yayılmaz.|Bilim
+Elmas karbondan oluşur.|D|Elmas, karbon atomlarının özel dizilişidir.|Bilim
+Altının kimyasal sembolü Ag'dir.|Y|Altının sembolü Au, gümüşün sembolü Ag'dir.|Bilim
+İnsan vücudundaki en büyük organ deridir.|D|Deri, vücudun en büyük organıdır.|Bilim
+Yetişkin bir insanın iskeletinde yaklaşık 206 kemik vardır.|D|Bebeklerde kemik sayısı daha fazladır, zamanla kaynaşır.|Bilim
+Bitkiler gece fotosentez yapar.|Y|Fotosentez ışık gerektirir; gündüz yapılır.|Bilim
+Deve hörgücünde su depolar.|Y|Hörgüçte yağ depolanır.|Bilim
+Bal hiç bozulmayan besinlerdendir.|D|Doğru saklanan bal çok uzun süre bozulmaz.|Genel
+Zürafa en uzun boylu kara hayvanıdır.|D|Erkek zürafalar 5 metreyi aşabilir.|Bilim
+Çita en hızlı kara hayvanıdır.|D|Kısa mesafede saatte 100 km'yi aşabilir.|Bilim
+Mavi balina dünyanın en büyük hayvanıdır.|D|Bilinen en büyük hayvandır.|Bilim
+Atatürk Selanik'te doğdu.|D|1881'de Selanik'te doğdu.|Tarih
+TBMM 23 Nisan 1920'de açıldı.|D|Bu tarih Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanır.|Tarih
+Lozan Antlaşması 1920'de imzalandı.|Y|Lozan 24 Temmuz 1923'te imzalandı; 1920'de imzalanan Sevr'dir.|Tarih
+Harf İnkılabı 1928'de yapıldı.|D|Latin alfabesi 1 Kasım 1928'de kabul edildi.|Tarih
+Soyadı Kanunu 1923'te çıktı.|Y|Soyadı Kanunu 1934'te çıktı.|Tarih
+Türkiye NATO'ya 1952'de katıldı.|D|Türkiye ve Yunanistan 1952'de üye oldu.|Tarih
+Berlin Duvarı 1961'de yıkıldı.|Y|Duvar 1961'de inşa edildi, 1989'da yıkıldı.|Tarih
+Ay'a ilk ayak basan Neil Armstrong'dur.|D|20 Temmuz 1969'da Apollo 11 ile.|Tarih
+Uzaya çıkan ilk insan Neil Armstrong'dur.|Y|Uzaya çıkan ilk insan 1961'de Yuri Gagarin'dir.|Tarih
+Birleşmiş Milletler 1945'te kuruldu.|D|BM Şartı 1945'te yürürlüğe girdi.|Tarih
+Fransız İhtilali 1789'da başladı.|D|Bastille Baskını 14 Temmuz 1789'da oldu.|Tarih
+Piramitler Mısır'dadır.|D|En ünlüleri Kahire yakınlarındaki Gize piramitleridir.|Tarih
+Eyfel Kulesi Londra'dadır.|Y|Eyfel Kulesi Paris'tedir.|Coğrafya
+Kolezyum Roma'dadır.|D|Antik Roma'nın ünlü amfi tiyatrosudur.|Tarih
+Tac Mahal Hindistan'dadır.|D|Agra kentindedir.|Coğrafya
+Avustralya'nın başkenti Sidney'dir.|Y|Başkent Kanberra'dır.|Coğrafya
+Kanada'nın başkenti Ottava'dır.|D|Ottava, Ontario eyaletindedir.|Coğrafya
+Japonya'nın para birimi yuandır.|Y|Japonya'nın para birimi yendir; yuan Çin'in para birimidir.|Genel
+Nil Nehri Afrika'dadır.|D|Mısır'dan Akdeniz'e dökülür.|Coğrafya
+Amazon Ormanı Afrika'dadır.|Y|Amazon Ormanı Güney Amerika'dadır.|Coğrafya
+Sahra Çölü Afrika'dadır.|D|Kuzey Afrika'nın büyük bölümünü kaplar.|Coğrafya
+Rusya hem Avrupa'da hem Asya'da toprağı olan bir ülkedir.|D|Ural Dağları iki kıtayı ayırır.|Coğrafya
+Ekvator dünyayı kuzey ve güney yarım küre olarak ikiye ayırır.|D|Ekvator 0 derece enlemidir.|Coğrafya
+Kuzey Kutbu'nda penguen yaşar.|Y|Penguenler güney yarım kürede yaşar; Kuzey Kutbu'nda kutup ayısı yaşar.|Bilim
+Bir üçgenin iç açıları toplamı 180 derecedir.|D|Düzlem geometride her üçgen için geçerlidir.|Bilim
+Pi sayısı tam olarak 3'tür.|Y|Pi yaklaşık 3,14159'dur ve sonsuz basamaklıdır.|Bilim
+1 asal sayıdır.|Y|Asal sayılar 2'den başlar; 1 asal değildir.|Bilim
+2 tek çift asal sayıdır.|D|2 dışındaki tüm asal sayılar tektir.|Bilim
+Satranç tahtasında 64 kare vardır.|D|8x8 kareden oluşur.|Genel
+Bir saatte 100 dakika vardır.|Y|Bir saatte 60 dakika vardır.|Genel
+Gökkuşağında yedi renk vardır.|D|Kırmızı, turuncu, sarı, yeşil, mavi, lacivert, mor.|Genel
+Kırmızı ile mavi karışınca yeşil olur.|Y|Kırmızı ile mavi karışınca mor olur.|Genel
+Sarı ile mavi karışınca yeşil olur.|D|Boyalarda sarı ve mavi yeşili verir.|Genel
+Kırkpınar yağlı güreşleri Edirne'de yapılır.|D|Dünyanın en eski spor organizasyonlarındandır.|Spor
+Galatasaray UEFA Kupası'nı 2000'de kazandı.|D|Finalde Arsenal'i penaltılarla yendi.|Spor
+FIFA Dünya Kupası ilk kez 1930'da düzenlendi.|D|İlk turnuva Uruguay'da yapıldı.|Spor
+Türkiye 2002 Dünya Kupası'nda üçüncü oldu.|D|Üçüncülük maçında Güney Kore'yi yendi.|Spor
+Maraton yaklaşık 42 kilometredir.|D|Resmi mesafe 42,195 km'dir.|Spor
+Tenis turnuvası Wimbledon Fransa'da yapılır.|Y|Wimbledon Londra'da yapılır; Fransa'daki Roland Garros'tur.|Spor
+Futbol maçı normal sürede 90 dakikadır.|D|İki devre, her biri 45 dakika.|Spor
+Beethoven ilerleyen yaşlarında işitme duyusunu kaybetti.|D|Sağır olduktan sonra da beste yapmaya devam etti.|Sanat
+Romeo ve Juliet'i Charles Dickens yazdı.|Y|Romeo ve Juliet, William Shakespeare'in eseridir.|Edebiyat
+Don Kişot'u Cervantes yazdı.|D|İspanyol edebiyatının başyapıtıdır.|Edebiyat
+Sefiller'i Victor Hugo yazdı.|D|Roman 1862'de yayımlandı.|Edebiyat
+Suç ve Ceza'yı Tolstoy yazdı.|Y|Suç ve Ceza, Dostoyevski'nin romanıdır.|Edebiyat
+Kürk Mantolu Madonna Sabahattin Ali'nin romanıdır.|D|1943'te yayımlandı.|Edebiyat
+Seyahatname'yi Evliya Çelebi yazdı.|D|On ciltlik büyük bir gezi eseridir.|Edebiyat
+Nasreddin Hoca'nın türbesi Akşehir'dedir.|D|Akşehir'de her yıl şenlik düzenlenir.|Edebiyat
+Mevlana'nın türbesi Bursa'dadır.|Y|Mevlana Müzesi ve türbesi Konya'dadır.|Tarih
+Truva antik kenti Çanakkale'dedir.|D|UNESCO Dünya Mirası Listesi'ndedir.|Tarih
+Efes antik kenti Antalya'dadır.|Y|Efes, İzmir'in Selçuk ilçesindedir.|Tarih
+Göbeklitepe Şanlıurfa'dadır.|D|Bilinen en eski anıtsal yapılar arasındadır.|Tarih
+Peri bacaları Kapadokya ile ünlüdür.|D|Nevşehir çevresindeki volkanik arazide oluşmuştur.|Coğrafya
+Pamukkale Muğla'dadır.|Y|Pamukkale Denizli'dedir.|Coğrafya
+Nemrut Dağı dev heykel başlarıyla ünlüdür.|D|Adıyaman'daki Kommagene anıt mezarındadır.|Tarih
+Kız Kulesi Üsküdar açıklarındadır.|D|İstanbul Boğazı'nın girişindedir.|Coğrafya
+Marmara Denizi tamamen Türkiye sınırları içindedir.|D|Bir iç denizdir.|Coğrafya
+Karadeniz'in tuzluluğu Akdeniz'den yüksektir.|Y|Karadeniz'in tuzluluğu Akdeniz'den düşüktür.|Coğrafya
+Ağrı Dağı Türkiye'nin en yüksek dağıdır.|D|Yüksekliği 5.137 metredir.|Coğrafya
+Uludağ İzmir'dedir.|Y|Uludağ Bursa'dadır.|Coğrafya
+İnsanın 46 kromozomu vardır.|D|23 çift kromozom.|Bilim
+DNA çift sarmal yapıdadır.|D|Watson ve Crick 1953'te yapıyı tanımladı.|Bilim
+Penisilini Alexander Fleming keşfetti.|D|1928'de keşfedildi.|Bilim
+Görelilik kuramını Newton geliştirdi.|Y|Görelilik kuramı Albert Einstein'ındır.|Bilim
+Yerçekimi yasasını Newton tanımladı.|D|Evrensel çekim yasası Newton'a aittir.|Bilim
+Oksijenin kimyasal sembolü O'dur.|D|Atom numarası 8'dir.|Bilim
+Hidrojen periyodik tablonun ilk elementidir.|D|Atom numarası 1'dir.|Bilim
+Neon bir soy gazdır.|D|Helyum, neon, argon soy gazlardır.|Bilim
+Demir mıknatıs tarafından çekilir.|D|Demir manyetik bir metaldir.|Bilim
+Alüminyum mıknatısa yapışır.|Y|Alüminyum mıknatıs tarafından belirgin biçimde çekilmez.|Bilim
+Pankreas insülin üretir.|D|İnsülin kan şekerini düzenler.|Bilim
+Kan dolaşımını kalp sağlar.|D|Kalp kanı tüm vücuda pompalar.|Bilim
+Akciğerler sindirim sisteminin bir parçasıdır.|Y|Akciğerler solunum sistemine aittir.|Bilim
+Bukalemunlar renk değiştirebilir.|D|Deri hücrelerindeki yapılar sayesinde.|Bilim
+Yarasalar kördür.|Y|Yarasaların gözleri görür; birçoğu ayrıca ekolokasyon kullanır.|Bilim
+Kediler karanlıkta insanlardan daha iyi görür.|D|Gözlerindeki yansıtıcı tabaka az ışıkta görmeye yardım eder.|Bilim
+Ayçiçeği adını güneşe dönmesinden alır.|D|Genç ayçiçekleri gün boyu güneşi izler.|Bilim
+Domates botanik olarak bir meyvedir.|D|Tohum taşıyan çiçek kısmından gelişir.|Bilim
+Muz ağaçta yetişir.|Y|Muz bitkisi gerçek bir ağaç değil, dev bir otsu bitkidir.|Bilim
+Kahve çekirdeği aslında bir meyvenin tohumudur.|D|Kahve kirazının içindeki tohumdur.|Genel
+Türk kahvesi UNESCO Somut Olmayan Kültürel Miras listesindedir.|D|2013'te listeye alındı.|Sanat
+Ebru sanatı su üzerinde yapılır.|D|Kitreli su üzerine boyalar serpilir.|Sanat
+Karagöz bir gölge oyunudur.|D|Karagöz ile Hacivat'ın atışmalarına dayanır.|Sanat
+Ney telli bir çalgıdır.|Y|Ney kamıştan yapılan üflemeli bir çalgıdır.|Sanat
+Bağlama telli bir halk çalgısıdır.|D|Saz olarak da bilinir.|Sanat
+Osman Hamdi Bey Kaplumbağa Terbiyecisi tablosunun ressamıdır.|D|Tablo 1906'da yapıldı.|Sanat
+Van Gogh Yıldızlı Gece tablosunun ressamıdır.|D|Tablo 1889'da yapıldı.|Sanat
+Picasso Mona Lisa'yı yaptı.|Y|Mona Lisa, Leonardo da Vinci'nindir.|Sanat

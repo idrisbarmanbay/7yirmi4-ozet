@@ -1,17 +1,14 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Online Oyunlar – Ücretsiz Türkçe Kelime ve Bilgi Oyunları | 7yirmi4</title>
-<meta name="description" content="7yirmi4 Oyunlar: ücretsiz, üyeliksiz online Türkçe oyunlar. Adam asmaca oyunu oyna; kolay, orta ve zor seviye, genel kültür ağırlıklı sınırsız kelime.">
-<link rel="canonical" href="https://7yirmi4.com/oyunlar/">
-<meta property="og:title" content="7yirmi4 Oyunlar"><meta property="og:url" content="https://7yirmi4.com/oyunlar/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
-<meta name="theme-color" content="#d4121e">
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online Oyunlar – Ücretsiz Kelime, Bilgi ve Genel Kültür Oyunları | 7yirmi4</title>
+<meta name="description" content="7yirmi4 Oyunlar: adam asmaca, 5 harfli kelime bulmaca, karışık harf, genel kültür yarışması, haftanın haber quizi, doğru mu yanlış mı ve hangisi önce oldu. Ücretsiz, üyeliksiz, sınırsız.">
+<meta name="keywords" content="online oyunlar, kelime oyunları, bilgi yarışması, adam asmaca, wordle türkçe, genel kültür yarışması, karışık harf, ücretsiz oyunlar">
+<link rel="canonical" href="https://7yirmi4.com/oyunlar/"><meta name="robots" content="index,follow">
+<meta property="og:title" content="7yirmi4 Oyunlar"><meta property="og:description" content="Ücretsiz Türkçe kelime ve bilgi oyunları."><meta property="og:url" content="https://7yirmi4.com/oyunlar/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><meta name="theme-color" content="#d4121e">
 <style>
-:root{--zemin:#f4f2ee;--kart:#fff;--yazi:#16181d;--soluk:#636875;--cizgi:#e2ded6;--vurgu:#d4121e;--vurgu-yazi:#fff;--yesil:#1f8a4c}
-@media(prefers-color-scheme:dark){:root{--zemin:#0f1114;--kart:#181b20;--yazi:#eceef2;--soluk:#9aa0ad;--cizgi:#282c34;--vurgu:#ff3b47;--yesil:#3fbf74}}
+:root{--zemin:#f4f2ee;--kart:#fff;--yazi:#16181d;--soluk:#636875;--cizgi:#e2ded6;--vurgu:#d4121e;--vurgu-yazi:#fff;--yesil:#1f8a4c;--sari:#c99a06}
+@media(prefers-color-scheme:dark){:root{--zemin:#0f1114;--kart:#181b20;--yazi:#eceef2;--soluk:#9aa0ad;--cizgi:#282c34;--vurgu:#ff3b47;--yesil:#3fbf74;--sari:#d9ab1f}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit;text-decoration:none}
@@ -25,53 +22,86 @@ nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;scrollbar-width:non
 nav a{padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;color:var(--soluk)}
 nav a.secili{background:var(--yazi);color:var(--zemin)}
 @media(max-width:640px){.sar{padding:0 10px}.logo{font-size:26px}}
-</style>
-<style>
-.hub{max-width:1120px;margin:0 auto;padding:18px 16px 40px}
-.hub h1{font-size:30px;margin:0 0 4px;letter-spacing:-.5px}
-.hub>p{color:var(--soluk);margin:0 0 18px}
-.liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.oy{display:block;background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s}
-.oy:hover{transform:translateY(-2px);border-color:var(--vurgu)}
-.oy .resim{background:linear-gradient(135deg,#e01b28,#8f0a13);height:150px;display:grid;place-items:center}
-.oy .resim svg{height:110px}
-.oy .yazi{padding:12px 14px 14px}
-.oy h2{margin:0 0 4px;font-size:19px}
-.oy p{margin:0 0 10px;color:var(--soluk);font-size:14px}
-.oy span{display:inline-block;background:var(--vurgu);color:#fff;font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px}
-.yakinda{opacity:.6;pointer-events:none}
-.yakinda .resim{background:var(--cizgi)}
-.metin{max-width:760px;line-height:1.65;margin-top:30px}
-.metin h2{font-size:20px;margin:22px 0 6px}
+.oyun{max-width:620px;margin:0 auto;padding:16px 14px 8px}
+.yol{font-size:13px;color:var(--soluk);margin:0 0 6px}.yol a:hover{color:var(--vurgu)}
+h1{font-size:28px;line-height:1.15;margin:0 0 4px;letter-spacing:-.5px}
+.alt{color:var(--soluk);margin:0 0 12px;font-size:15px}
+.seviye{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 10px}
+.seviye button{padding:10px 6px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;line-height:1.2}
+.seviye button small{display:block;font-weight:500;font-size:11.5px;color:var(--soluk);margin-top:2px}
+.seviye button.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.seviye button.secili small{color:#ffe1e3}
+.kategoriler{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;padding-bottom:2px}
+.kategoriler button{flex:none;padding:6px 12px;border:1px solid var(--cizgi);background:var(--kart);color:var(--soluk);border-radius:999px;font-size:13px;font-weight:600;cursor:pointer}
+.kategoriler button.secili{background:var(--yazi);border-color:var(--yazi);color:var(--zemin)}
+.skor{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.skor div{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:6px 4px;text-align:center}
+.skor b{display:block;font-size:19px;font-variant-numeric:tabular-nums;line-height:1.2}.skor span{font-size:11.5px;color:var(--soluk)}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:14px}
+.kust{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soluk);gap:8px;margin-bottom:8px}
+.etiket{background:var(--vurgu);color:#fff;font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.3px}
+.btn{padding:11px 20px;border-radius:999px;border:1px solid var(--vurgu);background:var(--vurgu);color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.btn.ikincil{background:transparent;color:var(--vurgu)}
+.dugmeler{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.sonuc{display:none;text-align:center;padding:12px 4px 2px}.sonuc.goster{display:block}
+.sonuc h2{margin:0 0 2px;font-size:22px}.sonuc p{margin:0 0 12px;color:var(--soluk)}
+.sure{height:6px;background:var(--cizgi);border-radius:9px;overflow:hidden;margin:0 0 12px}
+.sure i{display:block;height:100%;background:var(--vurgu);width:100%;transition:width .25s linear}
+.secenek{display:grid;gap:8px}
+.secenek button{text-align:left;padding:13px 14px;border:1px solid var(--cizgi);background:var(--zemin);color:var(--yazi);border-radius:12px;font-size:16px;font-weight:600;cursor:pointer;line-height:1.3}
+.secenek button:hover:not(:disabled){border-color:var(--vurgu)}
+.secenek button.dogru{background:var(--yesil);border-color:var(--yesil);color:#fff}
+.secenek button.yanlis{background:var(--vurgu);border-color:var(--vurgu);color:#fff}
+.secenek button:disabled{cursor:default}
+.soru{font-size:20px;font-weight:700;line-height:1.35;margin:4px 0 14px}
+.aciklama{display:none;margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--zemin);font-size:14.5px;color:var(--yazi)}
+.aciklama.goster{display:block}
+.aciklama a{color:var(--vurgu);font-weight:600}
+.perde{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.perde.acik{display:flex}
+.panel{background:var(--kart);color:var(--yazi);width:100%;max-width:520px;border-radius:18px 18px 0 0;padding:16px 16px 22px;max-height:92vh;overflow:auto}
+.panel h3{margin:0 0 10px;font-size:18px;display:flex;justify-content:space-between;align-items:center}
+.panel h3 button{border:0;background:none;color:var(--soluk);font-size:26px;line-height:1;cursor:pointer}
+.onizleme{display:block;width:44%;max-width:200px;margin:0 auto 12px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.platform{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.platform button,.platform a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border:1px solid var(--cizgi);border-radius:12px;background:var(--zemin);color:var(--yazi);font-size:12.5px;font-weight:600;cursor:pointer;text-align:center}
+.platform .ana{grid-column:1/-1;flex-direction:row;justify-content:center;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);border:0;color:#fff;font-size:15px;padding:13px}
+.platform i{font-style:normal;font-size:20px;line-height:1}
+.not{font-size:12px;color:var(--soluk);margin:10px 0 0;text-align:center}
+.bildirim{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--yazi);color:var(--zemin);padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:30}
+.bildirim.goster{opacity:1;transform:translateX(-50%)}
+.seo{max-width:760px;margin:0 auto;padding:18px 16px 40px;line-height:1.65}
+.seo h2{font-size:21px;margin:26px 0 8px;line-height:1.25}.seo h3{font-size:17px;margin:18px 0 4px}
+.seo ul,.seo ol{padding-left:20px}
+.seo table{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);font-size:14.5px}
+.seo th,.seo td{padding:8px 10px;border-bottom:1px solid var(--cizgi);text-align:left}
+.diger{display:flex;flex-wrap:wrap;gap:8px}.diger a{padding:7px 14px;border:1px solid var(--cizgi);border-radius:999px;background:var(--kart);font-weight:600;font-size:14px}.diger a:hover{border-color:var(--vurgu);color:var(--vurgu)}
 footer{border-top:1px solid var(--cizgi);padding:18px 0 28px;color:var(--soluk);font-size:13px;text-align:center}
 footer a{color:var(--vurgu);font-weight:600}
-</style>
-</head>
-<body>
-<header>
-  <div class="sar">
-    <div class="ust"><a class="logo" href="/" aria-label="7yirmi4 ana sayfa"><b>7</b>yirmi4</a></div>
-    <nav aria-label="Bölümler">
-      <a href="/">Tümü</a><a href="/?k=ozet">Günün Özeti</a><a href="/?k=analiz">Analiz</a><a href="/oyunlar/" class="secili">Oyunlar</a><a href="/?k=maclar">Maç Saatleri</a><a href="/?k=rehber">Rehber</a><a href="/?k=gundem">Gündem</a><a href="/?k=ekonomi">Ekonomi</a><a href="/?k=dunya">Dünya</a><a href="/?k=spor">Spor</a><a href="/?k=teknoloji">Teknoloji</a><a href="/?k=magazin">Magazin</a>
-    </nav>
-  </div>
-</header>
+@media(max-width:420px){h1{font-size:24px}.soru{font-size:18px}}
+
+.hub{max-width:1120px;margin:0 auto;padding:18px 16px 40px}
+.hub h1{font-size:30px;margin:0 0 4px;letter-spacing:-.5px}.hub>p{color:var(--soluk);margin:0 0 18px}
+.liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.oy{display:block;background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s}
+.oy:hover{transform:translateY(-2px);border-color:var(--vurgu)}
+.oy .resim{background:linear-gradient(135deg,#e01b28,#8f0a13);height:140px;display:grid;place-items:center}.oy .resim svg{height:104px}
+.oy .yazi{padding:12px 14px 14px}.oy h2{margin:0 0 4px;font-size:19px}.oy p{margin:0 0 10px;color:var(--soluk);font-size:14px;min-height:42px}
+.oy span{display:inline-block;background:var(--vurgu);color:#fff;font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px}
+.metin{max-width:760px;line-height:1.65;margin-top:30px}.metin h2{font-size:20px;margin:22px 0 6px}.metin h3{font-size:17px;margin:14px 0 4px}
+</style></head><body>
+<header><div class="sar"><div class="ust"><a class="logo" href="/" aria-label="7yirmi4 ana sayfa"><b>7</b>yirmi4</a></div><nav aria-label="Bölümler"><a href="/">Tümü</a><a href="/?k=ozet">Günün Özeti</a><a href="/?k=analiz">Analiz</a><a href="/oyunlar/" class="secili">Oyunlar</a><a href="/?k=maclar">Maç Saatleri</a><a href="/?k=rehber">Rehber</a><a href="/?k=gundem">Gündem</a><a href="/?k=ekonomi">Ekonomi</a><a href="/?k=dunya">Dünya</a><a href="/?k=spor">Spor</a><a href="/?k=teknoloji">Teknoloji</a><a href="/?k=siyaset">Siyaset</a><a href="/?k=saglik">Sağlık</a><a href="/?k=magazin">Magazin</a><a href="/?k=yasam">Yaşam</a><a href="/?k=kultur">Kültür-Sanat</a></nav></div></header>
 <main class="hub">
   <h1>Oyunlar</h1>
-  <p>Ücretsiz, üyeliksiz, tarayıcıda oynanan Türkçe oyunlar. Telefon ve bilgisayarda çalışır.</p>
-  <div class="liste">
-    <a class="oy" href="/oyunlar/adam-asmaca/">
-      <div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M20 180h100M50 180V15h90M50 45l30-30M140 15v23"/><circle cx="140" cy="54" r="16"/><path d="M140 70v48M140 82l-22 22M140 82l22 22M140 118l-18 32M140 118l18 32"/></svg></div>
-      <div class="yazi"><h2>Adam Asmaca</h2><p>Kolay, orta ve zor seviye. Genel kültür ağırlıklı, sınırsız kelime.</p><span>Hemen oyna</span></div>
-    </a>
-    <div class="oy yakinda"><div class="resim"></div><div class="yazi"><h2>Yeni oyunlar yakında</h2><p>Yeni kelime ve bilgi oyunları yolda.</p></div></div>
-  </div>
+  <p>Ücretsiz, üyeliksiz, tarayıcıda oynanan Türkçe kelime ve bilgi oyunları. Telefon ve bilgisayarda çalışır.</p>
+  <div class="liste"><a class="oy" href="/oyunlar/adam-asmaca/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 180h100M50 180V15h90M50 45l30-30M140 15v23"/><circle cx="140" cy="54" r="16"/><path d="M140 70v48M140 82l-22 22M140 82l22 22M140 118l-18 32M140 118l18 32"/></svg></div><div class="yazi"><h2>Adam Asmaca</h2><p>Kolay, orta ve zor seviye; genel kültür ağırlıklı sınırsız kelime.</p><span>Hemen oyna</span></div></a><a class="oy" href="/oyunlar/kelime-bulmaca/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="60" width="30" height="30" rx="5"/><rect x="50" y="60" width="30" height="30" rx="5" fill="#fff"/><rect x="85" y="60" width="30" height="30" rx="5"/><rect x="120" y="60" width="30" height="30" rx="5" fill="#fff"/><rect x="155" y="60" width="30" height="30" rx="5"/><rect x="15" y="100" width="30" height="30" rx="5"/><rect x="50" y="100" width="30" height="30" rx="5"/><rect x="85" y="100" width="30" height="30" rx="5" fill="#fff"/><rect x="120" y="100" width="30" height="30" rx="5"/><rect x="155" y="100" width="30" height="30" rx="5"/></svg></div><div class="yazi"><h2>5 Harfli Kelime Bulmaca</h2><p>6 denemede gizli kelimeyi bul. Yeşil, sarı, gri ipuçlarıyla.</p><span>Hemen oyna</span></div></a><a class="oy" href="/oyunlar/karisik-harf/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="70" width="40" height="46" rx="8" transform="rotate(-10 40 93)"/><rect x="70" y="64" width="40" height="46" rx="8" transform="rotate(8 90 87)"/><rect x="120" y="72" width="40" height="46" rx="8" transform="rotate(-6 140 95)"/><path d="M40 150c30 20 90 20 120 0" /><path d="M150 140l10 10-14 4"/></svg></div><div class="yazi"><h2>Karışık Harf</h2><p>Harfleri karışık kelimeyi süre bitmeden düzelt.</p><span>Hemen oyna</span></div></a><a class="oy" href="/oyunlar/genel-kultur-yarismasi/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="85" r="55"/><path d="M80 70a20 20 0 1 1 28 18c-6 3-8 7-8 14M100 122v4"/></svg></div><div class="yazi"><h2>Genel Kültür Yarışması</h2><p>Süreli, 4 şıklı sorular; tarih, coğrafya, bilim, edebiyat, spor.</p><span>Hemen oyna</span></div></a><a class="oy" href="/oyunlar/haftanin-haber-quizi/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="35" width="140" height="110" rx="10"/><path d="M50 60h100M50 82h60M50 102h60M50 122h100"/><rect x="122" y="78" width="28" height="30" rx="3"/></svg></div><div class="yazi"><h2>Haftanın Haber Quizi</h2><p>Bu haftanın gündeminden 12 soru. Haberleri ne kadar takip ettin?</p><span>Hemen oyna</span></div></a><a class="oy" href="/oyunlar/dogru-mu-yanlis-mi/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="62" cy="90" r="40"/><path d="M45 90l12 12 22-24"/><circle cx="140" cy="90" r="40"/><path d="M125 75l30 30M155 75l-30 30"/></svg></div><div class="yazi"><h2>Doğru mu Yanlış mı?</h2><p>Bilgi doğru mu yanlış mı? Hızlı karar ver, seriyi uzat.</p><span>Hemen oyna</span></div></a><a class="oy" href="/oyunlar/hangisi-once-oldu/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 90h160"/><circle cx="55" cy="90" r="12" fill="#fff"/><circle cx="145" cy="90" r="12"/><path d="M55 70V45M145 110v25"/><path d="M90 55l20 0-6-6M110 55l-6 6"/></svg></div><div class="yazi"><h2>Hangisi Önce Oldu?</h2><p>İki olaydan hangisinin önce yaşandığını tahmin et.</p><span>Hemen oyna</span></div></a></div>
   <section class="metin">
-    <h2>Online adam asmaca oyunu oyna</h2>
-    <p>Klasik adam asmaca oyununu Türkçe alfabenin 29 harfiyle, üç zorluk seviyesinde oyna. Genel Kültür, Spor, Magazin, Bilim, Ekonomi, Dünya ve daha birçok kategoride yüzlerce kelime var; kelime sınırı yok, istediğin kadar oynayabilirsin. Skorunu Instagram hikayende ve diğer platformlarda paylaş.</p>
+    <h2>Ücretsiz online kelime ve bilgi oyunları</h2>
+    <p>7yirmi4 Oyunlar'da Türkçe alfabenin tüm harfleriyle oynanan kelime oyunları ve genel kültürünü test eden bilgi yarışmaları bir arada. <strong>Online adam asmaca oyna</strong>, Wordle benzeri <strong>5 harfli kelime bulmaca</strong> ile kelimeyi 6 denemede bul, <strong>karışık harf</strong> oyununda anagram çöz. Bilgini ölçmek için süreli <strong>genel kültür yarışması</strong>, her hafta yenilenen <strong>haftanın haber quizi</strong>, hızlı <strong>doğru mu yanlış mı</strong> turları ve tarih bilgini sınayan <strong>hangisi önce oldu</strong> oyunu seni bekliyor.</p>
+    <p>Oyunların çoğunda kolay, orta ve zor seviyeler bulunur; oyunlar sınırsızdır ve skorun, en iyi serin tarayıcında saklanır. Sonucunu Instagram hikayende ya da WhatsApp'ta paylaşıp arkadaşlarınla yarışabilirsin.</p>
+    <h2>Sık sorulan sorular</h2>
+    <h3>Oyunlar ücretsiz mi?</h3><p>Evet, tüm oyunlar ücretsizdir; üyelik ya da indirme gerekmez.</p><h3>Telefonda oynanır mı?</h3><p>Evet, tüm oyunlar telefon, tablet ve bilgisayar tarayıcısında çalışır.</p><h3>Skorumu paylaşabilir miyim?</h3><p>Her oyunda Instagram hikayesine uygun bir sonuç görseli oluşturulur; WhatsApp, X, Facebook ve Telegram'da da paylaşabilirsin.</p>
   </section>
 </main>
 <footer><div class="sar">© 7yirmi4 · <a href="/">Ana sayfa</a> · <a href="/?k=analiz">Analiz</a></div></footer>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"7yirmi4 Oyunlar","url":"https://7yirmi4.com/oyunlar/","hasPart":[{"@type":"VideoGame","name":"Adam Asmaca","url":"https://7yirmi4.com/oyunlar/adam-asmaca/"}]}</script>
-</body>
-</html>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "7yirmi4 Oyunlar", "url": "https://7yirmi4.com/oyunlar/", "hasPart": [{"@type": "VideoGame", "name": "Adam Asmaca", "url": "https://7yirmi4.com/oyunlar/adam-asmaca/"}, {"@type": "VideoGame", "name": "5 Harfli Kelime Bulmaca", "url": "https://7yirmi4.com/oyunlar/kelime-bulmaca/"}, {"@type": "VideoGame", "name": "Karışık Harf", "url": "https://7yirmi4.com/oyunlar/karisik-harf/"}, {"@type": "VideoGame", "name": "Genel Kültür Yarışması", "url": "https://7yirmi4.com/oyunlar/genel-kultur-yarismasi/"}, {"@type": "VideoGame", "name": "Haftanın Haber Quizi", "url": "https://7yirmi4.com/oyunlar/haftanin-haber-quizi/"}, {"@type": "VideoGame", "name": "Doğru mu Yanlış mı?", "url": "https://7yirmi4.com/oyunlar/dogru-mu-yanlis-mi/"}, {"@type": "VideoGame", "name": "Hangisi Önce Oldu?", "url": "https://7yirmi4.com/oyunlar/hangisi-once-oldu/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Oyunlar ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, tüm oyunlar ücretsizdir; üyelik ya da indirme gerekmez."}}, {"@type": "Question", "name": "Telefonda oynanır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, tüm oyunlar telefon, tablet ve bilgisayar tarayıcısında çalışır."}}, {"@type": "Question", "name": "Skorumu paylaşabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Her oyunda Instagram hikayesine uygun bir sonuç görseli oluşturulur; WhatsApp, X, Facebook ve Telegram'da da paylaşabilirsin."}}]}]</script>
+</body></html>

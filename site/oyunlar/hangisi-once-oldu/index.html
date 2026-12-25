@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hangisi Önce Oldu? – Online Tarih ve Zaman Çizelgesi Oyunu | 7yirmi4</title>
+<meta name="description" content="Hangisi önce oldu oyunu: 106 tarihi olay, kolay-orta-zor seviye. Türkiye ve dünya tarihi, bilim buluşları, spor. Ücretsiz, sınırsız tarih bilgi oyunu.">
+<meta name="keywords" content="hangisi önce oldu, tarih oyunu, zaman çizelgesi oyunu, tarih bilgi yarışması, tarih soruları, online tarih quiz">
+<link rel="canonical" href="https://7yirmi4.com/oyunlar/hangisi-once-oldu/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:site_name" content="7yirmi4"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Hangisi Önce Oldu? – Online Tarih ve Zaman Çizelgesi Oyunu | 7yirmi4"><meta property="og:description" content="Hangisi önce oldu oyunu: 106 tarihi olay, kolay-orta-zor seviye. Türkiye ve dünya tarihi, bilim buluşları, spor. Ücretsiz, sınırsız tarih bilgi oyunu.">
+<meta property="og:url" content="https://7yirmi4.com/oyunlar/hangisi-once-oldu/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#d4121e">
+<style>
+:root{--zemin:#f4f2ee;--kart:#fff;--yazi:#16181d;--soluk:#636875;--cizgi:#e2ded6;--vurgu:#d4121e;--vurgu-yazi:#fff;--yesil:#1f8a4c;--sari:#c99a06}
+@media(prefers-color-scheme:dark){:root{--zemin:#0f1114;--kart:#181b20;--yazi:#eceef2;--soluk:#9aa0ad;--cizgi:#282c34;--vurgu:#ff3b47;--yesil:#3fbf74;--sari:#d9ab1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sar{max-width:1120px;margin:0 auto;padding:0 16px}
+header{background:var(--kart);border-bottom:3px solid var(--vurgu);position:sticky;top:0;z-index:5}
+.ust{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:900;font-size:30px;letter-spacing:-1.5px;line-height:1}
+.logo b{background:var(--vurgu);color:var(--vurgu-yazi);padding:2px 8px;border-radius:6px;margin-right:2px}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav a{padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;color:var(--soluk)}
+nav a.secili{background:var(--yazi);color:var(--zemin)}
+@media(max-width:640px){.sar{padding:0 10px}.logo{font-size:26px}}
+.oyun{max-width:620px;margin:0 auto;padding:16px 14px 8px}
+.yol{font-size:13px;color:var(--soluk);margin:0 0 6px}.yol a:hover{color:var(--vurgu)}
+h1{font-size:28px;line-height:1.15;margin:0 0 4px;letter-spacing:-.5px}
+.alt{color:var(--soluk);margin:0 0 12px;font-size:15px}
+.seviye{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 10px}
+.seviye button{padding:10px 6px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;line-height:1.2}
+.seviye button small{display:block;font-weight:500;font-size:11.5px;color:var(--soluk);margin-top:2px}
+.seviye button.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.seviye button.secili small{color:#ffe1e3}
+.kategoriler{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;padding-bottom:2px}
+.kategoriler button{flex:none;padding:6px 12px;border:1px solid var(--cizgi);background:var(--kart);color:var(--soluk);border-radius:999px;font-size:13px;font-weight:600;cursor:pointer}
+.kategoriler button.secili{background:var(--yazi);border-color:var(--yazi);color:var(--zemin)}
+.skor{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.skor div{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:6px 4px;text-align:center}
+.skor b{display:block;font-size:19px;font-variant-numeric:tabular-nums;line-height:1.2}.skor span{font-size:11.5px;color:var(--soluk)}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:14px}
+.kust{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soluk);gap:8px;margin-bottom:8px}
+.etiket{background:var(--vurgu);color:#fff;font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.3px}
+.btn{padding:11px 20px;border-radius:999px;border:1px solid var(--vurgu);background:var(--vurgu);color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.btn.ikincil{background:transparent;color:var(--vurgu)}
+.dugmeler{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.sonuc{display:none;text-align:center;padding:12px 4px 2px}.sonuc.goster{display:block}
+.sonuc h2{margin:0 0 2px;font-size:22px}.sonuc p{margin:0 0 12px;color:var(--soluk)}
+.sure{height:6px;background:var(--cizgi);border-radius:9px;overflow:hidden;margin:0 0 12px}
+.sure i{display:block;height:100%;background:var(--vurgu);width:100%;transition:width .25s linear}
+.secenek{display:grid;gap:8px}
+.secenek button{text-align:left;padding:13px 14px;border:1px solid var(--cizgi);background:var(--zemin);color:var(--yazi);border-radius:12px;font-size:16px;font-weight:600;cursor:pointer;line-height:1.3}
+.secenek button:hover:not(:disabled){border-color:var(--vurgu)}
+.secenek button.dogru{background:var(--yesil);border-color:var(--yesil);color:#fff}
+.secenek button.yanlis{background:var(--vurgu);border-color:var(--vurgu);color:#fff}
+.secenek button:disabled{cursor:default}
+.soru{font-size:20px;font-weight:700;line-height:1.35;margin:4px 0 14px}
+.aciklama{display:none;margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--zemin);font-size:14.5px;color:var(--yazi)}
+.aciklama.goster{display:block}
+.aciklama a{color:var(--vurgu);font-weight:600}
+.perde{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.perde.acik{display:flex}
+.panel{background:var(--kart);color:var(--yazi);width:100%;max-width:520px;border-radius:18px 18px 0 0;padding:16px 16px 22px;max-height:92vh;overflow:auto}
+.panel h3{margin:0 0 10px;font-size:18px;display:flex;justify-content:space-between;align-items:center}
+.panel h3 button{border:0;background:none;color:var(--soluk);font-size:26px;line-height:1;cursor:pointer}
+.onizleme{display:block;width:44%;max-width:200px;margin:0 auto 12px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.platform{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.platform button,.platform a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border:1px solid var(--cizgi);border-radius:12px;background:var(--zemin);color:var(--yazi);font-size:12.5px;font-weight:600;cursor:pointer;text-align:center}
+.platform .ana{grid-column:1/-1;flex-direction:row;justify-content:center;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);border:0;color:#fff;font-size:15px;padding:13px}
+.platform i{font-style:normal;font-size:20px;line-height:1}
+.not{font-size:12px;color:var(--soluk);margin:10px 0 0;text-align:center}
+.bildirim{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--yazi);color:var(--zemin);padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:30}
+.bildirim.goster{opacity:1;transform:translateX(-50%)}
+.seo{max-width:760px;margin:0 auto;padding:18px 16px 40px;line-height:1.65}
+.seo h2{font-size:21px;margin:26px 0 8px;line-height:1.25}.seo h3{font-size:17px;margin:18px 0 4px}
+.seo ul,.seo ol{padding-left:20px}
+.seo table{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);font-size:14.5px}
+.seo th,.seo td{padding:8px 10px;border-bottom:1px solid var(--cizgi);text-align:left}
+.diger{display:flex;flex-wrap:wrap;gap:8px}.diger a{padding:7px 14px;border:1px solid var(--cizgi);border-radius:999px;background:var(--kart);font-weight:600;font-size:14px}.diger a:hover{border-color:var(--vurgu);color:var(--vurgu)}
+footer{border-top:1px solid var(--cizgi);padding:18px 0 28px;color:var(--soluk);font-size:13px;text-align:center}
+footer a{color:var(--vurgu);font-weight:600}
+@media(max-width:420px){h1{font-size:24px}.soru{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="sar"><div class="ust"><a class="logo" href="/" aria-label="7yirmi4 ana sayfa"><b>7</b>yirmi4</a></div><nav aria-label="Bölümler"><a href="/">Tümü</a><a href="/?k=ozet">Günün Özeti</a><a href="/?k=analiz">Analiz</a><a href="/oyunlar/" class="secili">Oyunlar</a><a href="/?k=maclar">Maç Saatleri</a><a href="/?k=rehber">Rehber</a><a href="/?k=gundem">Gündem</a><a href="/?k=ekonomi">Ekonomi</a><a href="/?k=dunya">Dünya</a><a href="/?k=spor">Spor</a><a href="/?k=teknoloji">Teknoloji</a><a href="/?k=siyaset">Siyaset</a><a href="/?k=saglik">Sağlık</a><a href="/?k=magazin">Magazin</a><a href="/?k=yasam">Yaşam</a><a href="/?k=kultur">Kültür-Sanat</a></nav></div></header>
+<main class="oyun">
+  <p class="yol"><a href="/">7yirmi4</a> › <a href="/oyunlar/">Oyunlar</a> › Hangisi Önce Oldu?</p>
+  <h1>Hangisi Önce Oldu?</h1>
+  <p class="alt">İki olaydan hangisi daha önce yaşandı? Tahmin et, yılları gör.</p>
+  <div class="seviye" role="group" aria-label="Zorluk seviyesi">
+    <button data-s="kolay">Kolay<small>en az 100 yıl fark</small></button>
+    <button data-s="orta">Orta<small>20-100 yıl fark</small></button>
+    <button data-s="zor">Zor<small>20 yıldan az fark</small></button>
+  </div>  <div class="skor">
+    <div><b id="puan">0</b><span>Puan</span></div><div><b id="seri">0</b><span>Seri</span></div>
+    <div><b id="enIyi">0</b><span>En iyi seri</span></div><div><b id="toplam">0</b><span>Doğru</span></div>
+  </div>
+  <section class="kart" aria-live="polite">
+    <div class="kust"><span class="etiket">Hangisi önce oldu?</span><span id="durum"></span></div>
+    <div class="secenek" id="secenek"></div>
+    <div class="sonuc" id="sonuc"><h2 id="sonucBaslik"></h2><p id="sonucMetin"></p>
+      <div class="dugmeler"><button class="btn" id="sonraki">Sonraki →</button><button class="btn ikincil" id="paylasAc">Paylaş</button></div></div>
+  </section>
+</main>
+
+<div class="perde" id="perde" role="dialog" aria-modal="true" aria-labelledby="pb">
+  <div class="panel">
+    <h3><span id="pb">Sonucunu paylaş</span><button id="kapat" aria-label="Kapat">×</button></h3>
+    <img class="onizleme" id="onizleme" alt="Paylaşım görseli önizlemesi">
+    <div class="platform">
+      <button class="ana" id="hikaye"><i>◎</i> Instagram / hikayede paylaş</button>
+      <a id="wa" target="_blank" rel="noopener"><i>💬</i>WhatsApp</a>
+      <a id="tw" target="_blank" rel="noopener"><i>𝕏</i>X</a>
+      <a id="fb" target="_blank" rel="noopener"><i>f</i>Facebook</a>
+      <a id="tg" target="_blank" rel="noopener"><i>✈</i>Telegram</a>
+      <button id="indir"><i>⬇</i>Görseli indir</button>
+      <button id="kopyala"><i>⧉</i>Metni kopyala</button>
+    </div>
+    <p class="not">Telefonda "hikayede paylaş" ile Instagram, WhatsApp, Facebook ve TikTok hikayelerine görsel olarak gönderebilirsin. Bilgisayarda görseli indirip paylaşabilirsin.</p>
+  </div>
+</div>
+<div class="bildirim" id="bildirim"></div>
+
+<article class="seo">
+  <h2>Hangisi önce oldu? Tarih oyunu</h2>
+  <p>Karşına çıkan iki tarihi olaydan hangisinin daha önce yaşandığını tahmin ettiğin bir zaman çizelgesi oyunu. Havuzda antik çağdan günümüze 106 olay var: Türkiye tarihi, dünya tarihi, bilim ve teknoloji buluşları, spor ve kültür. Cevabını verdikten sonra iki olayın yılı da gösterilir.</p>
+  <h2>Nasıl oynanır?</h2>
+  <ol><li>Seviyeni seç. Seviye, iki olay arasındaki zaman farkını belirler: Kolayda en az 100 yıl, Ortada 20-100 yıl, Zorda 20 yıldan az.</li><li>Önce yaşandığını düşündüğün olaya dokun (klavyede 1 ya da 2).</li><li>Yılları gör, "Sonraki" ile yeni çifte geç. Kelime ya da tur sınırı yok.</li></ol>
+  <h2>Kimler için uygun?</h2>
+  <p>Tarih derslerine hazırlanan öğrenciler, KPSS ve benzeri sınavlara çalışanlar ve genel kültürünü test etmek isteyen herkes için eğlenceli bir tekrar aracıdır.</p>
+  <h2>Sık sorulan sorular</h2>
+<h3>Kaç olay var?</h3><p>106 olay bulunur; her turda bunlardan rastgele iki olay seçildiği için yüzlerce farklı eşleşme çıkar.</p><h3>MÖ ne demek?</h3><p>Milattan önce anlamına gelir; MÖ tarihler milattan sonraki tüm tarihlerden önce gelir.</p><h3>Ücretsiz mi?</h3><p>Evet, ücretsiz ve üyeliksizdir.</p>
+  <h2>Diğer oyunlar</h2>
+  <div class="diger"><a href="/oyunlar/adam-asmaca/">Adam Asmaca</a><a href="/oyunlar/kelime-bulmaca/">5 Harfli Kelime Bulmaca</a><a href="/oyunlar/karisik-harf/">Karışık Harf</a><a href="/oyunlar/genel-kultur-yarismasi/">Genel Kültür Yarışması</a><a href="/oyunlar/haftanin-haber-quizi/">Haftanın Haber Quizi</a><a href="/oyunlar/dogru-mu-yanlis-mi/">Doğru mu Yanlış mı?</a></div>
+</article>
+<footer><div class="sar">© 7yirmi4 · <a href="/">Ana sayfa</a> · <a href="/oyunlar/">Tüm oyunlar</a></div></footer>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["VideoGame", "WebApplication"], "name": "7yirmi4 Hangisi Önce Oldu?", "url": "https://7yirmi4.com/oyunlar/hangisi-once-oldu/", "description": "Hangisi önce oldu oyunu: 106 tarihi olay, kolay-orta-zor seviye. Türkiye ve dünya tarihi, bilim buluşları, spor. Ücretsiz, sınırsız tarih bilgi oyunu.", "inLanguage": "tr", "genre": ["Tarih oyunu"], "gamePlatform": "Web tarayıcı", "applicationCategory": "GameApplication", "operatingSystem": "Tümü", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}, "publisher": {"@type": "Organization", "name": "7yirmi4", "url": "https://7yirmi4.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "7yirmi4", "item": "https://7yirmi4.com/"}, {"@type": "ListItem", "position": 2, "name": "Oyunlar", "item": "https://7yirmi4.com/oyunlar/"}, {"@type": "ListItem", "position": 3, "name": "Hangisi Önce Oldu?", "item": "https://7yirmi4.com/oyunlar/hangisi-once-oldu/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kaç olay var?", "acceptedAnswer": {"@type": "Answer", "text": "106 olay bulunur; her turda bunlardan rastgele iki olay seçildiği için yüzlerce farklı eşleşme çıkar."}}, {"@type": "Question", "name": "MÖ ne demek?", "acceptedAnswer": {"@type": "Answer", "text": "Milattan önce anlamına gelir; MÖ tarihler milattan sonraki tüm tarihlerden önce gelir."}}, {"@type": "Question", "name": "Ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, ücretsiz ve üyeliksizdir."}}]}]</script>
+<script>
+{
+const OYUN = "hangisi-once-oldu"; const SITE = "https://7yirmi4.com/oyunlar/hangisi-once-oldu/";
+
+const $ = id => document.getElementById(id);
+const tr = s => s.toLocaleUpperCase("tr-TR");
+const karistir = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+function depo(k,v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem("7y4-"+OYUN+"-"+k)); localStorage.setItem("7y4-"+OYUN+"-"+k, JSON.stringify(v)); }catch(e){ return null; } }
+function bildir(m){ const b=$("bildirim"); b.textContent=m; b.classList.add("goster"); setTimeout(()=>b.classList.remove("goster"),2000); }
+const P = (()=>{
+  let blob=null, metin="";
+  function gorsel(o){
+    const c=document.createElement("canvas"); c.width=1080; c.height=1920; const g=c.getContext("2d");
+    const gr=g.createLinearGradient(0,0,0,1920); gr.addColorStop(0,"#e01b28"); gr.addColorStop(1,"#8f0a13");
+    g.fillStyle=gr; g.fillRect(0,0,1080,1920);
+    g.fillStyle="rgba(255,255,255,.06)"; g.font="900 150px system-ui,Arial";
+    "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ".split("").forEach((h,i)=>g.fillText(h,(i%6)*190+10,260+Math.floor(i/6)*330));
+    g.textAlign="center";
+    g.fillStyle="#fff"; g.beginPath(); g.roundRect(390,150,300,120,24); g.fill();
+    g.fillStyle="#d4121e"; g.font="900 96px system-ui,Arial"; g.fillText("7",462,245);
+    g.fillStyle="#16181d"; g.font="900 64px system-ui,Arial"; g.fillText("yirmi4",585,236);
+    g.fillStyle="#fff"; g.font="900 104px system-ui,Arial";
+    o.baslik.forEach((s,i)=>g.fillText(s,540,460+i*120));
+    const y0=460+o.baslik.length*120-40;
+    g.font="700 46px system-ui,Arial"; g.fillStyle="rgba(255,255,255,.85)"; g.fillText(o.alt||"",540,y0+40);
+    if(o.cizim) o.cizim(g, y0+100);
+    const kutu=(x,y,deger,etiket)=>{ g.fillStyle="rgba(255,255,255,.14)"; g.beginPath(); g.roundRect(x,y,300,220,28); g.fill(); g.fillStyle="#fff"; g.font="900 96px system-ui,Arial"; g.fillText(String(deger),x+150,y+125); g.font="600 34px system-ui,Arial"; g.fillStyle="rgba(255,255,255,.85)"; g.fillText(etiket,x+150,y+180); };
+    o.kutular.slice(0,3).forEach((k,i)=>kutu(60+i*330,1270,k[0],k[1]));
+    g.fillStyle="#fff"; g.font="800 56px system-ui,Arial"; g.fillText(o.davet||"Sen de dene!",540,1640);
+    g.fillStyle="#fff"; g.beginPath(); g.roundRect(170,1690,740,100,50); g.fill();
+    g.fillStyle="#d4121e"; g.font="800 44px system-ui,Arial"; g.fillText("7yirmi4.com/oyunlar",540,1756);
+    return c;
+  }
+  function ac(o){
+    metin=o.metin; const c=gorsel(o); $("onizleme").src=c.toDataURL("image/png"); c.toBlob(b=>blob=b,"image/png");
+    const t=encodeURIComponent(metin), u=encodeURIComponent(SITE);
+    $("wa").href="https://wa.me/?text="+t; $("tw").href="https://twitter.com/intent/tweet?text="+t;
+    $("fb").href="https://www.facebook.com/sharer/sharer.php?u="+u; $("tg").href="https://t.me/share/url?url="+u+"&text="+t;
+    $("perde").classList.add("acik");
+  }
+  function indir(){ try{ const a=document.createElement("a"); a.href=$("onizleme").src; a.download="7yirmi4-"+OYUN+".png"; document.body.appendChild(a); a.click(); a.remove(); bildir("Görsel indirildi"); }catch(e){ bildir("İndirilemedi"); } }
+  $("kapat").onclick=()=>$("perde").classList.remove("acik");
+  $("perde").onclick=e=>{ if(e.target.id==="perde") $("perde").classList.remove("acik"); };
+  $("indir").onclick=indir;
+  $("kopyala").onclick=async()=>{ try{ await navigator.clipboard.writeText(metin); bildir("Metin kopyalandı"); }catch(e){ bildir("Kopyalanamadı"); } };
+  $("hikaye").onclick=async()=>{
+    try{ if(blob){ const f=new File([blob],"7yirmi4-"+OYUN+".png",{type:"image/png"});
+      if(navigator.canShare && navigator.canShare({files:[f]})){ await navigator.share({files:[f], text:metin}); return; } } }
+    catch(e){ if(e && e.name==="AbortError") return; }
+    indir(); bildir("Görseli indirip hikayene ekleyebilirsin");
+  };
+  return {ac, acik:()=>$("perde").classList.contains("acik")};
+})();
+
+const OLAYLAR=[{"o":"Mısır'da Keops Piramidi'nin inşası","y":-2560,"k":"Dünya"},{"o":"Truva Savaşı'nın efsanevi tarihi","y":-1180,"k":"Dünya"},{"o":"İlk antik Olimpiyat Oyunları","y":-776,"k":"Spor"},{"o":"Roma'nın kuruluşu (efsaneye göre)","y":-753,"k":"Dünya"},{"o":"Büyük İskender'in ölümü","y":-323,"k":"Dünya"},{"o":"Julius Caesar'ın öldürülmesi","y":-44,"k":"Dünya"},{"o":"Roma İmparatorluğu'nun ikiye ayrılması","y":395,"k":"Dünya"},{"o":"Batı Roma İmparatorluğu'nun yıkılışı","y":476,"k":"Dünya"},{"o":"Ayasofya'nın (bugünkü yapının) tamamlanması","y":537,"k":"Türkiye"},{"o":"Göktürk Devleti'nin kuruluşu","y":552,"k":"Türkiye"},{"o":"Hicret","y":622,"k":"Dünya"},{"o":"Talas Savaşı","y":751,"k":"Türkiye"},{"o":"Malazgirt Savaşı","y":1071,"k":"Türkiye"},{"o":"Birinci Haçlı Seferi'nin başlaması","y":1096,"k":"Dünya"},{"o":"Miryokefalon Savaşı","y":1176,"k":"Türkiye"},{"o":"Cengiz Han'ın Moğol İmparatorluğu'nu kurması","y":1206,"k":"Dünya"},{"o":"Magna Carta'nın imzalanması","y":1215,"k":"Dünya"},{"o":"Osmanlı Devleti'nin kuruluşu","y":1299,"k":"Türkiye"},{"o":"Bursa'nın fethi","y":1326,"k":"Türkiye"},{"o":"Kosova Savaşı","y":1389,"k":"Türkiye"},{"o":"Ankara Savaşı","y":1402,"k":"Türkiye"},{"o":"İstanbul'un fethi","y":1453,"k":"Türkiye"},{"o":"Gutenberg matbaasıyla ilk İncil'in basılması","y":1455,"k":"Bilim"},{"o":"Kolomb'un Amerika'ya ulaşması","y":1492,"k":"Dünya"},{"o":"Piri Reis'in ilk dünya haritasını çizmesi","y":1513,"k":"Türkiye"},{"o":"Mercidabık Savaşı","y":1516,"k":"Türkiye"},{"o":"Mohaç Meydan Muharebesi","y":1526,"k":"Türkiye"},{"o":"Preveze Deniz Savaşı","y":1538,"k":"Türkiye"},{"o":"Süleymaniye Camii'nin tamamlanması","y":1557,"k":"Türkiye"},{"o":"Kanuni Sultan Süleyman'ın ölümü","y":1566,"k":"Türkiye"},{"o":"İnebahtı Deniz Savaşı","y":1571,"k":"Türkiye"},{"o":"Sultanahmet Camii'nin tamamlanması","y":1616,"k":"Türkiye"},{"o":"II. Viyana Kuşatması","y":1683,"k":"Türkiye"},{"o":"Newton'un Principia'yı yayımlaması","y":1687,"k":"Bilim"},{"o":"Karlofça Antlaşması","y":1699,"k":"Türkiye"},{"o":"İbrahim Müteferrika'nın ilk Türk matbaasını kurması","y":1727,"k":"Türkiye"},{"o":"ABD Bağımsızlık Bildirgesi","y":1776,"k":"Dünya"},{"o":"Fransız İhtilali'nin başlaması","y":1789,"k":"Dünya"},{"o":"Napolyon'un Waterloo'da yenilmesi","y":1815,"k":"Dünya"},{"o":"Yeniçeri Ocağı'nın kaldırılması","y":1826,"k":"Türkiye"},{"o":"Takvim-i Vekayi'nin yayımlanması","y":1831,"k":"Türkiye"},{"o":"Tanzimat Fermanı","y":1839,"k":"Türkiye"},{"o":"Dolmabahçe Sarayı'nın tamamlanması","y":1856,"k":"Türkiye"},{"o":"Darwin'in Türlerin Kökeni'ni yayımlaması","y":1859,"k":"Bilim"},{"o":"ABD İç Savaşı'nın başlaması","y":1861,"k":"Dünya"},{"o":"Kanun-i Esasi'nin ilanı","y":1876,"k":"Türkiye"},{"o":"Graham Bell'in telefonun patentini alması","y":1876,"k":"Bilim"},{"o":"Atatürk'ün doğumu","y":1881,"k":"Türkiye"},{"o":"Eyfel Kulesi'nin tamamlanması","y":1889,"k":"Dünya"},{"o":"İlk modern Olimpiyat Oyunları (Atina)","y":1896,"k":"Spor"},{"o":"Wright kardeşlerin ilk motorlu uçuşu","y":1903,"k":"Bilim"},{"o":"Galatasaray Spor Kulübü'nün kuruluşu","y":1905,"k":"Spor"},{"o":"Fenerbahçe Spor Kulübü'nün kuruluşu","y":1907,"k":"Spor"},{"o":"II. Meşrutiyet'in ilanı","y":1908,"k":"Türkiye"},{"o":"Titanic'in batması","y":1912,"k":"Dünya"},{"o":"Birinci Dünya Savaşı'nın başlaması","y":1914,"k":"Dünya"},{"o":"Çanakkale Deniz Zaferi","y":1915,"k":"Türkiye"},{"o":"Einstein'ın genel görelilik kuramını yayımlaması","y":1915,"k":"Bilim"},{"o":"Atatürk'ün Samsun'a çıkışı","y":1919,"k":"Türkiye"},{"o":"TBMM'nin açılışı","y":1920,"k":"Türkiye"},{"o":"İstiklal Marşı'nın kabulü","y":1921,"k":"Türkiye"},{"o":"Sakarya Meydan Muharebesi","y":1921,"k":"Türkiye"},{"o":"Büyük Taarruz ve Başkomutanlık Meydan Muharebesi","y":1922,"k":"Türkiye"},{"o":"Cumhuriyet'in ilanı","y":1923,"k":"Türkiye"},{"o":"Lozan Antlaşması","y":1923,"k":"Türkiye"},{"o":"Halifeliğin kaldırılması","y":1924,"k":"Türkiye"},{"o":"Penisilinin keşfi","y":1928,"k":"Bilim"},{"o":"Harf İnkılabı","y":1928,"k":"Türkiye"},{"o":"İlk FIFA Dünya Kupası","y":1930,"k":"Spor"},{"o":"Kadınlara milletvekili seçme ve seçilme hakkı","y":1934,"k":"Türkiye"},{"o":"Soyadı Kanunu","y":1934,"k":"Türkiye"},{"o":"Atatürk'ün ölümü","y":1938,"k":"Türkiye"},{"o":"İkinci Dünya Savaşı'nın başlaması","y":1939,"k":"Dünya"},{"o":"Birleşmiş Milletler'in kuruluşu","y":1945,"k":"Dünya"},{"o":"Türkiye'de çok partili ilk genel seçim","y":1946,"k":"Türkiye"},{"o":"Türkiye'nin NATO'ya katılması","y":1952,"k":"Türkiye"},{"o":"DNA'nın çift sarmal yapısının tanımlanması","y":1953,"k":"Bilim"},{"o":"İlk yapay uydu Sputnik'in fırlatılması","y":1957,"k":"Bilim"},{"o":"Yuri Gagarin'in uzaya çıkması","y":1961,"k":"Bilim"},{"o":"Berlin Duvarı'nın inşası","y":1961,"k":"Dünya"},{"o":"Türkiye'den Almanya'ya işçi göçünü başlatan anlaşma","y":1961,"k":"Türkiye"},{"o":"Boğaziçi Köprüsü'nün açılışı","y":1973,"k":"Türkiye"},{"o":"Apollo 11 ile Ay'a ilk iniş","y":1969,"k":"Bilim"},{"o":"Kıbrıs Barış Harekâtı","y":1974,"k":"Türkiye"},{"o":"TRT'nin renkli yayına başlaması","y":1984,"k":"Türkiye"},{"o":"Çernobil nükleer kazası","y":1986,"k":"Dünya"},{"o":"Fatih Sultan Mehmet Köprüsü'nün açılışı","y":1988,"k":"Türkiye"},{"o":"Berlin Duvarı'nın yıkılışı","y":1989,"k":"Dünya"},{"o":"Dünya çapında ağın (WWW) ilk web sitesi","y":1991,"k":"Bilim"},{"o":"Sovyetler Birliği'nin dağılması","y":1991,"k":"Dünya"},{"o":"Türkiye'nin AB ile Gümrük Birliği'ne girmesi","y":1996,"k":"Türkiye"},{"o":"Marmara Depremi (Gölcük)","y":1999,"k":"Türkiye"},{"o":"Galatasaray'ın UEFA Kupası'nı kazanması","y":2000,"k":"Spor"},{"o":"Avro banknotlarının tedavüle girmesi","y":2002,"k":"Dünya"},{"o":"Türkiye'nin Dünya Kupası'nda üçüncü olması","y":2002,"k":"Spor"},{"o":"Sertab Erener'in Eurovision'ı kazanması","y":2003,"k":"Türkiye"},{"o":"Facebook'un kuruluşu","y":2004,"k":"Bilim"},{"o":"Orhan Pamuk'un Nobel Edebiyat Ödülü alması","y":2006,"k":"Türkiye"},{"o":"İlk iPhone'un tanıtılması","y":2007,"k":"Bilim"},{"o":"Marmaray'ın açılışı","y":2013,"k":"Türkiye"},{"o":"Aziz Sancar'ın Nobel Kimya Ödülü alması","y":2015,"k":"Türkiye"},{"o":"Yavuz Sultan Selim Köprüsü'nün açılışı","y":2016,"k":"Türkiye"},{"o":"İstanbul Havalimanı'nın açılışı","y":2018,"k":"Türkiye"},{"o":"Dünya Sağlık Örgütü'nün COVID-19'u pandemi ilan etmesi","y":2020,"k":"Dünya"},{"o":"1915 Çanakkale Köprüsü'nün açılışı","y":2022,"k":"Türkiye"},{"o":"Kahramanmaraş merkezli depremler","y":2023,"k":"Türkiye"}];
+
+let ayar = depo("ayar") || {seviye:"orta", kat:"Hepsi"};
+let kalici = depo("kalici") || {enIyi:0, toplam:0};
+let oturum = {puan:0, seri:0, oynanan:0, dogru:0};
+function skorYaz(){ $("puan").textContent=oturum.puan; $("seri").textContent=oturum.seri; $("enIyi").textContent=kalici.enIyi; $("toplam").textContent=kalici.toplam; }
+function seviyeKur(cb){ document.querySelectorAll(".seviye button").forEach(b=>{ b.classList.toggle("secili", b.dataset.s===ayar.seviye); b.onclick=()=>{ ayar.seviye=b.dataset.s; depo("ayar",ayar); seviyeKur(cb); oturum.seri=0; cb(); }; }); }
+function kategoriKur(liste, cb){ const k=["Hepsi",...liste]; $("kategoriler").innerHTML=k.map(x=>`<button data-k="${x}" class="${x===ayar.kat?"secili":""}">${x}</button>`).join("");
+  $("kategoriler").querySelectorAll("button").forEach(b=>b.onclick=()=>{ ayar.kat=b.dataset.k; depo("ayar",ayar); kategoriKur(liste,cb); oturum.seri=0; cb(); }); }
+function dogruSay(puan){ oturum.puan+=puan; oturum.seri++; oturum.dogru++; kalici.toplam++; if(oturum.seri>kalici.enIyi) kalici.enIyi=oturum.seri; depo("kalici",kalici); }
+function yanlisSay(){ oturum.seri=0; depo("kalici",kalici); }
+const SEVAD={kolay:"Kolay",orta:"Orta",zor:"Zor"};
+function siradan(havuz, anahtar, kimlik){ // tekrar etmeden sıradaki
+  const g=new Set(depo("g-"+anahtar)||[]); let aday=havuz.filter(x=>!g.has(kimlik(x)));
+  if(!aday.length){ g.clear(); aday=havuz.slice(); }
+  const sec=aday[Math.floor(Math.random()*aday.length)]; g.add(kimlik(sec)); depo("g-"+anahtar,[...g]); return sec; }
+
+const PUAN={kolay:10,orta:20,zor:30};
+const ARALIK={kolay:[100,1e9],orta:[20,99],zor:[1,19]};
+let cift=null, bitti=false;
+const yil=y=>y<0?("MÖ "+(-y)):String(y);
+function yeni(){
+  bitti=false; $("sonuc").classList.remove("goster");
+  const [a,b]=ARALIK[ayar.seviye]; let t=0, x, y;
+  do{ x=OLAYLAR[Math.floor(Math.random()*OLAYLAR.length)]; y=OLAYLAR[Math.floor(Math.random()*OLAYLAR.length)]; t++; }
+  while(t<500 && (x===y || Math.abs(x.y-y.y)<a || Math.abs(x.y-y.y)>b));
+  cift=[x,y];
+  $("secenek").innerHTML=cift.map((o,i)=>`<button data-i="${i}" style="padding:18px 14px;font-size:17px"><span style="display:block;font-size:12px;color:inherit;opacity:.75;font-weight:700;text-transform:uppercase;margin-bottom:4px">${o.k}</span>${o.o}<span class="yil" style="display:none;font-size:22px;font-weight:900;margin-top:6px"></span></button>`).join('<div style="text-align:center;font-weight:800;color:var(--soluk)">mı, yoksa</div>');
+  $("secenek").querySelectorAll("button").forEach(b=>b.onclick=()=>cevap(+b.dataset.i));
+  $("durum").textContent="Önce olana dokun"; skorYaz();
+}
+function cevap(i){
+  if(bitti) return; bitti=true; oturum.oynanan++;
+  const once = cift[0].y<=cift[1].y?0:1, ok=i===once;
+  $("secenek").querySelectorAll("button").forEach((b,j)=>{ b.disabled=true; const s=b.querySelector(".yil"); s.textContent=yil(cift[j].y); s.style.display="block"; if(j===once) b.classList.add("dogru"); else if(j===i) b.classList.add("yanlis"); });
+  const fark=Math.abs(cift[0].y-cift[1].y);
+  if(ok){ const p=PUAN[ayar.seviye]; dogruSay(p); $("sonucBaslik").textContent="Doğru! ⏳"; $("sonucMetin").textContent=`+${p} puan · ${fark} yıl fark · Seri: ${oturum.seri}`; }
+  else { yanlisSay(); $("sonucBaslik").textContent="Olmadı 😕"; $("sonucMetin").textContent=`Aralarında ${fark} yıl var.`; }
+  skorYaz(); $("sonuc").classList.add("goster"); $("sonraki").focus({preventScroll:true});
+}
+function paylas(){ P.ac({baslik:["HANGİSİ","ÖNCE OLDU?"], alt:SEVAD[ayar.seviye]+" seviye", kutular:[[oturum.puan,"Puan"],[kalici.enIyi,"En iyi seri"],[oturum.dogru+"/"+oturum.oynanan,"Doğru"]], davet:"Tarih bilgine güveniyor musun?",
+  metin:`7yirmi4 Hangisi Önce Oldu? ⏳\n${oturum.oynanan} turda ${oturum.dogru} doğru · En iyi seri: ${kalici.enIyi}\nSen de dene 👉 ${SITE}`}); }
+$("sonraki").onclick=yeni; $("paylasAc").onclick=paylas;
+document.addEventListener("keydown",e=>{ if(P.acik()) return; if(e.key==="Enter"&&bitti){e.preventDefault();yeni();return;} if(!bitti&&(e.key==="1"||e.key==="ArrowUp")) cevap(0); if(!bitti&&(e.key==="2"||e.key==="ArrowDown")) cevap(1); });
+seviyeKur(yeni); yeni();
+
+}
+</script>
+</body>
+</html>

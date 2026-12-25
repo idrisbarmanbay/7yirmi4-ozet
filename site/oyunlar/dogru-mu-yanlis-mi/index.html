@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doğru mu Yanlış mı? – Online Bilgi Oyunu | 7yirmi4</title>
+<meta name="description" content="Doğru mu yanlış mı oyunu: 137 bilgi, süreli turlar, her cevapta açıklama. Bilim, tarih, coğrafya ve spor. Ücretsiz, sınırsız, hikayede paylaş.">
+<meta name="keywords" content="doğru mu yanlış mı, doğru yanlış oyunu, bilgi oyunu, genel kültür, doğru yanlış soruları, online quiz">
+<link rel="canonical" href="https://7yirmi4.com/oyunlar/dogru-mu-yanlis-mi/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:site_name" content="7yirmi4"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Doğru mu Yanlış mı? – Online Bilgi Oyunu | 7yirmi4"><meta property="og:description" content="Doğru mu yanlış mı oyunu: 137 bilgi, süreli turlar, her cevapta açıklama. Bilim, tarih, coğrafya ve spor. Ücretsiz, sınırsız, hikayede paylaş.">
+<meta property="og:url" content="https://7yirmi4.com/oyunlar/dogru-mu-yanlis-mi/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#d4121e">
+<style>
+:root{--zemin:#f4f2ee;--kart:#fff;--yazi:#16181d;--soluk:#636875;--cizgi:#e2ded6;--vurgu:#d4121e;--vurgu-yazi:#fff;--yesil:#1f8a4c;--sari:#c99a06}
+@media(prefers-color-scheme:dark){:root{--zemin:#0f1114;--kart:#181b20;--yazi:#eceef2;--soluk:#9aa0ad;--cizgi:#282c34;--vurgu:#ff3b47;--yesil:#3fbf74;--sari:#d9ab1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sar{max-width:1120px;margin:0 auto;padding:0 16px}
+header{background:var(--kart);border-bottom:3px solid var(--vurgu);position:sticky;top:0;z-index:5}
+.ust{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:900;font-size:30px;letter-spacing:-1.5px;line-height:1}
+.logo b{background:var(--vurgu);color:var(--vurgu-yazi);padding:2px 8px;border-radius:6px;margin-right:2px}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav a{padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;color:var(--soluk)}
+nav a.secili{background:var(--yazi);color:var(--zemin)}
+@media(max-width:640px){.sar{padding:0 10px}.logo{font-size:26px}}
+.oyun{max-width:620px;margin:0 auto;padding:16px 14px 8px}
+.yol{font-size:13px;color:var(--soluk);margin:0 0 6px}.yol a:hover{color:var(--vurgu)}
+h1{font-size:28px;line-height:1.15;margin:0 0 4px;letter-spacing:-.5px}
+.alt{color:var(--soluk);margin:0 0 12px;font-size:15px}
+.seviye{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 10px}
+.seviye button{padding:10px 6px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;line-height:1.2}
+.seviye button small{display:block;font-weight:500;font-size:11.5px;color:var(--soluk);margin-top:2px}
+.seviye button.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.seviye button.secili small{color:#ffe1e3}
+.kategoriler{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;padding-bottom:2px}
+.kategoriler button{flex:none;padding:6px 12px;border:1px solid var(--cizgi);background:var(--kart);color:var(--soluk);border-radius:999px;font-size:13px;font-weight:600;cursor:pointer}
+.kategoriler button.secili{background:var(--yazi);border-color:var(--yazi);color:var(--zemin)}
+.skor{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.skor div{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:6px 4px;text-align:center}
+.skor b{display:block;font-size:19px;font-variant-numeric:tabular-nums;line-height:1.2}.skor span{font-size:11.5px;color:var(--soluk)}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:14px}
+.kust{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soluk);gap:8px;margin-bottom:8px}
+.etiket{background:var(--vurgu);color:#fff;font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.3px}
+.btn{padding:11px 20px;border-radius:999px;border:1px solid var(--vurgu);background:var(--vurgu);color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.btn.ikincil{background:transparent;color:var(--vurgu)}
+.dugmeler{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.sonuc{display:none;text-align:center;padding:12px 4px 2px}.sonuc.goster{display:block}
+.sonuc h2{margin:0 0 2px;font-size:22px}.sonuc p{margin:0 0 12px;color:var(--soluk)}
+.sure{height:6px;background:var(--cizgi);border-radius:9px;overflow:hidden;margin:0 0 12px}
+.sure i{display:block;height:100%;background:var(--vurgu);width:100%;transition:width .25s linear}
+.secenek{display:grid;gap:8px}
+.secenek button{text-align:left;padding:13px 14px;border:1px solid var(--cizgi);background:var(--zemin);color:var(--yazi);border-radius:12px;font-size:16px;font-weight:600;cursor:pointer;line-height:1.3}
+.secenek button:hover:not(:disabled){border-color:var(--vurgu)}
+.secenek button.dogru{background:var(--yesil);border-color:var(--yesil);color:#fff}
+.secenek button.yanlis{background:var(--vurgu);border-color:var(--vurgu);color:#fff}
+.secenek button:disabled{cursor:default}
+.soru{font-size:20px;font-weight:700;line-height:1.35;margin:4px 0 14px}
+.aciklama{display:none;margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--zemin);font-size:14.5px;color:var(--yazi)}
+.aciklama.goster{display:block}
+.aciklama a{color:var(--vurgu);font-weight:600}
+.perde{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.perde.acik{display:flex}
+.panel{background:var(--kart);color:var(--yazi);width:100%;max-width:520px;border-radius:18px 18px 0 0;padding:16px 16px 22px;max-height:92vh;overflow:auto}
+.panel h3{margin:0 0 10px;font-size:18px;display:flex;justify-content:space-between;align-items:center}
+.panel h3 button{border:0;background:none;color:var(--soluk);font-size:26px;line-height:1;cursor:pointer}
+.onizleme{display:block;width:44%;max-width:200px;margin:0 auto 12px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.platform{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.platform button,.platform a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border:1px solid var(--cizgi);border-radius:12px;background:var(--zemin);color:var(--yazi);font-size:12.5px;font-weight:600;cursor:pointer;text-align:center}
+.platform .ana{grid-column:1/-1;flex-direction:row;justify-content:center;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);border:0;color:#fff;font-size:15px;padding:13px}
+.platform i{font-style:normal;font-size:20px;line-height:1}
+.not{font-size:12px;color:var(--soluk);margin:10px 0 0;text-align:center}
+.bildirim{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--yazi);color:var(--zemin);padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:30}
+.bildirim.goster{opacity:1;transform:translateX(-50%)}
+.seo{max-width:760px;margin:0 auto;padding:18px 16px 40px;line-height:1.65}
+.seo h2{font-size:21px;margin:26px 0 8px;line-height:1.25}.seo h3{font-size:17px;margin:18px 0 4px}
+.seo ul,.seo ol{padding-left:20px}
+.seo table{width:100%;border-collapse:collapse;background:var(--kart);border:1px solid var(--cizgi);font-size:14.5px}
+.seo th,.seo td{padding:8px 10px;border-bottom:1px solid var(--cizgi);text-align:left}
+.diger{display:flex;flex-wrap:wrap;gap:8px}.diger a{padding:7px 14px;border:1px solid var(--cizgi);border-radius:999px;background:var(--kart);font-weight:600;font-size:14px}.diger a:hover{border-color:var(--vurgu);color:var(--vurgu)}
+footer{border-top:1px solid var(--cizgi);padding:18px 0 28px;color:var(--soluk);font-size:13px;text-align:center}
+footer a{color:var(--vurgu);font-weight:600}
+@media(max-width:420px){h1{font-size:24px}.soru{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="sar"><div class="ust"><a class="logo" href="/" aria-label="7yirmi4 ana sayfa"><b>7</b>yirmi4</a></div><nav aria-label="Bölümler"><a href="/">Tümü</a><a href="/?k=ozet">Günün Özeti</a><a href="/?k=analiz">Analiz</a><a href="/oyunlar/" class="secili">Oyunlar</a><a href="/?k=maclar">Maç Saatleri</a><a href="/?k=rehber">Rehber</a><a href="/?k=gundem">Gündem</a><a href="/?k=ekonomi">Ekonomi</a><a href="/?k=dunya">Dünya</a><a href="/?k=spor">Spor</a><a href="/?k=teknoloji">Teknoloji</a><a href="/?k=siyaset">Siyaset</a><a href="/?k=saglik">Sağlık</a><a href="/?k=magazin">Magazin</a><a href="/?k=yasam">Yaşam</a><a href="/?k=kultur">Kültür-Sanat</a></nav></div></header>
+<main class="oyun">
+  <p class="yol"><a href="/">7yirmi4</a> › <a href="/oyunlar/">Oyunlar</a> › Doğru mu Yanlış mı?</p>
+  <h1>Doğru mu Yanlış mı?</h1>
+  <p class="alt">Bilgiyi oku, hızlı karar ver. Doğrusunu açıklamasıyla öğren.</p>
+  <div class="seviye" role="group" aria-label="Zorluk seviyesi">
+    <button data-s="kolay">Kolay<small>15 sn süre</small></button>
+    <button data-s="orta">Orta<small>10 sn süre</small></button>
+    <button data-s="zor">Zor<small>6 sn süre</small></button>
+  </div>  <div class="skor">
+    <div><b id="puan">0</b><span>Puan</span></div><div><b id="seri">0</b><span>Seri</span></div>
+    <div><b id="enIyi">0</b><span>En iyi seri</span></div><div><b id="toplam">0</b><span>Doğru</span></div>
+  </div>
+  <section class="kart" aria-live="polite">
+    <div class="kust"><span class="etiket" id="kategori"></span><span>Kalan süre: <b id="kalan"></b> sn</span></div>
+    <div class="sure"><i id="sureCubuk"></i></div>
+    <div class="soru" id="soru" style="min-height:84px;display:flex;align-items:center;justify-content:center;text-align:center"></div>
+    <div class="secenek" style="grid-template-columns:1fr 1fr">
+      <button id="bD" style="text-align:center;font-size:19px;padding:18px">✓ Doğru</button>
+      <button id="bY" style="text-align:center;font-size:19px;padding:18px">✗ Yanlış</button>
+    </div>
+    <div class="aciklama" id="aciklama"></div>
+    <div class="sonuc" id="sonuc"><h2 id="sonucBaslik"></h2><p id="sonucMetin"></p>
+      <div class="dugmeler"><button class="btn" id="sonraki">Sonraki →</button><button class="btn ikincil" id="paylasAc">Paylaş</button></div></div>
+  </section>
+</main>
+
+<div class="perde" id="perde" role="dialog" aria-modal="true" aria-labelledby="pb">
+  <div class="panel">
+    <h3><span id="pb">Sonucunu paylaş</span><button id="kapat" aria-label="Kapat">×</button></h3>
+    <img class="onizleme" id="onizleme" alt="Paylaşım görseli önizlemesi">
+    <div class="platform">
+      <button class="ana" id="hikaye"><i>◎</i> Instagram / hikayede paylaş</button>
+      <a id="wa" target="_blank" rel="noopener"><i>💬</i>WhatsApp</a>
+      <a id="tw" target="_blank" rel="noopener"><i>𝕏</i>X</a>
+      <a id="fb" target="_blank" rel="noopener"><i>f</i>Facebook</a>
+      <a id="tg" target="_blank" rel="noopener"><i>✈</i>Telegram</a>
+      <button id="indir"><i>⬇</i>Görseli indir</button>
+      <button id="kopyala"><i>⧉</i>Metni kopyala</button>
+    </div>
+    <p class="not">Telefonda "hikayede paylaş" ile Instagram, WhatsApp, Facebook ve TikTok hikayelerine görsel olarak gönderebilirsin. Bilgisayarda görseli indirip paylaşabilirsin.</p>
+  </div>
+</div>
+<div class="bildirim" id="bildirim"></div>
+
+<article class="seo">
+  <h2>Doğru mu yanlış mı oyunu nedir?</h2>
+  <p>Ekrana gelen bilginin doğru mu yanlış mı olduğuna süre bitmeden karar verdiğin hızlı bir bilgi oyunudur. Havuzda bilim, tarih, coğrafya, edebiyat, sanat ve spordan 137 önerme var. Her cevaptan sonra kısa bir açıklamayla doğrusunu öğrenirsin; böylece oynarken genel kültürün de gelişir.</p>
+  <h2>Nasıl oynanır?</h2>
+  <ol><li>Seviyeni seç; seviye, karar verme süreni belirler (15, 10 ya da 6 saniye).</li><li>Bilgiyi oku, "Doğru" ya da "Yanlış" düğmesine bas. Klavyede D/Y harfleri ya da sol/sağ ok tuşları da çalışır.</li><li>Açıklamayı oku ve "Sonraki" ile devam et. Art arda doğru cevaplar serini uzatır.</li></ol>
+  <h2>Neden faydalı?</h2>
+  <p>Yaygın yanlış bilinen bilgileri ("yarasalar kördür", "deve hörgücünde su depolar" gibi) düzeltir, hızlı düşünmeyi teşvik eder. Arkadaşlarınla skorunu paylaşıp kim daha uzun seri yapacak yarışabilirsin.</p>
+  <h2>Sık sorulan sorular</h2>
+<h3>Kaç soru var?</h3><p>137 önerme bulunur; hepsi çıkmadan aynı önerme tekrar gelmez. Sonra havuz yeniden karılır, oyun sınırsızdır.</p><h3>Cevapların doğruluğu nereden?</h3><p>Önermeler ders kitaplarında ve ansiklopedilerde yer alan, doğrulanabilir genel bilgilerden seçildi; her cevabın altında kısa açıklama bulunur.</p><h3>Ücretsiz mi?</h3><p>Evet, ücretsiz ve üyeliksizdir.</p>
+  <h2>Diğer oyunlar</h2>
+  <div class="diger"><a href="/oyunlar/adam-asmaca/">Adam Asmaca</a><a href="/oyunlar/kelime-bulmaca/">5 Harfli Kelime Bulmaca</a><a href="/oyunlar/karisik-harf/">Karışık Harf</a><a href="/oyunlar/genel-kultur-yarismasi/">Genel Kültür Yarışması</a><a href="/oyunlar/haftanin-haber-quizi/">Haftanın Haber Quizi</a><a href="/oyunlar/hangisi-once-oldu/">Hangisi Önce Oldu?</a></div>
+</article>
+<footer><div class="sar">© 7yirmi4 · <a href="/">Ana sayfa</a> · <a href="/oyunlar/">Tüm oyunlar</a></div></footer>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["VideoGame", "WebApplication"], "name": "7yirmi4 Doğru mu Yanlış mı?", "url": "https://7yirmi4.com/oyunlar/dogru-mu-yanlis-mi/", "description": "Doğru mu yanlış mı oyunu: 137 bilgi, süreli turlar, her cevapta açıklama. Bilim, tarih, coğrafya ve spor. Ücretsiz, sınırsız, hikayede paylaş.", "inLanguage": "tr", "genre": ["Bilgi yarışması"], "gamePlatform": "Web tarayıcı", "applicationCategory": "GameApplication", "operatingSystem": "Tümü", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}, "publisher": {"@type": "Organization", "name": "7yirmi4", "url": "https://7yirmi4.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "7yirmi4", "item": "https://7yirmi4.com/"}, {"@type": "ListItem", "position": 2, "name": "Oyunlar", "item": "https://7yirmi4.com/oyunlar/"}, {"@type": "ListItem", "position": 3, "name": "Doğru mu Yanlış mı?", "item": "https://7yirmi4.com/oyunlar/dogru-mu-yanlis-mi/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kaç soru var?", "acceptedAnswer": {"@type": "Answer", "text": "137 önerme bulunur; hepsi çıkmadan aynı önerme tekrar gelmez. Sonra havuz yeniden karılır, oyun sınırsızdır."}}, {"@type": "Question", "name": "Cevapların doğruluğu nereden?", "acceptedAnswer": {"@type": "Answer", "text": "Önermeler ders kitaplarında ve ansiklopedilerde yer alan, doğrulanabilir genel bilgilerden seçildi; her cevabın altında kısa açıklama bulunur."}}, {"@type": "Question", "name": "Ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, ücretsiz ve üyeliksizdir."}}]}]</script>
+<script>
+{
+const OYUN = "dogru-mu-yanlis-mi"; const SITE = "https://7yirmi4.com/oyunlar/dogru-mu-yanlis-mi/";
+
+const $ = id => document.getElementById(id);
+const tr = s => s.toLocaleUpperCase("tr-TR");
+const karistir = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+function depo(k,v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem("7y4-"+OYUN+"-"+k)); localStorage.setItem("7y4-"+OYUN+"-"+k, JSON.stringify(v)); }catch(e){ return null; } }
+function bildir(m){ const b=$("bildirim"); b.textContent=m; b.classList.add("goster"); setTimeout(()=>b.classList.remove("goster"),2000); }
+const P = (()=>{
+  let blob=null, metin="";
+  function gorsel(o){
+    const c=document.createElement("canvas"); c.width=1080; c.height=1920; const g=c.getContext("2d");
+    const gr=g.createLinearGradient(0,0,0,1920); gr.addColorStop(0,"#e01b28"); gr.addColorStop(1,"#8f0a13");
+    g.fillStyle=gr; g.fillRect(0,0,1080,1920);
+    g.fillStyle="rgba(255,255,255,.06)"; g.font="900 150px system-ui,Arial";
+    "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ".split("").forEach((h,i)=>g.fillText(h,(i%6)*190+10,260+Math.floor(i/6)*330));
+    g.textAlign="center";
+    g.fillStyle="#fff"; g.beginPath(); g.roundRect(390,150,300,120,24); g.fill();
+    g.fillStyle="#d4121e"; g.font="900 96px system-ui,Arial"; g.fillText("7",462,245);
+    g.fillStyle="#16181d"; g.font="900 64px system-ui,Arial"; g.fillText("yirmi4",585,236);
+    g.fillStyle="#fff"; g.font="900 104px system-ui,Arial";
+    o.baslik.forEach((s,i)=>g.fillText(s,540,460+i*120));
+    const y0=460+o.baslik.length*120-40;
+    g.font="700 46px system-ui,Arial"; g.fillStyle="rgba(255,255,255,.85)"; g.fillText(o.alt||"",540,y0+40);
+    if(o.cizim) o.cizim(g, y0+100);
+    const kutu=(x,y,deger,etiket)=>{ g.fillStyle="rgba(255,255,255,.14)"; g.beginPath(); g.roundRect(x,y,300,220,28); g.fill(); g.fillStyle="#fff"; g.font="900 96px system-ui,Arial"; g.fillText(String(deger),x+150,y+125); g.font="600 34px system-ui,Arial"; g.fillStyle="rgba(255,255,255,.85)"; g.fillText(etiket,x+150,y+180); };
+    o.kutular.slice(0,3).forEach((k,i)=>kutu(60+i*330,1270,k[0],k[1]));
+    g.fillStyle="#fff"; g.font="800 56px system-ui,Arial"; g.fillText(o.davet||"Sen de dene!",540,1640);
+    g.fillStyle="#fff"; g.beginPath(); g.roundRect(170,1690,740,100,50); g.fill();
+    g.fillStyle="#d4121e"; g.font="800 44px system-ui,Arial"; g.fillText("7yirmi4.com/oyunlar",540,1756);
+    return c;
+  }
+  function ac(o){
+    metin=o.metin; const c=gorsel(o); $("onizleme").src=c.toDataURL("image/png"); c.toBlob(b=>blob=b,"image/png");
+    const t=encodeURIComponent(metin), u=encodeURIComponent(SITE);
+    $("wa").href="https://wa.me/?text="+t; $("tw").href="https://twitter.com/intent/tweet?text="+t;
+    $("fb").href="https://www.facebook.com/sharer/sharer.php?u="+u; $("tg").href="https://t.me/share/url?url="+u+"&text="+t;
+    $("perde").classList.add("acik");
+  }
+  function indir(){ try{ const a=document.createElement("a"); a.href=$("onizleme").src; a.download="7yirmi4-"+OYUN+".png"; document.body.appendChild(a); a.click(); a.remove(); bildir("Görsel indirildi"); }catch(e){ bildir("İndirilemedi"); } }
+  $("kapat").onclick=()=>$("perde").classList.remove("acik");
+  $("perde").onclick=e=>{ if(e.target.id==="perde") $("perde").classList.remove("acik"); };
+  $("indir").onclick=indir;
+  $("kopyala").onclick=async()=>{ try{ await navigator.clipboard.writeText(metin); bildir("Metin kopyalandı"); }catch(e){ bildir("Kopyalanamadı"); } };
+  $("hikaye").onclick=async()=>{
+    try{ if(blob){ const f=new File([blob],"7yirmi4-"+OYUN+".png",{type:"image/png"});
+      if(navigator.canShare && navigator.canShare({files:[f]})){ await navigator.share({files:[f], text:metin}); return; } } }
+    catch(e){ if(e && e.name==="AbortError") return; }
+    indir(); bildir("Görseli indirip hikayene ekleyebilirsin");
+  };
+  return {ac, acik:()=>$("perde").classList.contains("acik")};
+})();
+
+const ONERMELER=[{"s":"Türkiye'nin başkenti Ankara'dır.","d":true,"a":"Ankara 13 Ekim 1923'te başkent oldu.","k":"Coğrafya"},{"s":"İstanbul Türkiye'nin başkentidir.","d":false,"a":"Başkent Ankara'dır; İstanbul en kalabalık şehirdir.","k":"Coğrafya"},{"s":"Güneş bir yıldızdır.","d":true,"a":"Güneş, Güneş Sistemi'nin merkezindeki yıldızdır.","k":"Bilim"},{"s":"Ay kendi ışığını üretir.","d":false,"a":"Ay, Güneş'ten aldığı ışığı yansıtır.","k":"Bilim"},{"s":"Yunuslar memelidir.","d":true,"a":"Yunuslar akciğerle nefes alır ve yavrularını emzirir.","k":"Bilim"},{"s":"Köpekbalıkları memelidir.","d":false,"a":"Köpekbalıkları kıkırdaklı balıklardır.","k":"Bilim"},{"s":"Su 100 derecede kaynar (deniz seviyesinde).","d":true,"a":"Deniz seviyesinde suyun kaynama noktası 100 °C'dir.","k":"Bilim"},{"s":"Bir yılda 13 ay vardır.","d":false,"a":"Miladi takvimde bir yıl 12 aydır.","k":"Genel"},{"s":"Çanakkale Savaşı 1915'te kazanıldı.","d":true,"a":"18 Mart 1915 deniz zaferiyle anılır.","k":"Tarih"},{"s":"Cumhuriyet 1920'de ilan edildi.","d":false,"a":"Cumhuriyet 29 Ekim 1923'te ilan edildi; 1920'de TBMM açıldı.","k":"Tarih"},{"s":"İstiklal Marşı'nı Mehmet Akif Ersoy yazdı.","d":true,"a":"Marş 12 Mart 1921'de kabul edildi.","k":"Edebiyat"},{"s":"Mona Lisa'yı Michelangelo yaptı.","d":false,"a":"Mona Lisa, Leonardo da Vinci'nin eseridir.","k":"Sanat"},{"s":"Everest dünyanın en yüksek dağıdır.","d":true,"a":"Deniz seviyesinden yüksekliği 8.800 metreyi aşar.","k":"Coğrafya"},{"s":"Pasifik dünyanın en küçük okyanusudur.","d":false,"a":"Pasifik en büyük okyanustur; en küçüğü Arktik'tir.","k":"Coğrafya"},{"s":"İnsan kalbinin dört odacığı vardır.","d":true,"a":"İki kulakçık ve iki karıncıktan oluşur.","k":"Bilim"},{"s":"Örümcekler böcektir.","d":false,"a":"Örümcekler sekiz bacaklı eklembacaklılardır; böceklerin altı bacağı vardır.","k":"Bilim"},{"s":"Ahtapotun sekiz kolu vardır.","d":true,"a":"Ahtapot adı da sekiz ayaklı anlamına gelir.","k":"Bilim"},{"s":"Penguenler uçabilir.","d":false,"a":"Penguenler uçamaz ama çok iyi yüzer.","k":"Bilim"},{"s":"Mars'a Kızıl Gezegen denir.","d":true,"a":"Yüzeyindeki demir oksit kızıl görünmesini sağlar.","k":"Bilim"},{"s":"Jüpiter Güneş Sistemi'nin en küçük gezegenidir.","d":false,"a":"Jüpiter en büyük gezegendir; en küçüğü Merkür'dür.","k":"Bilim"},{"s":"Fatih Sultan Mehmet İstanbul'u 1453'te fethetti.","d":true,"a":"Fetih 29 Mayıs 1453'te gerçekleşti.","k":"Tarih"},{"s":"Malazgirt Savaşı 1453'te yapıldı.","d":false,"a":"Malazgirt Savaşı 1071'de yapıldı.","k":"Tarih"},{"s":"Futbolda bir takım sahaya 11 oyuncuyla çıkar.","d":true,"a":"Kaleci dahil 11 oyuncu.","k":"Spor"},{"s":"Basketbolda her basket 3 sayıdır.","d":false,"a":"Basket 2 sayı, üç sayı çizgisinin dışından 3 sayı, serbest atış 1 sayıdır.","k":"Spor"},{"s":"Olimpiyatlar dört yılda bir yapılır.","d":true,"a":"Yaz ve Kış Oyunları ikişer yıl arayla, her biri dört yılda bir yapılır.","k":"Spor"},{"s":"Voleybolda takımlar sahada 7 oyuncuyla oynar.","d":false,"a":"Voleybolda sahada 6 oyuncu bulunur.","k":"Spor"},{"s":"Van Gölü Türkiye'nin en büyük gölüdür.","d":true,"a":"Yaklaşık 3.700 km² yüzölçümüyle en büyük göldür.","k":"Coğrafya"},{"s":"Kızılırmak Türkiye'nin en uzun nehridir.","d":true,"a":"Tamamı Türkiye sınırları içinde akan en uzun nehirdir.","k":"Coğrafya"},{"s":"Fırat Nehri Karadeniz'e dökülür.","d":false,"a":"Fırat, Dicle ile birleşerek Basra Körfezi'ne dökülür.","k":"Coğrafya"},{"s":"Türkiye'de 81 il vardır.","d":true,"a":"Son kurulan iller Kilis, Osmaniye ve Düzce'dir.","k":"Coğrafya"},{"s":"Türkiye'nin en büyük ili yüzölçümü bakımından Ankara'dır.","d":false,"a":"Yüzölçümü en büyük il Konya'dır.","k":"Coğrafya"},{"s":"Nazım Hikmet bir şairdir.","d":true,"a":"Memleketimden İnsan Manzaraları şairin önemli eserlerindendir.","k":"Edebiyat"},{"s":"Çalıkuşu'nu Halide Edib Adıvar yazdı.","d":false,"a":"Çalıkuşu, Reşat Nuri Güntekin'in romanıdır.","k":"Edebiyat"},{"s":"Orhan Pamuk Nobel Edebiyat Ödülü aldı.","d":true,"a":"2006'da Nobel Edebiyat Ödülü'ne layık görüldü.","k":"Edebiyat"},{"s":"Aziz Sancar Nobel Fizik Ödülü aldı.","d":false,"a":"Aziz Sancar 2015'te Nobel Kimya Ödülü aldı.","k":"Bilim"},{"s":"Süleymaniye Camii'nin mimarı Mimar Sinan'dır.","d":true,"a":"Cami 1550-1557 arasında inşa edildi.","k":"Sanat"},{"s":"Ampulü Isaac Newton geliştirdi.","d":false,"a":"Ampulün yaygınlaşmasında Thomas Edison'un çalışmaları öne çıkar.","k":"Bilim"},{"s":"Işık sesten daha hızlıdır.","d":true,"a":"Işık saniyede yaklaşık 300 bin km, ses havada yaklaşık 343 metre yol alır.","k":"Bilim"},{"s":"Ses boşlukta yayılabilir.","d":false,"a":"Ses yayılmak için madde ister; boşlukta yayılmaz.","k":"Bilim"},{"s":"Elmas karbondan oluşur.","d":true,"a":"Elmas, karbon atomlarının özel dizilişidir.","k":"Bilim"},{"s":"Altının kimyasal sembolü Ag'dir.","d":false,"a":"Altının sembolü Au, gümüşün sembolü Ag'dir.","k":"Bilim"},{"s":"İnsan vücudundaki en büyük organ deridir.","d":true,"a":"Deri, vücudun en büyük organıdır.","k":"Bilim"},{"s":"Yetişkin bir insanın iskeletinde yaklaşık 206 kemik vardır.","d":true,"a":"Bebeklerde kemik sayısı daha fazladır, zamanla kaynaşır.","k":"Bilim"},{"s":"Bitkiler gece fotosentez yapar.","d":false,"a":"Fotosentez ışık gerektirir; gündüz yapılır.","k":"Bilim"},{"s":"Deve hörgücünde su depolar.","d":false,"a":"Hörgüçte yağ depolanır.","k":"Bilim"},{"s":"Bal hiç bozulmayan besinlerdendir.","d":true,"a":"Doğru saklanan bal çok uzun süre bozulmaz.","k":"Genel"},{"s":"Zürafa en uzun boylu kara hayvanıdır.","d":true,"a":"Erkek zürafalar 5 metreyi aşabilir.","k":"Bilim"},{"s":"Çita en hızlı kara hayvanıdır.","d":true,"a":"Kısa mesafede saatte 100 km'yi aşabilir.","k":"Bilim"},{"s":"Mavi balina dünyanın en büyük hayvanıdır.","d":true,"a":"Bilinen en büyük hayvandır.","k":"Bilim"},{"s":"Atatürk Selanik'te doğdu.","d":true,"a":"1881'de Selanik'te doğdu.","k":"Tarih"},{"s":"TBMM 23 Nisan 1920'de açıldı.","d":true,"a":"Bu tarih Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanır.","k":"Tarih"},{"s":"Lozan Antlaşması 1920'de imzalandı.","d":false,"a":"Lozan 24 Temmuz 1923'te imzalandı; 1920'de imzalanan Sevr'dir.","k":"Tarih"},{"s":"Harf İnkılabı 1928'de yapıldı.","d":true,"a":"Latin alfabesi 1 Kasım 1928'de kabul edildi.","k":"Tarih"},{"s":"Soyadı Kanunu 1923'te çıktı.","d":false,"a":"Soyadı Kanunu 1934'te çıktı.","k":"Tarih"},{"s":"Türkiye NATO'ya 1952'de katıldı.","d":true,"a":"Türkiye ve Yunanistan 1952'de üye oldu.","k":"Tarih"},{"s":"Berlin Duvarı 1961'de yıkıldı.","d":false,"a":"Duvar 1961'de inşa edildi, 1989'da yıkıldı.","k":"Tarih"},{"s":"Ay'a ilk ayak basan Neil Armstrong'dur.","d":true,"a":"20 Temmuz 1969'da Apollo 11 ile.","k":"Tarih"},{"s":"Uzaya çıkan ilk insan Neil Armstrong'dur.","d":false,"a":"Uzaya çıkan ilk insan 1961'de Yuri Gagarin'dir.","k":"Tarih"},{"s":"Birleşmiş Milletler 1945'te kuruldu.","d":true,"a":"BM Şartı 1945'te yürürlüğe girdi.","k":"Tarih"},{"s":"Fransız İhtilali 1789'da başladı.","d":true,"a":"Bastille Baskını 14 Temmuz 1789'da oldu.","k":"Tarih"},{"s":"Piramitler Mısır'dadır.","d":true,"a":"En ünlüleri Kahire yakınlarındaki Gize piramitleridir.","k":"Tarih"},{"s":"Eyfel Kulesi Londra'dadır.","d":false,"a":"Eyfel Kulesi Paris'tedir.","k":"Coğrafya"},{"s":"Kolezyum Roma'dadır.","d":true,"a":"Antik Roma'nın ünlü amfi tiyatrosudur.","k":"Tarih"},{"s":"Tac Mahal Hindistan'dadır.","d":true,"a":"Agra kentindedir.","k":"Coğrafya"},{"s":"Avustralya'nın başkenti Sidney'dir.","d":false,"a":"Başkent Kanberra'dır.","k":"Coğrafya"},{"s":"Kanada'nın başkenti Ottava'dır.","d":true,"a":"Ottava, Ontario eyaletindedir.","k":"Coğrafya"},{"s":"Japonya'nın para birimi yuandır.","d":false,"a":"Japonya'nın para birimi yendir; yuan Çin'in para birimidir.","k":"Genel"},{"s":"Nil Nehri Afrika'dadır.","d":true,"a":"Mısır'dan Akdeniz'e dökülür.","k":"Coğrafya"},{"s":"Amazon Ormanı Afrika'dadır.","d":false,"a":"Amazon Ormanı Güney Amerika'dadır.","k":"Coğrafya"},{"s":"Sahra Çölü Afrika'dadır.","d":true,"a":"Kuzey Afrika'nın büyük bölümünü kaplar.","k":"Coğrafya"},{"s":"Rusya hem Avrupa'da hem Asya'da toprağı olan bir ülkedir.","d":true,"a":"Ural Dağları iki kıtayı ayırır.","k":"Coğrafya"},{"s":"Ekvator dünyayı kuzey ve güney yarım küre olarak ikiye ayırır.","d":true,"a":"Ekvator 0 derece enlemidir.","k":"Coğrafya"},{"s":"Kuzey Kutbu'nda penguen yaşar.","d":false,"a":"Penguenler güney yarım kürede yaşar; Kuzey Kutbu'nda kutup ayısı yaşar.","k":"Bilim"},{"s":"Bir üçgenin iç açıları toplamı 180 derecedir.","d":true,"a":"Düzlem geometride her üçgen için geçerlidir.","k":"Bilim"},{"s":"Pi sayısı tam olarak 3'tür.","d":false,"a":"Pi yaklaşık 3,14159'dur ve sonsuz basamaklıdır.","k":"Bilim"},{"s":"1 asal sayıdır.","d":false,"a":"Asal sayılar 2'den başlar; 1 asal değildir.","k":"Bilim"},{"s":"2 tek çift asal sayıdır.","d":true,"a":"2 dışındaki tüm asal sayılar tektir.","k":"Bilim"},{"s":"Satranç tahtasında 64 kare vardır.","d":true,"a":"8x8 kareden oluşur.","k":"Genel"},{"s":"Bir saatte 100 dakika vardır.","d":false,"a":"Bir saatte 60 dakika vardır.","k":"Genel"},{"s":"Gökkuşağında yedi renk vardır.","d":true,"a":"Kırmızı, turuncu, sarı, yeşil, mavi, lacivert, mor.","k":"Genel"},{"s":"Kırmızı ile mavi karışınca yeşil olur.","d":false,"a":"Kırmızı ile mavi karışınca mor olur.","k":"Genel"},{"s":"Sarı ile mavi karışınca yeşil olur.","d":true,"a":"Boyalarda sarı ve mavi yeşili verir.","k":"Genel"},{"s":"Kırkpınar yağlı güreşleri Edirne'de yapılır.","d":true,"a":"Dünyanın en eski spor organizasyonlarındandır.","k":"Spor"},{"s":"Galatasaray UEFA Kupası'nı 2000'de kazandı.","d":true,"a":"Finalde Arsenal'i penaltılarla yendi.","k":"Spor"},{"s":"FIFA Dünya Kupası ilk kez 1930'da düzenlendi.","d":true,"a":"İlk turnuva Uruguay'da yapıldı.","k":"Spor"},{"s":"Türkiye 2002 Dünya Kupası'nda üçüncü oldu.","d":true,"a":"Üçüncülük maçında Güney Kore'yi yendi.","k":"Spor"},{"s":"Maraton yaklaşık 42 kilometredir.","d":true,"a":"Resmi mesafe 42,195 km'dir.","k":"Spor"},{"s":"Tenis turnuvası Wimbledon Fransa'da yapılır.","d":false,"a":"Wimbledon Londra'da yapılır; Fransa'daki Roland Garros'tur.","k":"Spor"},{"s":"Futbol maçı normal sürede 90 dakikadır.","d":true,"a":"İki devre, her biri 45 dakika.","k":"Spor"},{"s":"Beethoven ilerleyen yaşlarında işitme duyusunu kaybetti.","d":true,"a":"Sağır olduktan sonra da beste yapmaya devam etti.","k":"Sanat"},{"s":"Romeo ve Juliet'i Charles Dickens yazdı.","d":false,"a":"Romeo ve Juliet, William Shakespeare'in eseridir.","k":"Edebiyat"},{"s":"Don Kişot'u Cervantes yazdı.","d":true,"a":"İspanyol edebiyatının başyapıtıdır.","k":"Edebiyat"},{"s":"Sefiller'i Victor Hugo yazdı.","d":true,"a":"Roman 1862'de yayımlandı.","k":"Edebiyat"},{"s":"Suç ve Ceza'yı Tolstoy yazdı.","d":false,"a":"Suç ve Ceza, Dostoyevski'nin romanıdır.","k":"Edebiyat"},{"s":"Kürk Mantolu Madonna Sabahattin Ali'nin romanıdır.","d":true,"a":"1943'te yayımlandı.","k":"Edebiyat"},{"s":"Seyahatname'yi Evliya Çelebi yazdı.","d":true,"a":"On ciltlik büyük bir gezi eseridir.","k":"Edebiyat"},{"s":"Nasreddin Hoca'nın türbesi Akşehir'dedir.","d":true,"a":"Akşehir'de her yıl şenlik düzenlenir.","k":"Edebiyat"},{"s":"Mevlana'nın türbesi Bursa'dadır.","d":false,"a":"Mevlana Müzesi ve türbesi Konya'dadır.","k":"Tarih"},{"s":"Truva antik kenti Çanakkale'dedir.","d":true,"a":"UNESCO Dünya Mirası Listesi'ndedir.","k":"Tarih"},{"s":"Efes antik kenti Antalya'dadır.","d":false,"a":"Efes, İzmir'in Selçuk ilçesindedir.","k":"Tarih"},{"s":"Göbeklitepe Şanlıurfa'dadır.","d":true,"a":"Bilinen en eski anıtsal yapılar arasındadır.","k":"Tarih"},{"s":"Peri bacaları Kapadokya ile ünlüdür.","d":true,"a":"Nevşehir çevresindeki volkanik arazide oluşmuştur.","k":"Coğrafya"},{"s":"Pamukkale Muğla'dadır.","d":false,"a":"Pamukkale Denizli'dedir.","k":"Coğrafya"},{"s":"Nemrut Dağı dev heykel başlarıyla ünlüdür.","d":true,"a":"Adıyaman'daki Kommagene anıt mezarındadır.","k":"Tarih"},{"s":"Kız Kulesi Üsküdar açıklarındadır.","d":true,"a":"İstanbul Boğazı'nın girişindedir.","k":"Coğrafya"},{"s":"Marmara Denizi tamamen Türkiye sınırları içindedir.","d":true,"a":"Bir iç denizdir.","k":"Coğrafya"},{"s":"Karadeniz'in tuzluluğu Akdeniz'den yüksektir.","d":false,"a":"Karadeniz'in tuzluluğu Akdeniz'den düşüktür.","k":"Coğrafya"},{"s":"Ağrı Dağı Türkiye'nin en yüksek dağıdır.","d":true,"a":"Yüksekliği 5.137 metredir.","k":"Coğrafya"},{"s":"Uludağ İzmir'dedir.","d":false,"a":"Uludağ Bursa'dadır.","k":"Coğrafya"},{"s":"İnsanın 46 kromozomu vardır.","d":true,"a":"23 çift kromozom.","k":"Bilim"},{"s":"DNA çift sarmal yapıdadır.","d":true,"a":"Watson ve Crick 1953'te yapıyı tanımladı.","k":"Bilim"},{"s":"Penisilini Alexander Fleming keşfetti.","d":true,"a":"1928'de keşfedildi.","k":"Bilim"},{"s":"Görelilik kuramını Newton geliştirdi.","d":false,"a":"Görelilik kuramı Albert Einstein'ındır.","k":"Bilim"},{"s":"Yerçekimi yasasını Newton tanımladı.","d":true,"a":"Evrensel çekim yasası Newton'a aittir.","k":"Bilim"},{"s":"Oksijenin kimyasal sembolü O'dur.","d":true,"a":"Atom numarası 8'dir.","k":"Bilim"},{"s":"Hidrojen periyodik tablonun ilk elementidir.","d":true,"a":"Atom numarası 1'dir.","k":"Bilim"},{"s":"Neon bir soy gazdır.","d":true,"a":"Helyum, neon, argon soy gazlardır.","k":"Bilim"},{"s":"Demir mıknatıs tarafından çekilir.","d":true,"a":"Demir manyetik bir metaldir.","k":"Bilim"},{"s":"Alüminyum mıknatısa yapışır.","d":false,"a":"Alüminyum mıknatıs tarafından belirgin biçimde çekilmez.","k":"Bilim"},{"s":"Pankreas insülin üretir.","d":true,"a":"İnsülin kan şekerini düzenler.","k":"Bilim"},{"s":"Kan dolaşımını kalp sağlar.","d":true,"a":"Kalp kanı tüm vücuda pompalar.","k":"Bilim"},{"s":"Akciğerler sindirim sisteminin bir parçasıdır.","d":false,"a":"Akciğerler solunum sistemine aittir.","k":"Bilim"},{"s":"Bukalemunlar renk değiştirebilir.","d":true,"a":"Deri hücrelerindeki yapılar sayesinde.","k":"Bilim"},{"s":"Yarasalar kördür.","d":false,"a":"Yarasaların gözleri görür; birçoğu ayrıca ekolokasyon kullanır.","k":"Bilim"},{"s":"Kediler karanlıkta insanlardan daha iyi görür.","d":true,"a":"Gözlerindeki yansıtıcı tabaka az ışıkta görmeye yardım eder.","k":"Bilim"},{"s":"Ayçiçeği adını güneşe dönmesinden alır.","d":true,"a":"Genç ayçiçekleri gün boyu güneşi izler.","k":"Bilim"},{"s":"Domates botanik olarak bir meyvedir.","d":true,"a":"Tohum taşıyan çiçek kısmından gelişir.","k":"Bilim"},{"s":"Muz ağaçta yetişir.","d":false,"a":"Muz bitkisi gerçek bir ağaç değil, dev bir otsu bitkidir.","k":"Bilim"},{"s":"Kahve çekirdeği aslında bir meyvenin tohumudur.","d":true,"a":"Kahve kirazının içindeki tohumdur.","k":"Genel"},{"s":"Türk kahvesi UNESCO Somut Olmayan Kültürel Miras listesindedir.","d":true,"a":"2013'te listeye alındı.","k":"Sanat"},{"s":"Ebru sanatı su üzerinde yapılır.","d":true,"a":"Kitreli su üzerine boyalar serpilir.","k":"Sanat"},{"s":"Karagöz bir gölge oyunudur.","d":true,"a":"Karagöz ile Hacivat'ın atışmalarına dayanır.","k":"Sanat"},{"s":"Ney telli bir çalgıdır.","d":false,"a":"Ney kamıştan yapılan üflemeli bir çalgıdır.","k":"Sanat"},{"s":"Bağlama telli bir halk çalgısıdır.","d":true,"a":"Saz olarak da bilinir.","k":"Sanat"},{"s":"Osman Hamdi Bey Kaplumbağa Terbiyecisi tablosunun ressamıdır.","d":true,"a":"Tablo 1906'da yapıldı.","k":"Sanat"},{"s":"Van Gogh Yıldızlı Gece tablosunun ressamıdır.","d":true,"a":"Tablo 1889'da yapıldı.","k":"Sanat"},{"s":"Picasso Mona Lisa'yı yaptı.","d":false,"a":"Mona Lisa, Leonardo da Vinci'nindir.","k":"Sanat"}];
+
+let ayar = depo("ayar") || {seviye:"orta", kat:"Hepsi"};
+let kalici = depo("kalici") || {enIyi:0, toplam:0};
+let oturum = {puan:0, seri:0, oynanan:0, dogru:0};
+function skorYaz(){ $("puan").textContent=oturum.puan; $("seri").textContent=oturum.seri; $("enIyi").textContent=kalici.enIyi; $("toplam").textContent=kalici.toplam; }
+function seviyeKur(cb){ document.querySelectorAll(".seviye button").forEach(b=>{ b.classList.toggle("secili", b.dataset.s===ayar.seviye); b.onclick=()=>{ ayar.seviye=b.dataset.s; depo("ayar",ayar); seviyeKur(cb); oturum.seri=0; cb(); }; }); }
+function kategoriKur(liste, cb){ const k=["Hepsi",...liste]; $("kategoriler").innerHTML=k.map(x=>`<button data-k="${x}" class="${x===ayar.kat?"secili":""}">${x}</button>`).join("");
+  $("kategoriler").querySelectorAll("button").forEach(b=>b.onclick=()=>{ ayar.kat=b.dataset.k; depo("ayar",ayar); kategoriKur(liste,cb); oturum.seri=0; cb(); }); }
+function dogruSay(puan){ oturum.puan+=puan; oturum.seri++; oturum.dogru++; kalici.toplam++; if(oturum.seri>kalici.enIyi) kalici.enIyi=oturum.seri; depo("kalici",kalici); }
+function yanlisSay(){ oturum.seri=0; depo("kalici",kalici); }
+const SEVAD={kolay:"Kolay",orta:"Orta",zor:"Zor"};
+function siradan(havuz, anahtar, kimlik){ // tekrar etmeden sıradaki
+  const g=new Set(depo("g-"+anahtar)||[]); let aday=havuz.filter(x=>!g.has(kimlik(x)));
+  if(!aday.length){ g.clear(); aday=havuz.slice(); }
+  const sec=aday[Math.floor(Math.random()*aday.length)]; g.add(kimlik(sec)); depo("g-"+anahtar,[...g]); return sec; }
+
+const SURE={kolay:15,orta:10,zor:6}, PUAN={kolay:10,orta:15,zor:25};
+let aktif=null, kalan=0, zam=null, bitti=false;
+function yeni(){
+  clearInterval(zam); bitti=false; aktif=siradan(ONERMELER, "dy", x=>x.s);
+  $("kategori").textContent=aktif.k; $("soru").textContent=aktif.s; $("sonuc").classList.remove("goster"); $("aciklama").classList.remove("goster");
+  ["bD","bY"].forEach(i=>{ $(i).disabled=false; $(i).className=""; });
+  kalan=SURE[ayar.seviye]; sureYaz(); zam=setInterval(()=>{ kalan--; sureYaz(); if(kalan<=0) cevap(null); },1000); skorYaz();
+}
+function sureYaz(){ $("kalan").textContent=Math.max(0,kalan); $("sureCubuk").style.width=(100*Math.max(0,kalan)/SURE[ayar.seviye])+"%"; }
+function cevap(secim){
+  if(bitti) return; bitti=true; clearInterval(zam); oturum.oynanan++;
+  $("bD").disabled=$("bY").disabled=true; $(aktif.d?"bD":"bY").classList.add("dogru");
+  const ok = secim!==null && secim===aktif.d;
+  if(secim!==null && !ok) $(secim?"bD":"bY").classList.add("yanlis");
+  if(ok){ const p=PUAN[ayar.seviye]+kalan; dogruSay(p); $("sonucBaslik").textContent="Bildin! 🎯"; $("sonucMetin").textContent=`+${p} puan · Seri: ${oturum.seri}`; }
+  else { yanlisSay(); $("sonucBaslik").textContent=secim===null?"Süre doldu ⏰":"Olmadı 😕"; $("sonucMetin").textContent="Bu bilgi "+(aktif.d?"DOĞRU":"YANLIŞ")+"."; }
+  $("aciklama").textContent=aktif.a; $("aciklama").classList.add("goster");
+  skorYaz(); $("sonuc").classList.add("goster"); $("sonraki").focus({preventScroll:true});
+}
+function paylas(){ P.ac({baslik:["DOĞRU MU","YANLIŞ MI?"], alt:SEVAD[ayar.seviye]+" seviye", kutular:[[oturum.puan,"Puan"],[kalici.enIyi,"En iyi seri"],[oturum.dogru+"/"+oturum.oynanan,"Doğru"]], davet:"Sen kaçını bilirsin?",
+  metin:`7yirmi4 Doğru mu Yanlış mı? ✅❌\n${oturum.oynanan} bilgide ${oturum.dogru} doğru · En iyi seri: ${kalici.enIyi}\nSen de dene 👉 ${SITE}`}); }
+$("bD").onclick=()=>cevap(true); $("bY").onclick=()=>cevap(false); $("sonraki").onclick=yeni; $("paylasAc").onclick=paylas;
+document.addEventListener("keydown",e=>{ if(P.acik()) return; if(e.key==="Enter"&&bitti){e.preventDefault();yeni();return;} if(bitti) return;
+  if(e.key==="ArrowLeft"||tr(e.key)==="D") cevap(true); if(e.key==="ArrowRight"||tr(e.key)==="Y") cevap(false); });
+seviyeKur(yeni); yeni();
+
+}
+</script>
+</body>
+</html>
