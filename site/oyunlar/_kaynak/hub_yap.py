@@ -26,46 +26,7 @@ ikon = {
 "hangisi-daha-buyuk":'<rect x="40" y="100" width="45" height="60"/><rect x="115" y="40" width="45" height="120" fill="#fff"/><path d="M62 85V60M52 70l10-10 10 10"/>',
 "manset-tamamla":'<rect x="30" y="35" width="140" height="110" rx="10"/><path d="M50 65h100M50 95h30M120 95h30M50 120h100"/><path d="M88 103h24" stroke-dasharray="6 5"/>',
 }
-kart = "".join(f'''<a class="oy" href="/oyunlar/{s}/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">{ikon[s]}</svg></div><div class="yazi"><h2>{html.escape(n)}</h2><p>{html.escape(d)}</p><span>Hemen oyna</span></div></a>''' for s,n,d in OYUNLAR)
-ld={"@context":"https://schema.org","@type":"CollectionPage","name":"7yirmi4 Oyunlar","url":"https://7yirmi4.com/oyunlar/","hasPart":[{"@type":"VideoGame","name":n,"url":f"https://7yirmi4.com/oyunlar/{s}/"} for s,n,_ in OYUNLAR]}
-sss=[("Oyunlar ücretsiz mi?","Evet, tüm oyunlar ücretsizdir; üyelik ya da indirme gerekmez."),("Telefonda oynanır mı?","Evet, tüm oyunlar telefon, tablet ve bilgisayar tarayıcısında çalışır."),("Skorumu paylaşabilir miyim?","Her oyunda Instagram hikayesine uygun bir sonuç görseli oluşturulur; WhatsApp, X, Facebook ve Telegram'da da paylaşabilirsin.")]
-ldf={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in sss]}
-s=f'''<!DOCTYPE html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Online Oyunlar – Ücretsiz Kelime, Zeka ve Bilgi Oyunları | 7yirmi4</title>
-<meta name="description" content="7yirmi4 Oyunlar: sudoku, adam asmaca, 5 harfli kelime bulmaca, Bir Kelime Bir İşlem, kelime avı, mini bulmaca, 2048, mayın tarlası, futbolcu tahmin, bayrak-başkent, genel kültür yarışması ve daha fazlası. Ücretsiz, üyeliksiz, sınırsız.">
-<meta name="keywords" content="online oyunlar, ücretsiz oyunlar, kelime oyunları, zeka oyunları, bilgi yarışması, sudoku, adam asmaca, wordle türkçe, bir kelime bir işlem, kelime avı, 2048, mayın tarlası">
-<link rel="canonical" href="https://7yirmi4.com/oyunlar/"><meta name="robots" content="index,follow">
-<meta property="og:title" content="7yirmi4 Oyunlar"><meta property="og:description" content="Ücretsiz Türkçe kelime ve bilgi oyunları."><meta property="og:url" content="https://7yirmi4.com/oyunlar/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><meta name="theme-color" content="#d4121e">
-<style>{CSS_TABAN}
-.hub{{max-width:1120px;margin:0 auto;padding:18px 16px 40px}}
-.hub h1{{font-size:30px;margin:0 0 4px;letter-spacing:-.5px}}.hub>p{{color:var(--soluk);margin:0 0 18px}}
-.liste{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}}
-.oy{{display:block;background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s}}
-.oy:hover{{transform:translateY(-2px);border-color:var(--vurgu)}}
-.oy .resim{{background:linear-gradient(135deg,#e01b28,#8f0a13);height:140px;display:grid;place-items:center}}.oy .resim svg{{height:104px}}
-.oy .yazi{{padding:12px 14px 14px}}.oy h2{{margin:0 0 4px;font-size:19px}}.oy p{{margin:0 0 10px;color:var(--soluk);font-size:14px;min-height:42px}}
-.oy span{{display:inline-block;background:var(--vurgu);color:#fff;font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px}}
-.metin{{max-width:760px;line-height:1.65;margin-top:30px}}.metin h2{{font-size:20px;margin:22px 0 6px}}.metin h3{{font-size:17px;margin:14px 0 4px}}
-</style></head><body>
-{header()}
-<main class="hub">
-  <h1>Oyunlar</h1>
-  <p>Ücretsiz, üyeliksiz, tarayıcıda oynanan Türkçe kelime ve bilgi oyunları. Telefon ve bilgisayarda çalışır.</p>
-  <div class="liste">{kart}</div>
-  <section class="metin">
-    <h2>Ücretsiz online kelime ve bilgi oyunları</h2>
-    <p>7yirmi4 Oyunlar'da Türkçe alfabenin tüm harfleriyle oynanan kelime oyunları ve genel kültürünü test eden bilgi yarışmaları bir arada. <strong>Online adam asmaca oyna</strong>, Wordle benzeri <strong>5 harfli kelime bulmaca</strong> ile kelimeyi 6 denemede bul, <strong>karışık harf</strong> oyununda anagram çöz. Bilgini ölçmek için süreli <strong>genel kültür yarışması</strong>, her hafta yenilenen <strong>haftanın haber quizi</strong>, hızlı <strong>doğru mu yanlış mı</strong> turları ve tarih bilgini sınayan <strong>hangisi önce oldu</strong> oyunu seni bekliyor.</p>
-    <p>Zeka oyunlarını sevenler için <strong>sudoku</strong>, <strong>2048</strong>, <strong>mayın tarlası</strong>, <strong>hafıza kartları</strong> ve <strong>sayı bulmaca</strong>; kelime meraklıları için <strong>Bir Kelime Bir İşlem</strong>, <strong>kelime avı</strong>, <strong>mini bulmaca</strong>, <strong>kelime zinciri</strong>, <strong>eş ve zıt anlamlı kelimeler</strong> ile <strong>atasözü ve deyim tamamlama</strong> var. Bilgi oyunlarında <strong>Bu Kim?</strong>, <strong>bayrak ve başkent</strong>, <strong>plaka kodu</strong>, <strong>futbolcu tahmin</strong>, <strong>hangisi daha büyük</strong> ve gündemden <strong>manşet tamamla</strong> seni bekliyor.</p>
-    <p>Oyunların çoğunda kolay, orta ve zor seviyeler bulunur; oyunlar sınırsızdır ve skorun, en iyi serin tarayıcında saklanır. Sonucunu Instagram hikayende ya da WhatsApp'ta paylaşıp arkadaşlarınla yarışabilirsin.</p>
-    <h2>Sık sorulan sorular</h2>
-    {"".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in sss)}
-  </section>
-</main>
-<footer><div class="sar">© 7yirmi4 · <a href="/">Ana sayfa</a> · <a href="/?k=analiz">Analiz</a></div></footer>
-<script type="application/ld+json">{json.dumps([ld,ldf],ensure_ascii=False)}</script>
-</body></html>'''
+exec(open("hub_govde.py",encoding="utf-8").read())
 open('cikti/oyunlar/index.html','w',encoding='utf-8').write(s); print(len(s))
 # adam asmaca: diğer oyunlar bağlantıları + tam menü
 a=open('cikti/oyunlar/adam-asmaca/index.html',encoding='utf-8').read()
