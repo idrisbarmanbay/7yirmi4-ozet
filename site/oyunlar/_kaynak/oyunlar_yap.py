@@ -386,6 +386,7 @@ govde = '''  <style>
   <section class="kart" id="oyunKart" aria-live="polite">
     <div class="lejant"><span><i style="background:var(--yesil)"></i>Doğru yerde</span><span><i style="background:var(--sari)"></i>Kelimede var, yeri yanlış</span><span><i style="background:var(--soluk)"></i>Kelimede yok</span></div>
     <div class="izgara" id="izgara"></div>
+    <p id="durumYazi" role="status" style="min-height:22px;margin:-4px 0 8px;text-align:center;font-weight:700;font-size:14px;color:var(--vurgu)"></p>
     <div class="sonuc" id="sonuc"><h2 id="sonucBaslik"></h2><p id="sonucMetin"></p>
       <div class="dugmeler"><button class="btn" id="sonraki">Yeni kelime →</button><button class="btn ikincil" id="paylasAc">Paylaş</button></div><div style="height:12px"></div></div>
     <div class="klavye" id="klavye"></div>
@@ -409,12 +410,14 @@ function klavye(){
   $("klavye").innerHTML=sira; $("klavye").querySelectorAll("button[data-h]").forEach(b=>b.onclick=()=>tus(b.dataset.h));
 }
 function tus(h){
-  if(bitti) return;
+  if(bitti){ if(h==="ENTER") yeni(); else durumYaz("Oyun bitti — Yeni kelime'ye bas"); return; }
   if(h==="SIL"){ yazilan=yazilan.slice(0,-1); ciz(); return; }
   if(h==="ENTER"){ gonder(); return; }
   if(yazilan.length<5 && ALFABE.includes(h)){ yazilan+=h; ciz(); }
 }
-function salla(m){ bildir(m); const s=$("s"+tahminler.length); if(s){ s.classList.add("salla"); setTimeout(()=>s.classList.remove("salla"),400); } }
+function durumYaz(m){ const d=$("durumYazi"); d.textContent=m||""; clearTimeout(durumYaz.z); if(m) durumYaz.z=setTimeout(()=>d.textContent="",2500); }
+window.addEventListener("error",e=>{ durumYaz("Hata: "+(e.message||"bilinmeyen")+" — sayfayı yenileyin"); });
+function salla(m){ durumYaz(m); const s=$("s"+tahminler.length); if(s){ s.classList.add("salla"); setTimeout(()=>s.classList.remove("salla"),400); } }
 function gonder(){
   if(yazilan.length<5) return salla("5 harf girmelisin");
   if(!SOZLUK.has(yazilan) && !CEVAPLAR.includes(yazilan)) return salla("Sözlükte yok");
