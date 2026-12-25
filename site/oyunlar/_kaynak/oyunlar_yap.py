@@ -407,14 +407,14 @@ function ciz(){
 }
 function klavye(){
   const sira=QDUZEN.map((r,ri)=>{ let b=[...r].map(c=>ALFABE.includes(c)?`<button data-h="${c}" class="${durum[c]||""}">${c}</button>`:`<button class="yok" disabled aria-hidden="true">${c}</button>`).join("");
-    if(ri===2) b=`<button class="genis" data-h="ENTER">GİR</button>`+b+`<button class="genis" data-h="SIL" aria-label="Sil">⌫</button>`; return `<div class="sira">${b}</div>`; }).join("");
+    if(ri===2) b=b+`<button class="genis" data-h="SIL" aria-label="Sil">⌫</button>`; return `<div class="sira">${b}</div>`; }).join("");
   $("klavye").innerHTML=sira; $("klavye").querySelectorAll("button[data-h]").forEach(b=>b.onclick=()=>tus(b.dataset.h));
 }
 function tus(h){
   if(bitti){ if(h==="ENTER") yeni(); else durumYaz("Oyun bitti — Yeni kelime'ye bas"); return; }
   if(h==="SIL"){ yazilan=yazilan.slice(0,-1); ciz(); return; }
   if(h==="ENTER"){ gonder(); return; }
-  if(yazilan.length<5 && ALFABE.includes(h)){ yazilan+=h; ciz(); }
+  if(yazilan.length<5 && ALFABE.includes(h)){ yazilan+=h; ciz(); if(yazilan.length===5){ const n=tahminler.length; setTimeout(()=>{ if(!bitti && yazilan.length===5 && tahminler.length===n) gonder(); },250); } }
 }
 function durumYaz(m){ const d=$("durumYazi"); d.textContent=m||""; clearTimeout(durumYaz.z); if(m) durumYaz.z=setTimeout(()=>d.textContent="",2500); }
 window.addEventListener("error",e=>{ durumYaz("Hata: "+(e.message||"bilinmeyen")+" — sayfayı yenileyin"); });
@@ -452,7 +452,7 @@ if(innerWidth<700 && !location.hash) setTimeout(()=>{ try{ const hd=document.que
 seo = f'''  <h2>5 harfli kelime bulmaca nedir?</h2>
   <p>6 denemede 5 harfli gizli Türkçe kelimeyi bulmaya çalıştığın, Wordle benzeri bir <strong>kelime tahmin oyunu</strong>dur. Her tahminden sonra harfler renklenir ve sana ipucu verir. 7yirmi4 sürümünde kelime sınırı yoktur: bir kelimeyi bitirince hemen yenisine geçebilirsin.</p>
   <h2>Nasıl oynanır?</h2>
-  <ol><li>Türkçe Q klavyeyle 5 harfli bir kelime yaz ve "GİR"e bas.</li><li><strong>Yeşil</strong>: harf kelimede var ve doğru yerde. <strong>Sarı</strong>: harf kelimede var ama başka yerde. <strong>Gri</strong>: harf kelimede yok.</li><li>İpuçlarını kullanarak 6 deneme içinde kelimeyi bul.</li><li>Her satıra 5 harf yazıp "GİR"e basman yeterli; bir sonraki tahmin alt satıra yazılır.</li></ol>
+  <ol><li>Türkçe Q klavyeyle 5 harfli bir kelime yaz; 5. harfi yazınca tahminin kendiliğinden gönderilir, Enter'a basmana gerek yok.</li><li><strong>Yeşil</strong>: harf kelimede var ve doğru yerde. <strong>Sarı</strong>: harf kelimede var ama başka yerde. <strong>Gri</strong>: harf kelimede yok.</li><li>İpuçlarını kullanarak 6 deneme içinde kelimeyi bul.</li><li>Harfler renklenince bir sonraki tahmini alt satıra yazmaya devam et.</li></ol>
   <h2>Taktikler</h2>
   <ul><li>İlk tahminde farklı ünlüler ve sık ünsüzler içeren kelimeler seç: "KALEM", "DENİZ", "ORMAN" gibi.</li><li>Gri harfleri bir daha kullanma; sarı harfleri farklı konumlarda dene.</li><li>Türkçede aynı harf bir kelimede iki kez geçebilir; bunu unutma.</li></ul>
   <h2>Sonucunu paylaş</h2>
@@ -465,4 +465,4 @@ yaz("kelime-bulmaca", sayfa("kelime-bulmaca", "5 Harfli Kelime Bulmaca",
     "5 Harfli Kelime Bulmaca – Türkçe Wordle Benzeri Kelime Oyunu | 7yirmi4",
     f"5 harfli kelime bulmaca: 6 denemede gizli Türkçe kelimeyi bul. Wordle benzeri, sınırsız oyun, Türkçe Q klavye, {len(CEV)} kelime. Ücretsiz, hikayede paylaş.",
     "5 harfli kelime bulmaca, wordle türkçe, kelime tahmin oyunu, 5 harfli kelimeler, türkçe wordle, kelime oyunu, kelimeyi bul",
-    "5 Harfli Kelime Bulmaca", "6 denemede gizli kelimeyi bul. Renkler sana yol gösterir.", govde, seo, sss, js, "Kelime oyunu"))
+    "5 Harfli Kelime Bulmaca", "5 harfi yaz, tahminin kendiliğinden gönderilsin. Renkler sana yol gösterir; 6 denemede kelimeyi bul.", govde, seo, sss, js, "Kelime oyunu"))
