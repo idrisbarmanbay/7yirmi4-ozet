@@ -357,16 +357,18 @@ yaz("karisik-harf", sayfa("karisik-harf", "Karışık Harf",
     "Karışık Harf Oyunu", "Harfleri doğru sıraya diz, kelimeyi süre bitmeden bul.", govde, seo, sss, js, "Kelime oyunu"))
 
 # ---------------- 5 Harfli Kelime Bulmaca ----------------
-SOZ = json.load(open("bes_sozluk.json", encoding="utf-8"))
+SOZ = json.load(open("bes_sozluk2.json", encoding="utf-8"))
 CEV = json.load(open("bes_cevap.json", encoding="utf-8"))
 up = lambda w: w.replace("i", "İ").replace("ı", "I").upper()
 SOZ = sorted(set(up(w) for w in SOZ)); CEV = [up(w) for w in CEV]
 govde = '''  <style>
-  .izgara{display:grid;grid-template-rows:repeat(6,1fr);gap:6px;max-width:330px;margin:4px auto 14px}
+  .izgara{display:grid;grid-template-rows:repeat(6,1fr);gap:6px;width:min(330px,100%,calc((100vh - 330px) * .83));width:min(330px,100%,calc((100dvh - 330px) * .83));margin:4px auto 12px}
   .satir{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
   .satir.salla{animation:salla .4s}
   @keyframes salla{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
-  .kutu{aspect-ratio:1;border:2px solid var(--cizgi);border-radius:8px;display:grid;place-items:center;font-size:28px;font-weight:900;background:var(--kart)}
+  .kutu{aspect-ratio:1;border:2px solid var(--cizgi);border-radius:8px;display:grid;place-items:center;font-size:clamp(18px,7vw,28px);font-weight:900;background:var(--kart)}
+  #oyunKart{scroll-margin-top:6px}
+  @media(max-width:600px){.lejant{font-size:11px;gap:8px;flex-wrap:nowrap}.sira button{padding:15px 0}.istat b{font-size:16px}#oyunKart{padding:10px}}
   .kutu.dolu{border-color:var(--soluk)}
   .kutu.y{background:var(--yesil);border-color:var(--yesil);color:#fff}.kutu.s{background:var(--sari);border-color:var(--sari);color:#fff}.kutu.g{background:var(--soluk);border-color:var(--soluk);color:#fff}
   .klavye{display:flex;flex-direction:column;gap:6px}
@@ -381,7 +383,7 @@ govde = '''  <style>
   .lejant i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
   </style>
   <div class="istat"><div><b id="oynanan">0</b><span>Oynanan</span></div><div><b id="oran">0</b><span>Kazanma %</span></div><div><b id="seri">0</b><span>Seri</span></div><div><b id="enIyi">0</b><span>En iyi seri</span></div></div>
-  <section class="kart" aria-live="polite">
+  <section class="kart" id="oyunKart" aria-live="polite">
     <div class="lejant"><span><i style="background:var(--yesil)"></i>Doğru yerde</span><span><i style="background:var(--sari)"></i>Kelimede var, yeri yanlış</span><span><i style="background:var(--soluk)"></i>Kelimede yok</span></div>
     <div class="izgara" id="izgara"></div>
     <div class="sonuc" id="sonuc"><h2 id="sonucBaslik"></h2><p id="sonucMetin"></p>
@@ -438,6 +440,7 @@ document.addEventListener("keydown",e=>{ if(P.acik()||e.ctrlKey||e.metaKey||e.al
   if(e.key==="Enter"){ e.preventDefault(); if(bitti) yeni(); else tus("ENTER"); return; } if(e.key==="Backspace"){ e.preventDefault(); tus("SIL"); return; }
   const h=tr(e.key); if(h.length===1) tus(h); });
 yeni();
+if(innerWidth<700 && !location.hash) setTimeout(()=>{ try{ const hd=document.querySelector("header"); const ust=(hd&&getComputedStyle(hd).position.match(/sticky|fixed/))?hd.offsetHeight:0; scrollTo(0,$("oyunKart").getBoundingClientRect().top+scrollY-ust-6); }catch(e){} },150);
 """
 seo = f'''  <h2>5 harfli kelime bulmaca nedir?</h2>
   <p>6 denemede 5 harfli gizli Türkçe kelimeyi bulmaya çalıştığın, Wordle benzeri bir <strong>kelime tahmin oyunu</strong>dur. Her tahminden sonra harfler renklenir ve sana ipucu verir. 7yirmi4 sürümünde kelime sınırı yoktur: bir kelimeyi bitirince hemen yenisine geçebilirsin.</p>
