@@ -7,6 +7,8 @@ NAV = [("/", "Tümü"), ("/?k=ozet", "Günün Özeti"), ("/?k=analiz", "Analiz")
 
 OYUNLAR = [
  ("2048-oyunu", "2048", "Kaydır, aynı sayıları birleştir, 2048'e ulaş."),
+ ("balon-patlatma", "Balon Patlatma", "Aynı renkten üç balonu birleştir, patlat; renkli bubble shooter."),
+ ("sos-oyunu", "SOS Oyunu", "S ve O yaz, SOS'u tamamla. Bilgisayara karşı ya da iki kişilik."),
  ("adam-asmaca", "Adam Asmaca", "Kolay, orta ve zor seviye; genel kültür ağırlıklı sınırsız kelime."),
  ("kelime-bulmaca", "5 Harfli Kelime Bulmaca", "6 denemede gizli kelimeyi bul. Yeşil, sarı, gri ipuçlarıyla."),
  ("karisik-harf", "Karışık Harf", "Harfleri karışık kelimeyi süre bitmeden düzelt."),

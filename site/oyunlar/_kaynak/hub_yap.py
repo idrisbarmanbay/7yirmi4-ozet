@@ -8,6 +8,8 @@ ikon = {
 "haftanin-haber-quizi":'<rect x="30" y="35" width="140" height="110" rx="10"/><path d="M50 60h100M50 82h60M50 102h60M50 122h100"/><rect x="122" y="78" width="28" height="30" rx="3"/>',
 "dogru-mu-yanlis-mi":'<circle cx="62" cy="90" r="40"/><path d="M45 90l12 12 22-24"/><circle cx="140" cy="90" r="40"/><path d="M125 75l30 30M155 75l-30 30"/>',
 "hangisi-once-oldu":'<path d="M20 90h160"/><circle cx="55" cy="90" r="12" fill="#fff"/><circle cx="145" cy="90" r="12"/><path d="M55 70V45M145 110v25"/><path d="M90 55l20 0-6-6M110 55l-6 6"/>',
+"balon-patlatma":'<circle cx="70" cy="80" r="34" fill="#fff"/><circle cx="130" cy="80" r="34"/><circle cx="100" cy="132" r="34" fill="#fff"/>',
+"sos-oyunu":'<text x="100" y="118" font-size="64" fill="#fff" stroke="none" font-weight="900" text-anchor="middle">SOS</text><path d="M28 98h144"/>',
 "sudoku":'<rect x="30" y="20" width="140" height="140" rx="8"/><path d="M76 20v140M124 20v140M30 66h140M30 114h140"/><text x="53" y="58" font-size="34" fill="#fff" stroke="none" font-weight="900" text-anchor="middle">5</text><text x="148" y="152" font-size="34" fill="#fff" stroke="none" font-weight="900" text-anchor="middle">9</text>',
 "2048-oyunu":'<rect x="30" y="20" width="140" height="140" rx="12"/><text x="100" y="108" font-size="50" fill="#fff" stroke="none" font-weight="900" text-anchor="middle">2048</text>',
 "mayin-tarlasi":'<circle cx="100" cy="95" r="40" fill="#fff"/><path d="M100 35v20M100 135v20M40 95h20M140 95h20M58 53l14 14M128 123l14 14M58 137l14-14M128 67l14-14"/>',

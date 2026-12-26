@@ -1,6 +1,6 @@
 GRUP = [
  ("zeka", "Zeka ve bulmaca oyunları", "Sayılarla, mantıkla ve hafızayla oynanan klasik zeka oyunları. Beynini çalıştır, rekorunu kır.",
-  ["2048-oyunu","sudoku","mayin-tarlasi","hafiza-oyunu","sayi-bulmaca"]),
+  ["2048-oyunu","balon-patlatma","sos-oyunu","sudoku","mayin-tarlasi","hafiza-oyunu","sayi-bulmaca"]),
  ("kelime", "Kelime oyunları", "Türkçe alfabenin tüm harfleriyle oynanan kelime oyunları: tahmin et, türet, bul, tamamla.",
   ["adam-asmaca","kelime-bulmaca","bir-kelime-bir-islem","kelime-avi","mini-bulmaca","karisik-harf","kelime-zinciri","es-zit-anlamli","atasozu-deyim"]),
  ("bilgi", "Bilgi ve genel kültür oyunları", "Tarih, coğrafya, bilim ve sanattan sorularla genel kültürünü test et.",
@@ -13,7 +13,7 @@ SIRA = sum([g[3] for g in GRUP], [])
 assert sorted(SIRA) == sorted(AD), set(AD) ^ set(SIRA)
 def kartH(s):
     n, d = AD[s]
-    ek = {"kelime-bulmaca":"wordle","2048-oyunu":"sayi birlestirme","mayin-tarlasi":"minesweeper","hafiza-oyunu":"eslestirme memory kart","bir-kelime-bir-islem":"islem sayi","mini-bulmaca":"cengel","futbolcu-tahmin":"futbol galatasaray fenerbahce besiktas trabzonspor","bayrak-baskent":"ulke cografya","plaka-il-bulmaca":"il sehir cografya","atasozu-deyim":"atasozleri deyimler","es-zit-anlamli":"esanlamli zitanlamli","haftanin-haber-quizi":"haber gundem","manset-tamamla":"haber gundem","genel-kultur-yarismasi":"quiz bilgi","bu-kim":"unlu","sudoku":"rakam"}.get(s, "")
+    ek = {"kelime-bulmaca":"wordle","2048-oyunu":"sayi birlestirme","mayin-tarlasi":"minesweeper","hafiza-oyunu":"eslestirme memory kart","bir-kelime-bir-islem":"islem sayi","mini-bulmaca":"cengel","futbolcu-tahmin":"futbol galatasaray fenerbahce besiktas trabzonspor","bayrak-baskent":"ulke cografya","plaka-il-bulmaca":"il sehir cografya","atasozu-deyim":"atasozleri deyimler","es-zit-anlamli":"esanlamli zitanlamli","haftanin-haber-quizi":"haber gundem","manset-tamamla":"haber gundem","genel-kultur-yarismasi":"quiz bilgi","bu-kim":"unlu","sudoku":"rakam","balon-patlatma":"bubble shooter balon renk","sos-oyunu":"sos iki kisilik 2 kisilik kagit kalem"}.get(s, "")
     return ('<a class="oy" data-ara="' + html.escape(n + " " + d + " " + ek + " " + s.replace("-", " ")) + '" href="/oyunlar/' + s + '/"><div class="resim"><svg viewBox="0 0 200 190" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
             + ikon[s] + '</svg></div><div class="yazi"><h3>' + html.escape(n) + '</h3><p>' + html.escape(d) + '</p><span>Hemen oyna</span></div></a>')
 bolumler = "".join('<section class="grup" id="%s"><h2>%s</h2><p class="gacik">%s</p><div class="liste">%s</div></section>' % (k, b, a, "".join(kartH(x) for x in l)) for k, b, a, l in GRUP)
@@ -74,7 +74,7 @@ s = f"""<!DOCTYPE html>
     <h2>7yirmi4 Oyunlar: indirmeden, üye olmadan oyna</h2>
     <p>7yirmi4 Oyunlar, haber okurken kısa bir mola vermek ya da beynini çalıştırmak isteyenler için hazırlanmış ücretsiz bir <strong>online oyun</strong> köşesidir. Uygulama indirmen, hesap açman ya da bir şey ödemen gerekmez; oyuna tıkla ve hemen başla. Tüm oyunlar Türkçe hazırlanmıştır ve Ç, Ğ, İ, Ö, Ş, Ü dahil Türk alfabesinin bütün harflerini destekler.</p>
     <h2>Zeka ve bulmaca oyunları</h2>
-    <p>Klasiklerin hepsi burada. {L("2048-oyunu")} ile kareleri kaydırıp aynı sayıları birleştir, {L("sudoku")} ile her seferinde yeniden üretilen tek çözümlü bulmacaları çöz. {L("mayin-tarlasi")} mantık yürütmeyi, {L("hafiza-oyunu")} kısa süreli belleği, {L("sayi-bulmaca")} ise artı-eksi ipuçlarıyla tahmin becerisini geliştirir. Bu oyunlar dikkat, problem çözme ve odaklanma için iyi bir <strong>beyin egzersizi</strong>dir.</p>
+    <p>Klasiklerin hepsi burada. {L("2048-oyunu")} ile kareleri kaydırıp aynı sayıları birleştir, {L("balon-patlatma")} ile aynı renkten balonları patlat, klasik kâğıt kalem oyunu {L("sos-oyunu")}'nu bilgisayara karşı ya da arkadaşınla oyna, {L("sudoku")} ile her seferinde yeniden üretilen tek çözümlü bulmacaları çöz. {L("mayin-tarlasi")} mantık yürütmeyi, {L("hafiza-oyunu")} kısa süreli belleği, {L("sayi-bulmaca")} ise artı-eksi ipuçlarıyla tahmin becerisini geliştirir. Bu oyunlar dikkat, problem çözme ve odaklanma için iyi bir <strong>beyin egzersizi</strong>dir.</p>
     <h2>Türkçe kelime oyunları</h2>
     <p>Wordle'ın Türkçe ve sınırsız sürümü {L("kelime-bulmaca")}, klasik {L("adam-asmaca")}, televizyonun efsane yarışmasından {L("bir-kelime-bir-islem")}, harf tablosunda gizli kelimeleri aradığın {L("kelime-avi")}, ipuçlarıyla çözülen {L("mini-bulmaca")} (çengel bulmaca), anagram oyunu {L("karisik-harf")} ve bilgisayara karşı oynanan {L("kelime-zinciri")} bunlardan bazıları. Okul ve LGS tekrarı için {L("es-zit-anlamli")} ile {L("atasozu-deyim")} oyunları da Türkçe kelime bilgisini eğlenceli biçimde pekiştirir.</p>
     <h2>Bilgi yarışmaları ve genel kültür oyunları</h2>
