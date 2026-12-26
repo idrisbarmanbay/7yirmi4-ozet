@@ -96,9 +96,9 @@ footer a{color:var(--vurgu);font-weight:600}
   <h1>SOS Oyunu</h1>
   <p class="alt">S ve O yaz, SOS'u tamamla, en çok puanı topla.</p>
   <div class="seviye" role="group" aria-label="Zorluk seviyesi">
-    <button data-s="kolay">Kolay<small>5×5 · kolay rakip</small></button>
-    <button data-s="orta">Orta<small>6×6 · orta rakip</small></button>
-    <button data-s="zor">Zor<small>8×8 · zor rakip</small></button>
+    <button data-s="kolay">Kolay<small>8×8 · kolay rakip</small></button>
+    <button data-s="orta">Orta<small>10×10 · orta rakip</small></button>
+    <button data-s="zor">Zor<small>12×12 · zor rakip</small></button>
   </div>
   <div class="kategoriler" id="mod"><button data-m="pc">Bilgisayara karşı</button><button data-m="iki">İki kişilik</button></div>
   <div class="skor"><div><b id="s1">0</b><span>Sen</span></div><div><b id="s2">0</b><span>Rakip</span></div><div><b id="s3">0</b><span>Kazanılan</span></div><div><b id="s4">0</b><span>Oynanan</span></div></div>
@@ -107,9 +107,9 @@ footer a{color:var(--vurgu);font-weight:600}
   .sira-g{font-weight:800;font-size:16px} .sira-g.p1{color:#d4121e} .sira-g.p2{color:#1f4fb5}
   .harf-sec{display:flex;gap:6px} .harf-sec button{width:56px;height:48px;border-radius:12px;border:2px solid var(--cizgi);background:var(--kart);color:var(--yazi);font-size:24px;font-weight:900;cursor:pointer}
   .harf-sec button.secili{background:var(--yazi);color:var(--zemin);border-color:var(--yazi)}
-  .sos-kap{position:relative;width:min(100%,480px);margin:0 auto}
-  .sos{display:grid;gap:4px;width:100%}
-  .sos button{aspect-ratio:1;border:0;border-radius:8px;background:var(--zemin);border:1px solid var(--cizgi);font-size:clamp(16px,5.5vw,30px);font-weight:900;cursor:pointer;color:var(--yazi);padding:0}
+  .sos-kap{position:relative;width:min(100%,560px);margin:0 auto}
+  .sos{display:grid;gap:3px;width:100%}
+  .sos button{aspect-ratio:1;border:0;border-radius:6px;background:var(--zemin);border:1px solid var(--cizgi);font-size:clamp(13px,4vw,26px);font-weight:900;cursor:pointer;color:var(--yazi);padding:0}
   .sos button:disabled{cursor:default} .sos button.p1{color:#d4121e} .sos button.p2{color:#1f4fb5} .sos button.yeni{background:rgba(255,183,3,.25)}
   .sos-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
   </style>
@@ -146,7 +146,7 @@ footer a{color:var(--vurgu);font-weight:600}
   <h2>Nasıl oynanır?</h2>
   <ol><li>Üstten S ya da O harfini seç, sonra boş bir kareye dokun.</li><li>Yazdığın harfle yatay, dikey veya çapraz bir S-O-S oluşursa 1 puan alırsın; aynı hamlede birden fazla SOS oluşursa hepsi sayılır.</li><li>SOS yapan oyuncu tekrar oynar; yapamazsa sıra rakibe geçer.</li><li>Tüm kareler dolunca en çok puanı olan kazanır.</li></ol>
   <h2>Seviyeler ve modlar</h2>
-  <ul><li><strong>Kolay:</strong> 5×5 tahta, rakip çoğu zaman rastgele oynar.</li><li><strong>Orta:</strong> 6×6 tahta, rakip SOS fırsatlarını kaçırmaz.</li><li><strong>Zor:</strong> 8×8 tahta, rakip sana SOS fırsatı bırakmamaya çalışır.</li><li><strong>İki kişilik:</strong> Aynı telefon ya da bilgisayarda sırayla oynayın.</li></ul>
+  <ul><li><strong>Kolay:</strong> 8×8 tahta (64 kare), rakip çoğu zaman rastgele oynar.</li><li><strong>Orta:</strong> 10×10 tahta (100 kare), rakip SOS fırsatlarını kaçırmaz.</li><li><strong>Zor:</strong> 12×12 tahta (144 kare), rakip sana SOS fırsatı bırakmamaya çalışır.</li><li><strong>İki kişilik:</strong> Aynı telefon ya da bilgisayarda sırayla oynayın.</li></ul>
   <h2>SOS taktikleri</h2>
   <ul><li>Arasında bir boşluk olan iki S'nin yanına O koymak rakibe hazır puan verir; bu tür boşluklar bırakmamaya çalış.</li><li>"S _ _ S" dizilimi tehlikelidir: araya hangi harf gelse rakip bir sonraki hamlede SOS yapabilir.</li><li>Oyunun sonunda kalan kareleri sayarak rakibi fırsat vermek zorunda kalacağı duruma it.</li></ul>
   <h2>Sık sorulan sorular</h2>
@@ -222,7 +222,7 @@ function siradan(havuz, anahtar, kimlik){
   if(!aday.length){ g.clear(); aday=havuz.slice(); }
   const sec=aday[Math.floor(Math.random()*aday.length)]; g.add(kimlik(sec)); depo("g-"+anahtar,[...g]); return sec; }
 
-const N_={kolay:5,orta:6,zor:8}, YON=[[0,1],[1,0],[1,1],[1,-1]];
+const N_={kolay:8,orta:10,zor:12}, YON=[[0,1],[1,0],[1,1],[1,-1]];
 let mod=depo("mod")||"pc", N=6, tahta=[], sahip=[], cizgiler=[], sira=1, puan={1:0,2:0}, harf="S", bitti=false, kilit=false, son=-1;
 let ist=depo("ist")||{kazanilan:0,oynanan:0};
 const ad=p=>mod==="pc"?(p===1?"Sen":"Bilgisayar"):(p===1?"1. oyuncu":"2. oyuncu");
