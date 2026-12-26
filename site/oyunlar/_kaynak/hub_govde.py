@@ -20,6 +20,7 @@ bolumler = "".join('<section class="grup" id="%s"><h2>%s</h2><p class="gacik">%s
 cipler = "".join('<a href="#%s">%s</a>' % (k, b) for k, b, _, _ in GRUP)
 toplam = len(OYUNLAR)
 sss = [("7yirmi4 oyunları ücretsiz mi?", "Evet. Tüm oyunlar tamamen ücretsizdir; üyelik, indirme ya da uygulama kurulumu gerekmez."),
+ ("Oyunlarda reklam var mı?", "Hayır. 7yirmi4 oyunları reklamsızdır; oyun sırasında reklam, açılır pencere ya da video reklam çıkmaz."),
  ("Oyunlar telefonda oynanır mı?", "Evet. Oyunlar telefon, tablet ve bilgisayarda tarayıcıdan çalışır. Kelime oyunlarında ekranda Türkçe Q klavye bulunur; 2048 ve Mayın Tarlası gibi oyunlar dokunmatik ekrana göre tasarlanmıştır."),
  ("Günlük oyun sınırı var mı?", "Hayır. Wordle gibi günde tek oyunla sınırlı değildir; tüm oyunlar sınırsızdır, bir tur bitince hemen yenisine geçebilirsin."),
  ("Hangi oyunlar Türkçe harfleri destekliyor?", "Adam Asmaca, 5 Harfli Kelime Bulmaca, Mini Bulmaca, Kelime Avı, Karışık Harf, Bir Kelime Bir İşlem ve Kelime Zinciri Ç, Ğ, I, İ, Ö, Ş, Ü harflerinin tamamını destekler."),
@@ -28,7 +29,7 @@ sss = [("7yirmi4 oyunları ücretsiz mi?", "Evet. Tüm oyunlar tamamen ücretsiz
  ("Oyunlar ne sıklıkla güncelleniyor?", "Haftanın Haber Quizi her hafta, Manşet Tamamla Günün Özeti yayımlandıkça, Futbolcu Tahmin kadroları transferlerle birlikte güncellenir. Diğer oyunlarda soru ve kelime havuzları düzenli olarak genişletilir."),
  ("Çocuklar oynayabilir mi?", "Evet. Hafıza Kartları, 2048, Kelime Avı, Adam Asmaca ve Eş ve Zıt Anlamlı Kelimeler gibi oyunlar her yaşa uygundur.")]
 ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "7yirmi4 Oyunlar – Ücretsiz Online Oyunlar", "url": "https://7yirmi4.com/oyunlar/", "inLanguage": "tr",
-      "description": f"{toplam} ücretsiz online kelime, zeka ve bilgi oyunu.", "isPartOf": {"@type": "WebSite", "name": "7yirmi4", "url": "https://7yirmi4.com/"},
+      "description": f"{toplam} ücretsiz ve reklamsız online kelime, zeka ve bilgi oyunu.", "isPartOf": {"@type": "WebSite", "name": "7yirmi4", "url": "https://7yirmi4.com/"},
       "potentialAction": {"@type": "SearchAction", "target": "https://7yirmi4.com/oyunlar/?ara={search_term_string}", "query-input": "required name=search_term_string"},
       "mainEntity": {"@type": "ItemList", "numberOfItems": toplam, "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"https://7yirmi4.com/oyunlar/{x}/", "name": AD[x][0]} for i, x in enumerate(SIRA)]}}
 ldb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "7yirmi4", "item": "https://7yirmi4.com/"}, {"@type": "ListItem", "position": 2, "name": "Oyunlar", "item": "https://7yirmi4.com/oyunlar/"}]}
@@ -38,12 +39,12 @@ SSS_H = "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in sss)
 LDJ = json.dumps([ld, ldb, ldf], ensure_ascii=False)
 s = f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ücretsiz Online Oyunlar – {toplam} Kelime, Zeka ve Bilgi Oyunu Oyna | 7yirmi4</title>
-<meta name="description" content="Üyeliksiz ve ücretsiz {toplam} online oyun: 2048, sudoku, adam asmaca, 5 harfli kelime bulmaca (Türkçe Wordle), Bir Kelime Bir İşlem, kelime avı, mini bulmaca, mayın tarlası, futbolcu tahmin, bayrak-başkent ve genel kültür yarışması. Telefonda da oyna.">
-<meta name="keywords" content="ücretsiz online oyunlar, online oyun oyna, kelime oyunları, zeka oyunları, bilgi yarışması, türkçe kelime oyunları, beyin oyunları, bulmaca oyunları, 2048, sudoku, adam asmaca, wordle türkçe, bir kelime bir işlem, kelime avı, mayın tarlası, genel kültür yarışması">
+<title>Ücretsiz ve Reklamsız Online Oyunlar – {toplam} Kelime, Zeka ve Bilgi Oyunu | 7yirmi4</title>
+<meta name="description" content="Reklamsız, üyeliksiz ve ücretsiz {toplam} online oyun: 2048, sudoku, adam asmaca, 5 harfli kelime bulmaca (Türkçe Wordle), Bir Kelime Bir İşlem, kelime avı, mini bulmaca, mayın tarlası, futbolcu tahmin, bayrak-başkent ve genel kültür yarışması. Telefonda da oyna.">
+<meta name="keywords" content="ücretsiz online oyunlar, reklamsız oyunlar, reklamsız online oyun, online oyun oyna, kelime oyunları, zeka oyunları, bilgi yarışması, türkçe kelime oyunları, beyin oyunları, bulmaca oyunları, 2048, sudoku, adam asmaca, wordle türkçe, bir kelime bir işlem, kelime avı, mayın tarlası, genel kültür yarışması">
 <link rel="canonical" href="https://7yirmi4.com/oyunlar/"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website"><meta property="og:site_name" content="7yirmi4"><meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="7yirmi4 Oyunlar – {toplam} ücretsiz online oyun"><meta property="og:description" content="2048, sudoku, adam asmaca, Türkçe Wordle, Bir Kelime Bir İşlem ve daha fazlası. Üyeliksiz, sınırsız, telefonda da çalışır."><meta property="og:url" content="https://7yirmi4.com/oyunlar/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
+<meta property="og:title" content="7yirmi4 Oyunlar – {toplam} ücretsiz ve reklamsız online oyun"><meta property="og:description" content="2048, sudoku, adam asmaca, Türkçe Wordle, Bir Kelime Bir İşlem ve daha fazlası. Üyeliksiz, sınırsız, telefonda da çalışır."><meta property="og:url" content="https://7yirmi4.com/oyunlar/"><meta property="og:image" content="https://7yirmi4.com/favicon-192.png">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="7yirmi4 Oyunlar – {toplam} ücretsiz online oyun">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><meta name="theme-color" content="#d4121e">
 <style>{CSS_TABAN}
@@ -64,15 +65,15 @@ s = f"""<!DOCTYPE html>
 {header()}
 <main class="hub">
   <p style="font-size:13px;color:var(--soluk);margin:0 0 6px"><a href="/">7yirmi4</a> › Oyunlar</p>
-  <h1>Ücretsiz Online Oyunlar</h1>
-  <p class="giris">{toplam} ücretsiz, üyeliksiz ve sınırsız oyun: kelime oyunları, zeka oyunları, bilgi yarışmaları ve gündem oyunları. Hepsi tarayıcıda açılır; telefon, tablet ve bilgisayarda oynanır.</p>
+  <h1>Ücretsiz ve Reklamsız Online Oyunlar</h1>
+  <p class="giris">{toplam} ücretsiz, <strong>reklamsız</strong>, üyeliksiz ve sınırsız oyun: kelime oyunları, zeka oyunları, bilgi yarışmaları ve gündem oyunları. Hepsi tarayıcıda açılır; telefon, tablet ve bilgisayarda oynanır.</p>
   <div class="arama"><input id="oyunAra" type="search" placeholder="Oyun ara… (ör. sudoku, kelime, futbol)" aria-label="Oyun ara" autocomplete="off"><span id="araSonuc"></span></div>
   <div class="cip">{cipler}</div>
   <p id="sonucYok" hidden style="color:var(--soluk);font-weight:600">Aradığın oyun bulunamadı. Başka bir kelime dene.</p>
   {bolumler}
   <article class="metin">
     <h2>7yirmi4 Oyunlar: indirmeden, üye olmadan oyna</h2>
-    <p>7yirmi4 Oyunlar, haber okurken kısa bir mola vermek ya da beynini çalıştırmak isteyenler için hazırlanmış ücretsiz bir <strong>online oyun</strong> köşesidir. Uygulama indirmen, hesap açman ya da bir şey ödemen gerekmez; oyuna tıkla ve hemen başla. Tüm oyunlar Türkçe hazırlanmıştır ve Ç, Ğ, İ, Ö, Ş, Ü dahil Türk alfabesinin bütün harflerini destekler.</p>
+    <p>7yirmi4 Oyunlar, haber okurken kısa bir mola vermek ya da beynini çalıştırmak isteyenler için hazırlanmış ücretsiz bir <strong>online oyun</strong> köşesidir. Uygulama indirmen, hesap açman ya da bir şey ödemen gerekmez; oyuna tıkla ve hemen başla. Oyunlar tamamen <strong>reklamsızdır</strong>: oyun sırasında reklam, açılır pencere ya da video reklam çıkmaz, dikkatin dağılmaz. Tüm oyunlar Türkçe hazırlanmıştır ve Ç, Ğ, İ, Ö, Ş, Ü dahil Türk alfabesinin bütün harflerini destekler.</p>
     <h2>Zeka ve bulmaca oyunları</h2>
     <p>Klasiklerin hepsi burada. {L("2048-oyunu")} ile kareleri kaydırıp aynı sayıları birleştir, {L("balon-patlatma")} ile aynı renkten balonları patlat, klasik kâğıt kalem oyunu {L("sos-oyunu")}'nu bilgisayara karşı ya da arkadaşınla oyna, {L("sudoku")} ile her seferinde yeniden üretilen tek çözümlü bulmacaları çöz. {L("mayin-tarlasi")} mantık yürütmeyi, {L("hafiza-oyunu")} kısa süreli belleği, {L("sayi-bulmaca")} ise artı-eksi ipuçlarıyla tahmin becerisini geliştirir. Bu oyunlar dikkat, problem çözme ve odaklanma için iyi bir <strong>beyin egzersizi</strong>dir.</p>
     <h2>Türkçe kelime oyunları</h2>

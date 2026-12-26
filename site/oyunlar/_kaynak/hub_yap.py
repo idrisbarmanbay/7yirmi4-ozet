@@ -37,4 +37,8 @@ if 'class="diger"' not in a:
     a=a.replace('</article>\n<footer>',f'  <h2>Diğer oyunlar</h2>\n  <div class="diger" style="display:flex;flex-wrap:wrap;gap:8px">{diger}</div>\n</article>\n<style>.diger a{{padding:7px 14px;border:1px solid var(--cizgi);border-radius:999px;background:var(--kart);font-weight:600;font-size:14px}}.diger a:hover{{border-color:var(--vurgu);color:var(--vurgu)}}</style>\n<footer>',1)
 import re
 a=re.sub(r'<header>.*?</header>',header(),a,count=1,flags=re.S)
+if "Oyunda reklam var mı?" not in a:
+    a=re.sub(r'(<meta name="description" content=")([^"]*)(")', lambda m: m.group(1)+m.group(2).rstrip()+" Reklamsız."+m.group(3), a, count=1)
+    a=re.sub(r'("@type":\s*"FAQPage",\s*"mainEntity":\s*\[)', lambda m: m.group(1)+'{"@type":"Question","name":"Oyunda reklam var mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır. 7yirmi4 oyunları reklamsızdır; oyun sırasında reklam, açılır pencere ya da video reklam çıkmaz."}},', a, count=1)
+    a=a.replace('  <h2>Diğer oyunlar</h2>','  <h3>Oyunda reklam var mı?</h3><p>Hayır. 7yirmi4 oyunları reklamsızdır; oyun sırasında reklam, açılır pencere ya da video reklam çıkmaz. Ücretsiz ve üyeliksiz oynarsın.</p>\n  <h2>Diğer oyunlar</h2>',1)
 open('cikti/oyunlar/adam-asmaca/index.html','w',encoding='utf-8').write(a); print('diger' in a)

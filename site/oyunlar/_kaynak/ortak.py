@@ -190,6 +190,10 @@ def strip(t): return re.sub(r"<[^>]+>", "", t)
 
 def sayfa(slug, ad, title, desc, keywords, h1, alt, govde, seo, sss, js, oyun_turu="Bilgi yarışması"):
     url = f"https://7yirmi4.com/oyunlar/{slug}/"
+    if "eklamsız" not in desc: desc = desc.rstrip() + " Reklamsız."
+    keywords = keywords + ", reklamsız oyun, reklamsız " + ad.lower()
+    sss = list(sss) + [("Oyunda reklam var mı?", "Hayır. 7yirmi4 oyunları reklamsızdır; oyun sırasında reklam, açılır pencere ya da video reklam çıkmaz. Ücretsiz ve üyeliksiz oynarsın.")]
+    seo = '  <p class="reklamsiz"><strong>Ücretsiz · Reklamsız · Üyeliksiz:</strong> ' + html.escape(ad) + ' oyununda reklam, açılır pencere ya da video reklam yok; indirme ve kayıt gerektirmeden doğrudan tarayıcında oynarsın.</p>\n' + seo
     diger = "".join(f'<a href="/oyunlar/{s}/">{n}</a>' for s, n, _ in OYUNLAR if s != slug)
     sss_html = "".join(f"<h3>{html.escape(q)}</h3><p>{a}</p>" for q, a in sss)
     ld = [
