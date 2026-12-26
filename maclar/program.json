@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T16:30:00+03:00",
+ "guncelleme": "2026-12-26T12:55:00+03:00",
  "maclar": [
   {
    "t": "2026-12-26",
@@ -143,6 +143,86 @@
    "lig": "İngiltere Premier Lig",
    "ev": "Manchester United",
    "dep": "Sunderland",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-01",
+   "s": "23:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Leeds United",
+   "dep": "Everton",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-02",
+   "s": "15:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Brighton",
+   "dep": "Manchester United",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-02",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Nottingham Forest",
+   "dep": "Fulham",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-02",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Brentford",
+   "dep": "Crystal Palace",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-02",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Arsenal",
+   "dep": "Ipswich Town",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-02",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Liverpool",
+   "dep": "Coventry City",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-02",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Sunderland",
+   "dep": "Hull City",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-02",
+   "s": "20:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Bournemouth",
+   "dep": "Aston Villa",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-03",
+   "s": "17:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Chelsea",
+   "dep": "Newcastle United",
+   "kanal": "beIN CONNECT, TOD"
+  },
+  {
+   "t": "2027-01-03",
+   "s": "19:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Manchester City",
+   "dep": "Tottenham",
    "kanal": "beIN CONNECT, TOD"
   }
  ],
