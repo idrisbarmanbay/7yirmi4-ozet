@@ -1,0 +1,23 @@
+# Her satır bir bulmaca: grup adı: K1, K2, K3, K4 | ... (kolaydan zora 4 grup)
+Meyveler: ELMA, ARMUT, KİRAZ, ERİK | Renkler: MOR, LACİVERT, TURUNCU, BORDO | Gezegenler: MARS, VENÜS, SATÜRN, MERKÜR | İstanbul ilçeleri: BEŞİKTAŞ, KADIKÖY, ÜSKÜDAR, FATİH
+Yemekler: MANTI, DÖNER, KÖFTE, LAHMACUN | Hayvanlar: ZÜRAFA, PANDA, KOALA, KARTAL | Futbol mevkileri: KALECİ, STOPER, BEK, FORVET | Satranç taşları: ŞAH, VEZİR, KALE, PİYON
+Kuşlar: SERÇE, LEYLEK, MARTI, BAYKUŞ | Mutfak eşyaları: TENCERE, TAVA, KEPÇE, CEZVE | Müzik aletleri: BAĞLAMA, KEMAN, DAVUL, ZURNA | Spor dalları: HENTBOL, GÜREŞ, OKÇULUK, YÜZME
+Başkentler: PARİS, ROMA, MADRİD, VİYANA | Nehirler: NİL, TUNA, FIRAT, AMAZON | Türkiye'deki dağlar: AĞRI, ERCİYES, ULUDAĞ, KAÇKAR | Türkiye'deki göller: VAN, TUZ, EĞİRDİR, BEYŞEHİR
+Tatlılar: BAKLAVA, KÜNEFE, SÜTLAÇ, AŞURE | Hamur işleri: BÖREK, POĞAÇA, SİMİT, GÖZLEME | İçecekler: AYRAN, ŞALGAM, BOZA, SAHLEP | Kahvaltılıklar: ZEYTİN, BAL, KAYMAK, REÇEL
+Hava olayları: KAR, DOLU, SİS, YAĞMUR | Organlar: KALP, AKCİĞER, BÖBREK, DALAK | Geometrik şekiller: KARE, DAİRE, ÜÇGEN, ELİPS | Ölçü birimleri: METRE, LİTRE, AMPER, KELVİN
+Masa oyunları: TAVLA, SATRANÇ, DAMA, OKEY | Kart oyunları: PİŞTİ, BATAK, KONKEN, POKER | Olimpik sporlar: ESKRİM, HALTER, KÜREK, JUDO | Çocuk oyunları: SAKLAMBAÇ, İP ATLAMA, BEŞTAŞ, SEK SEK
+Kümes hayvanları: TAVUK, ÖRDEK, HİNDİ, KAZ | Böcekler: ARI, KARINCA, ÇEKİRGE, SİVRİSİNEK | Hayvan yavruları: KUZU, OĞLAK, BUZAĞI, SIPA | Erkek hayvanlar: KOÇ, TEKE, BOĞA, AYGIR
+Para birimleri: DOLAR, AVRO, YEN, RUBLE | Metaller: DEMİR, BAKIR, ALTIN, GÜMÜŞ | Kumaşlar: İPEK, KADİFE, KETEN, SATEN | Değerli taşlar: YAKUT, ZÜMRÜT, SAFİR, ELMAS
+Kıtalar: ASYA, AVRUPA, AFRİKA, ANTARKTİKA | Deniz canlıları: AHTAPOT, ISTAKOZ, MİDYE, DENİZANASI | Burçlar: YENGEÇ, İKİZLER, TERAZİ, YAY | Takım lakapları: TİMSAH, KANARYA, KARA KARTAL, BORDO MAVİLİ
+Biyoloji: HÜCRE, GEN, ENZİM, DOKU | Kimya: MOL, İYON, ASİT, BAZ | Fizik: KUVVET, ENERJİ, İVME, MOMENTUM | Matematik: TÜREV, İNTEGRAL, LİMİT, MATRİS
+Vurmalı çalgılar: DARBUKA, BATERİ, ZİL, TEF | Tuşlu çalgılar: PİYANO, ORG, AKORDEON, KLAVSEN | Üflemeli çalgılar: NEY, FLÜT, KLARNET, TROMPET | Telli çalgılar: UD, KANUN, GİTAR, ARP
+Ege illeri: İZMİR, AYDIN, MUĞLA, MANİSA | Karadeniz illeri: RİZE, ORDU, SİNOP, ARTVİN | Akdeniz illeri: ADANA, MERSİN, HATAY, ISPARTA | Doğu Anadolu illeri: KARS, ERZURUM, MUŞ, BİNGÖL
+Sosyal medya: İNSTAGRAM, TİKTOK, YOUTUBE, WHATSAPP | Otomobil markaları: TOGG, FERRARİ, TOYOTA, RENAULT | Teknoloji şirketleri: APPLE, GOOGLE, SAMSUNG, NVİDİA | Yazılım dilleri: PYTHON, JAVA, RUST, KOTLİN
+Okul eşyaları: KALEM, SİLGİ, DEFTER, CETVEL | Giysiler: CEKET, ETEK, GÖMLEK, YELEK | Ayakkabılar: BOT, ÇİZME, TERLİK, SANDALET | Takılar: KOLYE, YÜZÜK, KÜPE, BİLEZİK
+Film türleri: KOMEDİ, DRAM, KORKU, BELGESEL | Dans türleri: TANGO, SALSA, VALS, HALAY | Müzik türleri: CAZ, ROCK, ARABESK, POP | Edebi türler: ROMAN, ÖYKÜ, ŞİİR, DENEME
+Çiçekler: LALE, GÜL, PAPATYA, MENEKŞE | Ağaçlar: ÇINAR, MEŞE, KAVAK, ÇAM | Sebzeler: PATLICAN, KABAK, ISPANAK, PIRASA | Baharatlar: KİMYON, PUL BİBER, KEKİK, SUMAK
+Yunan tanrıları: ZEUS, HERA, ATHENA, APOLLON | Mısır tanrıları: RA, ANUBİS, OSİRİS, İSİS | İskandinav tanrıları: ODİN, THOR, LOKİ, FREYA | Türk mitolojisi: TENGRİ, UMAY, ERLİK, ÜLGEN
+Şairler: YUNUS EMRE, NAZIM HİKMET, CEMAL SÜREYA, ORHAN VELİ | Romancılar: ORHAN PAMUK, ELİF ŞAFAK, REŞAT NURİ, HALİDE EDİB | Besteciler: ITRİ, DEDE EFENDİ, HACI ARİF BEY, MÜNİR NURETTİN | Mimarlar: MİMAR SİNAN, MİMAR KEMALETTİN, VEDAT TEK, SEDAD HAKKI ELDEM
+Mevsimler: İLKBAHAR, YAZ, SONBAHAR, KIŞ | Yönler: KUZEY, GÜNEY, DOĞU, BATI | Günler: PAZARTESİ, SALI, ÇARŞAMBA, CUMA | Zaman birimleri: SANİYE, DAKİKA, ASIR, MİLENYUM
+Olimpiyat şehirleri: ATİNA, PEKİN, LONDRA, TOKYO | Dünya harikaları: PİRAMİTLER, PETRA, TAC MAHAL, ÇİN SEDDİ | UNESCO mirası (Türkiye): EFES, TRUVA, GÖBEKLİTEPE, ÇATALHÖYÜK | Saraylar: TOPKAPI, DOLMABAHÇE, VERSAY, ELHAMRA
+Futbolcular: ALEX, HAGİ, QUARESMA, SNEIJDER | Basketbolcular: HİDAYET, MEHMET OKUR, JORDAN, KOBE | Tenisçiler: FEDERER, NADAL, DJOKOVİÇ, SERENA | Voleybolcular: ZEHRA, EDA, EBRAR, MELİSSA

@@ -7,6 +7,13 @@ NAV = [("/", "Tümü"), ("/?k=ozet", "Günün Özeti"), ("/?k=analiz", "Analiz")
 
 OYUNLAR = [
  ("2048-oyunu", "2048", "Kaydır, aynı sayıları birleştir, 2048'e ulaş."),
+ ("blok-bulmaca", "Blok Bulmaca", "Blokları 8×8 tahtaya yerleştir, satır ve sütunları patlat; Block Blast tarzı."),
+ ("mahjong", "Mahjong", "Aynı resimli serbest taşları eşleştir, katmanlı masayı temizle."),
+ ("solitaire", "Solitaire", "Klasik Klondike iskambil oyunu; kartları as'tan papaza diz."),
+ ("baglantilar", "Bağlantılar", "16 kelimeyi 4 gizli gruba ayır; Türkçe Connections."),
+ ("yilan-oyunu", "Yılan Oyunu", "Klasik Nokia yılanı: elmaları ye, uza, kuyruğuna çarpma."),
+ ("dama", "Dama", "Türk daması; bilgisayara karşı ya da iki kişilik."),
+ ("xox-oyunu", "XOX", "Tic tac toe; bilgisayara karşı 3 seviye ya da iki kişilik."),
  ("balon-patlatma", "Balon Patlatma", "Aynı renkten üç balonu birleştir, patlat; renkli bubble shooter."),
  ("sos-oyunu", "SOS Oyunu", "S ve O yaz, SOS'u tamamla. Bilgisayara karşı ya da iki kişilik."),
  ("adam-asmaca", "Adam Asmaca", "Kolay, orta ve zor seviye; genel kültür ağırlıklı sınırsız kelime."),
