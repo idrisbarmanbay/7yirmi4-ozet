@@ -6,6 +6,7 @@ NAV = [("/", "Tümü"), ("/?k=ozet", "Günün Özeti"), ("/?k=analiz", "Analiz")
        ("/?k=saglik", "Sağlık"), ("/?k=magazin", "Magazin"), ("/?k=yasam", "Yaşam"), ("/?k=kultur", "Kültür-Sanat")]
 
 OYUNLAR = [
+ ("adam-asmaca", "Adam Asmaca", "Kolay, orta ve zor seviye; genel kültür ağırlıklı sınırsız kelime."),
  ("2048-oyunu", "2048", "Kaydır, aynı sayıları birleştir, 2048'e ulaş."),
  ("blok-bulmaca", "Blok Bulmaca", "Blokları 8×8 tahtaya yerleştir, satır ve sütunları patlat; Block Blast tarzı."),
  ("mahjong", "Mahjong", "Aynı resimli serbest taşları eşleştir, katmanlı masayı temizle."),
@@ -16,7 +17,6 @@ OYUNLAR = [
  ("xox-oyunu", "XOX", "Tic tac toe; bilgisayara karşı 3 seviye ya da iki kişilik."),
  ("balon-patlatma", "Balon Patlatma", "Aynı renkten üç balonu birleştir, patlat; renkli bubble shooter."),
  ("sos-oyunu", "SOS Oyunu", "S ve O yaz, SOS'u tamamla. Bilgisayara karşı ya da iki kişilik."),
- ("adam-asmaca", "Adam Asmaca", "Kolay, orta ve zor seviye; genel kültür ağırlıklı sınırsız kelime."),
  ("kelime-bulmaca", "5 Harfli Kelime Bulmaca", "6 denemede gizli kelimeyi bul. Yeşil, sarı, gri ipuçlarıyla."),
  ("karisik-harf", "Karışık Harf", "Harfleri karışık kelimeyi süre bitmeden düzelt."),
  ("genel-kultur-yarismasi", "Genel Kültür Yarışması", "Süreli, 4 şıklı sorular; tarih, coğrafya, bilim, edebiyat, spor."),

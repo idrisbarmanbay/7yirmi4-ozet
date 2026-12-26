@@ -1,10 +1,10 @@
 GRUP = [
  ("zeka", "Zeka ve bulmaca oyunları", "Sayılarla, mantıkla ve hafızayla oynanan klasik zeka oyunları. Beynini çalıştır, rekorunu kır.",
-  ["2048-oyunu","blok-bulmaca","mahjong","solitaire","balon-patlatma","yilan-oyunu","sudoku","mayin-tarlasi","hafiza-oyunu","sayi-bulmaca"]),
+  ["adam-asmaca","2048-oyunu","blok-bulmaca","mahjong","solitaire","balon-patlatma","yilan-oyunu","sudoku","mayin-tarlasi","hafiza-oyunu","sayi-bulmaca"]),
  ("strateji", "İki kişilik ve strateji oyunları", "Bilgisayara karşı ya da aynı cihazda arkadaşınla oynayabileceğin klasik masa ve kâğıt kalem oyunları.",
   ["dama","xox-oyunu","sos-oyunu"]),
  ("kelime", "Kelime oyunları", "Türkçe alfabenin tüm harfleriyle oynanan kelime oyunları: tahmin et, türet, bul, tamamla.",
-  ["adam-asmaca","kelime-bulmaca","baglantilar","bir-kelime-bir-islem","kelime-avi","mini-bulmaca","karisik-harf","kelime-zinciri","es-zit-anlamli","atasozu-deyim"]),
+  ["kelime-bulmaca","baglantilar","bir-kelime-bir-islem","kelime-avi","mini-bulmaca","karisik-harf","kelime-zinciri","es-zit-anlamli","atasozu-deyim"]),
  ("bilgi", "Bilgi ve genel kültür oyunları", "Tarih, coğrafya, bilim ve sanattan sorularla genel kültürünü test et.",
   ["genel-kultur-yarismasi","bu-kim","bayrak-baskent","plaka-il-bulmaca","dogru-mu-yanlis-mi","hangisi-once-oldu","hangisi-daha-buyuk"]),
  ("gundem", "Gündem ve spor oyunları", "Haftanın haberleri ve güncel futbol kadrolarıyla düzenli yenilenen oyunlar.",
