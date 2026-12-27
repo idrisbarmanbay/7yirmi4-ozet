@@ -180,7 +180,77 @@
    "kanal": "A Haber",
    "durum": "bitti",
    "skor": "5-0"
+  },
+  {
+   "t": "2026-12-26",
+   "s": "15:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Aston Villa",
+   "dep": "Leeds United",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "2-0"
+  },
+  {
+   "t": "2026-12-26",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Everton",
+   "dep": "Sunderland",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "0-2"
+  },
+  {
+   "t": "2026-12-26",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Fulham",
+   "dep": "Brighton",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "0-4"
+  },
+  {
+   "t": "2026-12-26",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Ipswich Town",
+   "dep": "Brentford",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "0-0"
+  },
+  {
+   "t": "2026-12-26",
+   "s": "18:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Tottenham",
+   "dep": "Bournemouth",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "1-0"
+  },
+  {
+   "t": "2026-12-26",
+   "s": "20:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Hull City",
+   "dep": "Liverpool",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "1-1"
+  },
+  {
+   "t": "2026-12-26",
+   "s": "23:00",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Newcastle United",
+   "dep": "Manchester City",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "1-2"
   }
  ],
- "guncelleme": "2026-12-25T16:30:00+03:00"
+ "guncelleme": "2026-12-27T16:40:00+03:00"
 }
