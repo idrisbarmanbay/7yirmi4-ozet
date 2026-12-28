@@ -1,274 +1,105 @@
 {
-"guncelleme": "2026-12-27",
-"aralik": "2026-12-13 – 2026-12-27",
+"guncelleme": "2026-12-28",
+"aralik": "2026-12-14 – 2026-12-28",
 "sorular": [
 {
-"s": "TÜİK'e göre tüketici güven endeksi aralıkta ___'den 85,6'ya geriledi",
-"d": "86,8",
+"s": "TOKİ, Afyonkarahisar, Gümüşhane ve Aydın'da 70 konutu kurayla satışa çıkarıyor; peşinat 298 bin, ilk taksit ___ lira",
+"d": "11.199",
 "y": [
-"43,4",
-"173,6",
-"130,2"
-],
-"k": "Collector",
-"l": "https://www.collector.com.tr/1035118014",
-"t": "2026-12-21",
-"b": "Ekonomi"
-},
-{
-"s": "TÜİK verilerine göre sosyal koruma harcamaları bir yılda yüzde 37,5 artarak ___ trilyon lirayı aştı; aylık alan kişi sayısı 17 milyon 730 bine ulaştı",
-"d": "6,8",
-"y": [
-"6,1",
-"10,2",
-"7,5"
-],
-"k": "Elips Haber",
-"l": "https://www.elipshaber.com/10-mansette-bugun-19-aralik-2026",
-"t": "2026-12-19",
-"b": "Ekonomi ve Dış Politika"
-},
-{
-"s": "Yemen'de hükümet güçleri ile Husiler arasındaki çatışmalar, ___ gerilimi ve Gazze'deki ateşkes süreci izlenmeye devam ediyor",
-"d": "ABD-İran",
-"y": [
-"Guterres",
-"Maradona",
-"Covid-19"
-],
-"k": "Memurlar.net (AA)",
-"l": "https://www.memurlar.net/haber/1187680/19-aralik-2026-dan-onemli-gundem-basliklari.html",
-"t": "2026-12-19",
-"b": "Dünya"
-},
-{
-"s": "Galatasaray, Ziraat Türkiye Kupası 5. eleme turunda ___'u 7-0 yenerek son 16'ya kaldı; Berat Luş ve Renato Nhaga ikişer gol attı",
-"d": "Muşspor",
-"y": [
-"Ipswich",
-"Rashica",
-"Osasuna"
-],
-"k": "Habertürk",
-"l": "https://www.haberturk.com/spor/galatasaray-mus-spor-mac-sonucu-iste-gs-mus-spor-maci-ozeti-ve-golleri-ziraat-turkiye-kupasi-3937142",
-"t": "2026-12-24",
-"b": "Spor"
-},
-{
-"s": "Son 16 turu kurası ___ Aralık'ta çekilecek",
-"d": "25",
-"y": [
-"12",
-"22",
-"20"
-],
-"k": "Sabır Gazetesi",
-"l": "https://www.sabirgazetesi.com/turkiye-kupasinda-son-16ya-kalan-takimlar-kura-ne-zaman-22-aralik-2026",
-"t": "2026-12-22",
-"b": "Spor"
-},
-{
-"s": "Basketbol Süper Ligi'nin 11. haftasında Türk ___, Trabzonspor'u 99-82 yendi",
-"d": "Telekom",
-"y": [
-"Ipswich",
-"Schalke",
-"Batagov"
-],
-"k": "Yeni Ankara",
-"l": "https://www.yeniankara.com.tr/guncel/13-aralik-2026-gundem-ozeti-ankara-ve-turkiyede-bugun-neler-yasandi-193798",
-"t": "2026-12-13",
-"b": "Spor"
-},
-{
-"s": "Gazze Sağlık Bakanlığı'na göre 10 Ekim ___'te başlayan ateşkesten bu yana 1.788 Filistinli öldü, 6.480 kişi yaralandı",
-"d": "2025",
-"y": [
-"2027",
-"2022",
-"2023"
-],
-"k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/aksam-ozeti-19-aralik-gundem/50686/",
-"t": "2026-12-19",
-"b": "Dünya"
-},
-{
-"s": "MHP Genel Başkanı Devlet Bahçeli, partisinin 15. Olağan Büyük Kongresi'nin 7 Şubat ___'de Ankara Kapalı Spor Salonu'nda yapılacağını duyurdu",
-"d": "2027",
-"y": [
-"2026",
-"2024",
-"2025"
-],
-"k": "İstiklal",
-"l": "https://www.istiklal.com.tr/genel/gunun-ozeti-19-12-2026-cumartesi-1113707h",
-"t": "2026-12-19",
-"b": "Gündem ve Siyaset"
-},
-{
-"s": "Son 16 turu kurası ___ Aralık'ta çekilecek",
-"d": "25",
-"y": [
-"12",
-"20",
-"28"
-],
-"k": "Sabır Gazetesi",
-"l": "https://www.sabirgazetesi.com/turkiye-kupasinda-son-16ya-kalan-takimlar-kura-ne-zaman-22-aralik-2026",
-"t": "2026-12-24",
-"b": "Spor"
-},
-{
-"s": "Serbest piyasada dolar sabah ___ lira civarında işlem gördü; dolar yılbaşından bu yana yüzde 19 değer kazandı",
-"d": "51,23",
-"y": [
-"40,98",
-"38,42",
-"76,84"
-],
-"k": "Bloomberg HT",
-"l": "https://bloomberght.com/dolar-ne-kadar-oldu-14-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3797574",
-"t": "2026-12-14",
-"b": "Ekonomi"
-},
-{
-"s": "Trump, Florida'daki bir imza töreninde ___'a 'uslu durmazsa işi bitireceklerini' söyledi ve Hürmüz'den savaş öncesine göre daha fazla petrol geçtiğini öne sürdü",
-"d": "İran",
-"y": [
-"Gadi",
-"Prva",
-"Nasr"
+"10.079",
+"5.600",
+"12.319"
 ],
 "k": "Milli Nizam",
 "l": "https://www.millinizam.com/gundem/sabah-ozeti-24-aralik-2026/52366/",
 "t": "2026-12-24",
-"b": "Dünya"
-},
-{
-"s": "VakıfBank, FIVB Kadınlar Dünya Kulüpler Şampiyonası yarı finalinde Brezilya'nın ___ takımıyla karşılaşıyor",
-"d": "Osasco",
-"y": [
-"Renato",
-"Tarfin",
-"Bayern"
-],
-"k": "Canlı Gaste / AA",
-"l": "https://www.canligaste.com/gundem-ozeti-13-aralik-2026/970773/",
-"t": "2026-12-13",
-"b": "Spor"
-},
-{
-"s": "Çin'de ___ yıl aradan sonra ilk kez MERS vakaları tespit edildi",
-"d": "11",
-"y": [
-"22",
-"9",
-"14"
-],
-"k": "RHA Ajans",
-"l": "https://rhaajans.com/haber/29369958/bugunun-en-cok-konusulan-haberleri-iste-20-aralik-ozeti",
-"t": "2026-12-20",
-"b": "Dünya"
-},
-{
-"s": "Yeni Parti Genel Başkanı Özgür Özel ve CHP Genel Başkanı Kemal Kılıçdaroğlu, ikinci Cumhurbaşkanı İsmet ___'nün anma törenlerine katıldı; Mansur Yavaş 14.30'da Özel'i Yeni Parti genel merkezinde ziyaret ediyor",
-"d": "İnönü",
-"y": [
-"Şevgin",
-"Bolat",
-"Resmî"
-],
-"k": "AA (Foreks) / Milli Nizam",
-"l": "https://www.foreks.com/haber/detay/6b2d88165623134edb2e1efd/AA/tr/gundem-ozeti-25-aralik-2026-25-12-26/",
-"t": "2026-12-25",
-"b": "Gündem ve Siyaset"
-},
-{
-"s": "Bloomberg HT'nin aktardığına göre St. Louis Fed Başkanı ___, enflasyonu zamanında yüzde 2'ye indirmek için birkaç faiz artışı daha gerektiğini söyledi",
-"d": "Musalem",
-"y": [
-"Işıkhan",
-"Waller",
-"Türk-İş"
-],
-"k": "Bloomberg HT",
-"l": "https://www.collector.com.tr/1033706123",
-"t": "2026-12-14",
 "b": "Ekonomi"
 },
 {
-"s": "Beşiktaş, Çaykur ___'u 3-0 yenerek 35 puanla ikinci sıraya yükseldi ve liderle farkı 4'e indirdi; Gençlerbirliği Çorum FK'yı 2-1 yendi, Samsunspor ile Gaziantep FK 1-1 berabere kaldı",
-"d": "Rizespor",
+"s": "Rusya ile Ukrayna arasında karşılıklı esir takası yapıldı; ___ Reuters'a savaş biterse görevi bırakacağını ve aday olmayacağını söyledi",
+"d": "Zelenskiy",
 "y": [
-"Raphinha",
-"Dortmund",
-"Vlahovic"
+"Kamarası",
+"Puigdemont",
+"Mladenov"
 ],
-"k": "Duhuliye / GZT",
-"l": "https://www.duhuliye.com/futbol/besiktas-kazandi-zirve-yarisi-kizisti-iste-gunun-sonuclari-60082",
+"k": "NNC Haber / Milli Nizam",
+"l": "https://www.nnchaber.com/turkiye-ve-dunyada-gecenin-onemli-olaylari-17-aralik-2026",
+"t": "2026-12-16",
+"b": "Dünya"
+},
+{
+"s": "Irak'ta ___ Hizbullah'a ait iki araca hava saldırısı düzenlendi",
+"d": "Ketaib",
+"y": [
+"İslami",
+"Ordulu",
+"Bauchi"
+],
+"k": "ANF",
+"l": "https://anf-news.com/guncel/gUndem-25-aralik-2026-236931",
+"t": "2026-12-25",
+"b": "Dünya"
+},
+{
+"s": "16. hafta bu akşam 20.00'de Trabzonspor–Kocaelispor maçıyla tamamlanıyor; ___ Lig'de 23.00'te Chelsea–Aston Villa var",
+"d": "Premier",
+"y": [
+"Osimhen",
+"Ipswich",
+"Everton"
+],
+"k": "AA (Foreks)",
+"l": "https://www.foreks.com/haber/detay/6b28421b02cc4f6e734a6093/AA/tr/gundem-ozeti-21-aralik-2026-21-12-26/",
+"t": "2026-12-21",
+"b": "Spor"
+},
+{
+"s": "Bundesliga'da Freiburg Stuttgart'ı 90+4'te Gotō'nun golüyle 2-1 yendi ve ikinci sıraya çıktı; Hoffenheim Union Berlin'i deplasmanda 5-1, Schalke Gladbach'ı 2-1 yendi. ___ devre arasına 31 puanla lider giriyor",
+"d": "Leverkusen",
+"y": [
+"Sunderland",
+"Başakşehir",
+"Samsunspor"
+],
+"k": "ZDF / Fussballnationalmannschaft.net",
+"l": "https://www.fussballnationalmannschaft.net/bundesliga-spielplan-tabelle-14-spieltag-123357736.html",
 "t": "2026-12-20",
 "b": "Spor"
 },
 {
-"s": "TBMM'de Çevre, Şehircilik ve İklim Değişikliği ile Tarım ve Orman bakanlıklarının 2027 bütçeleri görüşülüyor; ___ bütçesinin 20 Aralık'ta oylanması bekleniyor",
-"d": "2027",
+"s": "Konut aboneleri için devlet destekli elektrik tarifesi sınırı 1 Ocak 2027'den itibaren yıllık 4.000 kWh'den ___ kWh'ye iniyor; değişiklik yaklaşık 6,5 milyon aboneyi etkileyecek",
+"d": "3.000",
 "y": [
-"2024",
-"2029",
-"2025"
+"1.500",
+"2.400",
+"2.250"
 ],
-"k": "Memurlar.net",
-"l": "https://memurlar.net/haber/1187136/14-aralik-2026-dan-onemli-gundem-basliklari.html",
-"t": "2026-12-14",
-"b": "Gündem ve Siyaset"
+"k": "Nükteler",
+"l": "https://www.nukteler.com/19-aralik-gundem/",
+"t": "2026-12-19",
+"b": "Ekonomi"
 },
 {
-"s": "Dışişleri Bakanı Hakan Fidan, Antalya'da 19-___ Aralık'ta yapılan 17. Büyükelçiler Konferansı'nda bugün konuşacak",
-"d": "23",
+"s": "Romanya açıklarındaki saldırıda kaybolan ___ kaptanın cansız bedenine ulaşıldı",
+"d": "Ordulu",
 "y": [
-"17",
-"21",
-"29"
+"Hakeem",
+"Ayalon",
+"Cazan"
 ],
 "k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/sabah-ozeti-20-aralik-2026/50798/",
-"t": "2026-12-20",
-"b": "Siyaset"
-},
-{
-"s": "New York Post'un haberine dayanan Bloomberg HT aktarımına göre ___ Dünya Kupası yayın haklarını yaklaşık 4 milyar dolarlık teklifle Netflix aldı; resmi doğrulama henüz yok",
-"d": "2030",
-"y": [
-"2029",
-"2028",
-"2027"
-],
-"k": "Bloomberg HT",
-"l": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-13-aralik-2026-3797549",
-"t": "2026-12-13",
+"l": "https://www.millinizam.com/gundem/sabah-ozeti-21-aralik-2026/51145/",
+"t": "2026-12-21",
 "b": "Dünya"
 },
 {
-"s": "İçişleri Bakanı Mustafa Çiftçi, Jandarma Genel Komutanlığı Yıllık ___ Toplantısı'na katılıyor",
-"d": "Değerlendirme",
-"y": [
-"Başsavcılığı",
-"Genişletilmiş",
-"Karayolları"
-],
-"k": "Memurlar.net (AA)",
-"l": "https://www.memurlar.net/haber/1188231/24-aralik-2026-dan-onemli-gundem-basliklari.html",
-"t": "2026-12-24",
-"b": "Gündem ve Siyaset"
-},
-{
-"s": "Arap Koalisyonu, Husilerin Riyad'a fırlattığı füzenin engellendiğini, ___ kaçakçılıkta kullandığı gemilerin vurulduğunu açıkladı; Riyad'daki yaralılar arasında 8 Suudi ve 16 yabancı uyruklu var.",
+"s": "Arap Koalisyonu, ___ Riyad'a fırlattığı füzenin engellendiğini, Husilerin kaçakçılıkta kullandığı gemilerin vurulduğunu açıkladı; Riyad'daki yaralılar arasında 8 Suudi ve 16 yabancı uyruklu var.",
 "d": "Husilerin",
 "y": [
+"Hrubieszow",
 "Zelenskiy",
-"Senatosu",
-"Nusayrat"
+"Puigdemont"
 ],
 "k": "Şarku'l Avsat",
 "l": "https://turkish.aawsat.com/arap-d%C3%BCnyasi/5357315-koalisyon-husilerin-ka%C3%A7ak%C3%A7%C4%B1l%C4%B1k-faaliyetlerinde-kulland%C4%B1%C4%9F%C4%B1-gemileri-vurdu",
@@ -276,142 +107,90 @@
 "b": "Dünya"
 },
 {
-"s": "TCMB kararıyla para transferi (EFT, FAST, havale) ücretleri yüzde ___ artacak",
-"d": "21",
+"s": "Erdoğan, Enerji ___ oturumunda kritik deniz yollarının açık tutulması için G20'de bir çalışma başlatılmasını, kritik minerallerin güvenilir tedarikini ve enerji yatırımlarında finansmana erişimin kolaylaştırılmasını önerdi",
+"d": "Bolluğu",
 "y": [
-"17",
-"23",
-"16"
+"Gannuşi",
+"Yumaklı",
+"Artuklu"
 ],
-"k": "Milli Nizam / Nukteler",
-"l": "https://www.millinizam.com/gundem/sabah-ozeti-18-aralik-2026/50043/",
-"t": "2026-12-18",
-"b": "Ekonomi"
+"k": "Sabır Gazetesi",
+"l": "https://www.sabirgazetesi.com/cumhurbaskani-erdoganin-15-aralik-2026-programi-miamide-g20-ikinci-gun",
+"t": "2026-12-15",
+"b": "Gündem ve Siyaset"
 },
 {
-"s": "Halkbank Kadınlar Türkiye Kupası Dörtlü Finali'nde Galatasaray Çağdaş ___ BOTAŞ'ı 77-56, Fenerbahçe Tarfin Nesibe Aydın'ı 88-55 yendi; final 27 Aralık Pazar 18.00'de Kocaeli Çayırova'da oynanacak.",
-"d": "Faktoring",
+"s": "2027-2031 Ulusal İş Sağlığı ve Güvenliği Politika Belgesi, ___ Gazete'de yayımlanan genelgeyle yürürlüğe girdi; belge bugün Bakan Işıkhan'ın katılacağı törenle tanıtılacak.",
+"d": "Resmî",
 "y": [
-"Bursaspor",
-"Hyeon-Gyu",
-"Kasımpaşa"
+"Isparta",
+"Sarıgül",
+"Erdoğan"
 ],
-"k": "Haber Kenti / Son Dakika",
-"l": "https://www.sondakika.com/haber/haber-kadinlar-turkiye-kupasi-finali-nerede-kupayi-en-20563690/",
-"t": "2026-12-25",
-"b": "Spor"
+"k": "Milli Nizam",
+"l": "https://www.millinizam.com/gundem/is-sagligi-guvenligi-politika-belgesi-2027-2031-resmi-gazete/53162/",
+"t": "2026-12-28",
+"b": "Gündem"
 },
 {
-"s": "Premier Lig'de 10 kişi kalan Aston Villa, ___'un iki golüyle Chelsea'yi Stamford Bridge'de 2-0 yendi; VAR Chelsea'nin iki golünü iptal etti",
-"d": "Alysson",
+"s": "TBMM'de Adalet ile Gençlik ve Spor bakanlıklarının ___ bütçeleri görüşüldü",
+"d": "2027",
 "y": [
-"Rashica",
-"Telekom",
-"Leipzig"
+"2026",
+"2029",
+"2028"
 ],
-"k": "Chelsea FC / YSScores",
-"l": "https://www.chelseafc.com/en/news/article/match-report-chelsea-0-2-aston-villa",
+"k": "En Son Dakika (AA)",
+"l": "https://ensondakika.com.tr/gundem-15-aralik-2026/762768",
+"t": "2026-12-15",
+"b": "Gündem ve Siyaset"
+},
+{
+"s": "Gazze Sağlık Bakanlığı'na göre 10 Ekim 2025'te başlayan ateşkesten bu yana 1.788 Filistinli öldü, ___ kişi yaralandı",
+"d": "6.480",
+"y": [
+"5.184",
+"4.860",
+"12.960"
+],
+"k": "Milli Nizam",
+"l": "https://www.millinizam.com/gundem/aksam-ozeti-19-aralik-gundem/50686/",
+"t": "2026-12-19",
+"b": "Dünya"
+},
+{
+"s": "Kupada Konyaspor Ümraniyespor'u 2-1, Kasımpaşa Malatya Yeşilyurtspor'u 5-3, ___ 1. Lig lideri Bursaspor'u 2-0 yendi; Amedspor deplasmanda Adana 01 FK'yı 3-1 geçti",
+"d": "Başakşehir",
+"y": [
+"Samsunspor",
+"Convention",
+"Leverkusen"
+],
+"k": "dokuz8HABER",
+"l": "https://dokuz8haber.net/ziraat-turkiye-kupasi-5-eleme-turunun-ilk-gununde-bes-takim-son-16ya-yukseldi",
 "t": "2026-12-22",
 "b": "Spor"
 },
 {
-"s": "Cevdet Yılmaz enflasyonun istenen hızda gerilemediğini kabul etti; 2027 büyüme hedefi yüzde ___",
-"d": "4,2",
+"s": "Muradiye'de hasar tespiti tamamlandı: ___ bağımsız bölümde ağır hasar tespit edildi ve bölge genel hayata etkili afet bölgesi ilan edildi.",
+"d": "1.617",
 "y": [
-"3,4",
-"3,2",
-"6,3"
+"2.426",
+"1.779",
+"1.294"
 ],
 "k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/sabah-ozeti-21-aralik-2026/51145/",
-"t": "2026-12-21",
-"b": "Ekonomi"
-},
-{
-"s": "Yeniden Refah Partisi Genel Başkanı Fatih ___ istifalara yazılı açıklamayla yanıt verdi; şahısların geçici, davalarının kalıcı olduğunu söyledi ve ayrılanlar hakkında olumsuz paylaşım yapılmamasını istedi.",
-"d": "Erbakan",
-"y": [
-"İbrahim",
-"Borsası",
-"Medyası"
-],
-"k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/aksam-ozeti-25-aralik-2026/52834/",
-"t": "2026-12-25",
+"l": "https://www.millinizam.com/gundem/muradiye-hasar-tespiti-tamamlandi-1617-bolumde-agir-hasar-afet-bolgesi/53082/",
+"t": "2026-12-27",
 "b": "Gündem ve Siyaset"
-},
-{
-"s": "Bundesliga'da RB Leipzig, ikisi kırmızı kart gören Dortmund'u Nkunku'nun iki golüyle 2-0 yendi; ___ ilk yarıyı zirvede kapatma fırsatını kaçırdı",
-"d": "Dortmund",
-"y": [
-"Skriniar",
-"Raphinha",
-"Freiburg"
-],
-"k": "Eurosport",
-"l": "https://www.eurosport.de/fussball/bundesliga/2026-2027/rb-leipzig-borussia-dortmund_mtc21893419/live.shtml",
-"t": "2026-12-19",
-"b": "Spor"
-},
-{
-"s": "Tarım ürünleri üretici fiyat endeksi kasımda aylık yüzde ___, yıllık yüzde 14,16 arttı",
-"d": "2,46",
-"y": [
-"4,92",
-"1,97",
-"1,84"
-],
-"k": "NNC Haber / Sivas Ekspres",
-"l": "https://www.nnchaber.com/turkiye-ve-dunyada-gecenin-onemli-olaylari-17-aralik-2026",
-"t": "2026-12-16",
-"b": "Ekonomi"
-},
-{
-"s": "TBMM Genel Kurulu'nda bugün Aile ve Sosyal Hizmetler ile Milli Eğitim bakanlıklarının ___ bütçeleri görüşülüyor",
-"d": "2027",
-"y": [
-"2024",
-"2025",
-"2026"
-],
-"k": "Canlı Gaste / AA",
-"l": "https://www.canligaste.com/gundem-ozeti-13-aralik-2026/970773/",
-"t": "2026-12-13",
-"b": "Gündem ve Siyaset"
-},
-{
-"s": "Trabzonspor lig aşamasını 4 galibiyet, 2 mağlubiyet ve ___ puanla 7. sırada tamamlayarak doğrudan son 16 turuna yükseldi; Kızılyıldız 11 puanla play-off oynayacak",
-"d": "12",
-"y": [
-"24",
-"9",
-"13"
-],
-"k": "Fotomaç",
-"l": "https://www.fotomac.com.tr/konferans-ligi/2026/12/17/trabzonspor-kizilyildiza-yenilse-de-son-16-turunda",
-"t": "2026-12-17",
-"b": "Spor"
-},
-{
-"s": "Trump, ABD-Çin ticaret ateşkesinin 10 Temmuz ___'ye kadar uzatıldığını duyurdu; gümrük vergileri düşük kalacak",
-"d": "2027",
-"y": [
-"2024",
-"2025",
-"2026"
-],
-"k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/sabah-ozeti-24-aralik-2026/52366/",
-"t": "2026-12-24",
-"b": "Dünya"
 },
 {
 "s": "Hazine ve Maliye Bakanlığı'na göre ÖTV artışı petrol fiyatlarındaki düşüşle dengelendi; pompa fiyatları değişmedi, motorinde beklenen yaklaşık ___ liralık indirim pompaya yansımadı",
 "d": "4,8",
 "y": [
-"3,6",
-"9,6",
-"3,8"
+"6,0",
+"3,8",
+"7,2"
 ],
 "k": "Diken / Haber3",
 "l": "https://www.diken.com.tr/motorin-ve-benzine-indirim-yok-otv-zammi-var/",
@@ -419,108 +198,329 @@
 "b": "Ekonomi"
 },
 {
-"s": "CHP Genel Başkanı Kemal Kılıçdaroğlu Adana'da ___ Çalıştayı'na ve Çukurova Tarım Buluşması'na katılıyor.",
-"d": "Güvencesizler",
+"s": "Puan durumunda ___ 38, Trabzonspor 34, Amedspor 33, Beşiktaş 32, Fenerbahçe 28 puanda",
+"d": "Galatasaray",
 "y": [
-"Kahramankazan",
-"Genişletilmiş",
-"Şehzadeler"
+"Erzurumspor",
+"Kızılyıldız",
+"Kocaelispor"
 ],
-"k": "AA",
-"l": "https://www.ensondakika.com.tr/gundem-ozeti-26-aralik-2026/770170/",
-"t": "2026-12-26",
-"b": "Gündem ve Siyaset"
-},
-{
-"s": "Bakan Şimşek, 2027'de mali disiplinden ödün vermeden tüm emeklilere dezenflasyon ve ilave maaş artışıyla destek olacaklarını söyledi; üretici fiyatları kasımda aylık yüzde ___, yıllık yüzde 29,03 arttı",
-"d": "0,7",
-"y": [
-"0,9",
-"0,6",
-"1,0"
-],
-"k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/aksam-ozeti-22-aralik-gundem/51621/",
-"t": "2026-12-22",
-"b": "Ekonomi"
-},
-{
-"s": "Ziraat Türkiye Kupası 5. eleme turunda ___, Dorgeles Nene'nin hat-trick yaptığı maçta Erzincan FY'yi 6-1 yendi",
-"d": "Fenerbahçe",
-"y": [
-"Eredivisie",
-"Başakşehir",
-"Samsunspor"
-],
-"k": "Türk Spor Ajansı",
-"l": "https://turksporajansi.com/2026/12/22/fenerbahce-kupada-farkli-turladi/",
-"t": "2026-12-22",
+"k": "Nükteler",
+"l": "https://www.nukteler.com/19-aralik-gundem/",
+"t": "2026-12-19",
 "b": "Spor"
 },
 {
-"s": "Motorine yapılan 3,15 liralık zammın ardından benzinin litresine ___ lira zam bekleniyor",
-"d": "1,86",
+"s": "Dışişleri Bakanı Hakan Fidan, AB'nin 'Made in ___' tasarısı Türkiye'yi dışarıda bırakırsa jeostratejik bir kırılma yaşanabileceğini söyledi",
+"d": "Europe",
 "y": [
-"2,33",
-"1,40",
-"3,72"
+"Tobacco",
+"Boxing",
+"İçişleri"
+],
+"k": "İstiklal",
+"l": "https://www.istiklal.com.tr/genel/gunun-ozeti-19-12-2026-cumartesi-1113707h",
+"t": "2026-12-19",
+"b": "Ekonomi ve Dış Politika"
+},
+{
+"s": "Son 16 turu maçları ___, 13 ve 14 Ocak 2027'de tek maç eleme usulüyle oynanacak; VAR bu turdan itibaren devreye girecek",
+"d": "12",
+"y": [
+"13",
+"11",
+"15"
+],
+"k": "AA / İşçi Haber",
+"l": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978",
+"t": "2026-12-25",
+"b": "Spor"
+},
+{
+"s": "Halk Yatırım, Erdoğan–Trump görüşmesinin küresel satış baskısına karşın Borsa ___'da pozitif açılış beklentisini desteklediğini yazdı",
+"d": "İstanbul",
+"y": [
+"Musalem",
+"Bitcoin",
+"Bloomberg"
+],
+"k": "RHA Ajans",
+"l": "https://rhaajans.com/haber/29336486/erdogan-trump-gorusmesi-piyasalarin-odaginda",
+"t": "2026-12-15",
+"b": "Ekonomi"
+},
+{
+"s": "Cumhuriyet tarihinin en kapsamlı tarım sayımının sonuçlarının ___ Aralık'ta açıklanması bekleniyor.",
+"d": "29",
+"y": [
+"23",
+"22",
+"36"
+],
+"k": "AA",
+"l": "https://www.canligaste.com/ozel-haber-gundemi-26-aralik-2026-26-aralik-2026/980188/",
+"t": "2026-12-26",
+"b": "Ekonomi"
+},
+{
+"s": "Süper Lig'de Galatasaray 39 puanla lider; Trabzonspor 34, ___ 33 puanda",
+"d": "Amedspor",
+"y": [
+"Halkbank",
+"Vlahovic",
+"Eyüpspor"
+],
+"k": "BHA",
+"l": "https://www.bha.net.tr/spor/super-ligde-16-hafta-heyecani-bugun-uc-mac-var/472145",
+"t": "2026-12-20",
+"b": "Spor"
+},
+{
+"s": "Araç kiralama işletmelerine yetki belgesi zorunluluğu getiren Ticaret Bakanlığı yönetmeliği 1 Ocak ___'de yürürlüğe giriyor",
+"d": "2027",
+"y": [
+"2029",
+"2028",
+"2026"
+],
+"k": "Milli Nizam",
+"l": "https://www.millinizam.com/gundem/aksam-ozeti-24-aralik-gundem/52538/",
+"t": "2026-12-24",
+"b": "Ekonomi"
+},
+{
+"s": "Silivri'deki casusluk davasında savcı, gazeteci ___ Yanardağ'ın ev hapsi şartıyla tahliyesini istedi",
+"d": "Merdan",
+"y": [
+"Beştepe",
+"Işıkhan",
+"Tahir"
 ],
 "k": "Elips Haber",
 "l": "https://www.elipshaber.com/10-mansette-bugun-23-aralik-2026",
 "t": "2026-12-23",
-"b": "Ekonomi"
+"b": "Siyaset"
 },
 {
-"s": "CHP'de genel başkanlık tartışması yeniden alevlendi: Oğuz Kaan Salıcı'nın adaylık çıkışına ___'na yakın isimler, eski genel başkanın da aday olacağı yanıtını verdi",
-"d": "Kılıçdaroğlu",
+"s": "Serie A'da Atalanta ile Napoli 2-2 berabere kaldı; Napoli yılı 21 puanla ___. sırada kapattı",
+"d": "10",
 "y": [
-"Yönetmeliği",
-"Genişletilmiş",
-"Değerlendirme"
+"15",
+"8",
+"12"
 ],
-"k": "Elips Haber",
-"l": "https://www.elipshaber.com/10-mansette-bugun-16-aralik-2026",
-"t": "2026-12-16",
-"b": "Gündem ve Siyaset"
+"k": "ANSA",
+"l": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/il-napoli-ci-prova-ma-latalanta-rimonta-a-bergamo-finisce-2-2_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+"t": "2026-12-20",
+"b": "Spor"
 },
 {
-"s": "Danıştay, RTÜK'ün TELE1'e verdiği ___ liralık cezayı oyçokluğuyla bozdu",
-"d": "85.738",
+"s": "Kış gündönümü bu gece Türkiye saatiyle ___'de; yılın en uzun gecesi yaşanıyor",
+"d": "23.50",
 "y": [
-"42.869",
-"171.476",
-"107.172"
+"1.762",
+"1.175",
+"3.525"
 ],
-"k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/aksam-ozeti-22-aralik-gundem/51621/",
-"t": "2026-12-22",
+"k": "Nükteler",
+"l": "https://www.nukteler.com/21-aralik-gundem/",
+"t": "2026-12-21",
 "b": "Gündem"
 },
 {
-"s": "Memur-Sen Genel Başkanı Ali Yalçın ___ sayılı Kanun'un değiştirilmesini istedi; konfederasyon 15 Ocak'ta 81 ilde itiraz eylemi yapacak.",
-"d": "4688",
+"s": "Milli Nizam'ın aktardığına göre bazı bankalarda 4 bin ___ lira olan kredi kartı aidatının 2027'de 6 bin 300 liraya çıkması bekleniyor",
+"d": "800",
 "y": [
-"5157",
-"3750",
-"4219"
+"1600",
+"400",
+"1000"
 ],
 "k": "Milli Nizam",
-"l": "https://www.millinizam.com/gundem/memur-sen-baskani-yalcin-4688-sayili-kanunun-degismesini-istedi-15-ocak-mitingi/52973/",
+"l": "https://www.millinizam.com/gundem/aksam-ozeti-17-aralik-gundem/49895/",
+"t": "2026-12-17",
+"b": "Ekonomi"
+},
+{
+"s": "Muradiye'de ___-31 Aralık arasında eğitime ara verildi; belirli şartları taşıyan kamu çalışanlarına dört gün idari izin verilecek.",
+"d": "28",
+"y": [
+"25",
+"21",
+"22"
+],
+"k": "Yeni Ankara",
+"l": "https://yeniankara.com.tr/gundem/26-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-tum-carpici-gelismeler-195240",
 "t": "2026-12-26",
+"b": "Deprem, Ekonomi ve Teknoloji"
+},
+{
+"s": "Yemen'deki hükümet güçleri ile Husiler arasındaki çatışmalar ve ___ gerilimi gündemde; Suudi Arabistan'a yönelik Husi saldırıları sürüyor.",
+"d": "ABD-İran",
+"y": [
+"Guterres",
+"Kamarası",
+"Covid-19"
+],
+"k": "Foreks (AA)",
+"l": "https://www.foreks.com/haber/detay/6b317c7f02cc4f6e734a8fb3/AA/tr/gundem-ozeti-28-aralik-2026-28-12-26/",
+"t": "2026-12-28",
+"b": "Dünya"
+},
+{
+"s": "Ziraat Türkiye Kupası 5. eleme turu yarın başlıyor: Fenerbahçe 22 Aralık'ta Erzincan FY'yi, Galatasaray 23 Aralık'ta ___'u ağırlayacak",
+"d": "Muşspor",
+"y": [
+"Rashica",
+"Premier",
+"Leipzig"
+],
+"k": "Milli Gazete",
+"l": "https://www.milligazete.com.tr/ziraat-turkiye-kupasi-5-turu-hangi-tarihte-kac-mac-oynanacak-fenerbahcenin-rakibi-kim-galatasaray-ne-zaman-sahaya-cikacak",
+"t": "2026-12-21",
+"b": "Spor"
+},
+{
+"s": "İmamoğlu davasında 1.234 sayfalık mütalaanın Şişli ___'ne ilişkin bölümü sunuldu",
+"d": "Belediyesi",
+"y": [
+"Hukukumuz",
+"Yönetimler",
+"Bakanları"
+],
+"k": "Milli Nizam",
+"l": "https://www.millinizam.com/gundem/aksam-ozeti-24-aralik-gundem/52538/",
+"t": "2026-12-24",
 "b": "Gündem ve Siyaset"
 },
 {
-"s": "Diğer sonuçlar: Aston Villa 2-0 Leeds, Everton 0-2 Sunderland, Tottenham 1-0 ___, Ipswich 0-0 Brentford, Hull City 1-1 Liverpool.",
-"d": "Bournemouth",
+"s": "Sigortaya tabi mevduat tutarı 1 milyon 600 bin liraya çıkarıldı; yeni tutar ___ başında geçerli olacak",
+"d": "2027",
 "y": [
-"Trabzonspor",
-"Kocaelispor",
-"Hinshelwood"
+"2025",
+"2029",
+"2024"
 ],
-"k": "ESPN",
-"l": "https://www.espn.com/soccer/scoreboard/_/league/eng.1",
+"k": "Milli Nizam",
+"l": "https://www.millinizam.com/gundem/sabah-ozeti-18-aralik-2026/50043/",
+"t": "2026-12-18",
+"b": "Ekonomi"
+},
+{
+"s": "TBMM Genel Kurulu'nda Adalet ile Gençlik ve Spor bakanlıklarının ___ bütçeleri görüşülüyor",
+"d": "2027",
+"y": [
+"2026",
+"2025",
+"2024"
+],
+"k": "En Son Dakika (AA)",
+"l": "https://ensondakika.com.tr/gundem-15-aralik-2026/762768",
+"t": "2026-12-15",
+"b": "Gündem ve Siyaset"
+},
+{
+"s": "Sırbistan'daki ___ Iskra patlayıcı fabrikasında 12 Aralık'ta yaşanan patlamalarda hayatını kaybedenlerin sayısının 13'e yükseldiği bildirildi; ilk açıklamalarda 11 ölü ve 1.600'ü aşkın yaralı açıklanmıştı",
+"d": "Prva",
+"y": [
+"Gadi",
+"Curf",
+"Zeydi"
+],
+"k": "Memurlar.net / Diken",
+"l": "https://www.diken.com.tr/sirbistanda-patlayici-fabrikasinda-patlama-en-az-11-olu-1642-yarali/",
+"t": "2026-12-14",
+"b": "Dünya"
+},
+{
+"s": "Hanehalkının 12 ay sonrası dolar/TL beklentisi 58,18'den 61,67'ye yükseldi; yatırım tercihinde altın yüzde ___ ile ilk sırada",
+"d": "39,8",
+"y": [
+"35,8",
+"31,8",
+"49,8"
+],
+"k": "Bloomberg HT",
+"l": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-23-aralik-2026-3798558",
+"t": "2026-12-23",
+"b": "Ekonomi"
+},
+{
+"s": "Malatya İkizce'deki deprem konutlarının son etabında tamamlanan ___ konutun teslimine yarın başlanıyor",
+"d": "368",
+"y": [
+"552",
+"184",
+"276"
+],
+"k": "Haber Sitesi",
+"l": "https://habersitesi.org/haber/37732/60-saniyede-bugun-20-aralik-2026",
+"t": "2026-12-20",
+"b": "Gündem"
+},
+{
+"s": "İran Ordusu Sözcüsü Tuğgeneral Muhammed ___, ABD ile yakın zamanda müzakere edilip anlaşmaya varılma ihtimalinin ortadan kalktığını söyledi.",
+"d": "Ekreminiya",
+"y": [
+"Washington",
+"Husilerin",
+"Zelenskiy"
+],
+"k": "Yeni Ankara",
+"l": "https://yeniankara.com.tr/gundem/26-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-tum-carpici-gelismeler-195240",
 "t": "2026-12-26",
-"b": "Spor"
+"b": "Dünya"
+},
+{
+"s": "Fon soruşturmasında eski Takasbank Genel Müdürü ___ ev hapsi şartıyla tahliye edildi; eski milletvekili Ertan Aydın ile Tera Portföy Genel Müdürü Alper Öztürk de adli kontrolle serbest bırakıldı.",
+"d": "Arıncı",
+"y": [
+"Başakşehir",
+"Frosinone",
+"Lecce"
+],
+"k": "Milli Nizam",
+"l": "https://www.millinizam.com/gundem/fon-sorusturmasinda-eski-takasbank-genel-muduru-arinci-ev-hapsi-sartiyla-tahliye-edildi/52966/",
+"t": "2026-12-26",
+"b": "Yargı ve Güvenlik"
+},
+{
+"s": "Yemen'de hükümet güçleri ile Husiler arasındaki çatışmalar ve ___ gerilimi sürüyor.",
+"d": "ABD-İran",
+"y": [
+"Guterres",
+"Mladenov",
+"Kamarası"
+],
+"k": "AA",
+"l": "https://www.memurlar.net/haber/1188455/26-aralik-2026-dan-onemli-gundem-basliklari.html",
+"t": "2026-12-26",
+"b": "Dünya"
+},
+{
+"s": "Yılın son Kabine toplantısı ___ başkanlığında Beştepe'de yapılıyor; gündemde emekli desteği, yeni yılın asgari ücreti, F-35 tedariki ve Terörsüz Türkiye süreci var",
+"d": "Erdoğan",
+"y": [
+"Merdan",
+"Kubilay",
+"Tahir"
+],
+"k": "Milli Nizam",
+"l": "https://www.millinizam.com/gundem/sabah-ozeti-21-aralik-2026/51145/",
+"t": "2026-12-21",
+"b": "Siyaset"
+},
+{
+"s": "BM'ye göre yedi kriz ülkesinde aşırı yoksulluk yüzde ___ arttı",
+"d": "42",
+"y": [
+"84",
+"34",
+"32"
+],
+"k": "ANF",
+"l": "https://anf-news.com/guncel/gUndem-24-aralik-2026-236893",
+"t": "2026-12-24",
+"b": "Dünya"
 }
 ]
 }
