@@ -1,6 +1,6 @@
 {
  "hafta": "2026-W53",
- "guncelleme": "2026-12-30T12:40:00+03:00",
+ "guncelleme": "2026-12-31T00:40:00+03:00",
  "maclar": [
   {
    "t": "2026-12-29",
@@ -31,6 +31,16 @@
    "kanal": "beIN CONNECT, TOD",
    "durum": "bitti",
    "skor": "0-0"
+  },
+  {
+   "t": "2026-12-30",
+   "s": "22:30",
+   "lig": "İngiltere Premier Lig",
+   "ev": "Manchester United",
+   "dep": "Sunderland",
+   "kanal": "beIN CONNECT, TOD",
+   "durum": "bitti",
+   "skor": "2-0"
   }
  ]
 }
