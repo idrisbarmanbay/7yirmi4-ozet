@@ -1,0 +1,104 @@
+{
+ "tarih": "2026-12-31",
+ "saat": 21,
+ "yayin": "12:50",
+ "tur": "yz",
+ "baslik": "Akşam Özeti: Emekli zammı teklifi haftaya Meclis'te, köprü ücretleri ve cezalar arttı, Hürmüz'de dört tankerde patlama",
+ "giris": "31 Aralık akşamı öne çıkanlar: AK Parti Grup Başkanı Abdullah Güler, emekli zammı teklifinin pazartesi ya da salı Meclis'e sunulacağını söyledi. Yeni yılla birlikte köprü ve otoyol ücretleri, idari para cezaları ve gelir vergisi dilimleri güncellendi; MTV tutarları Resmî Gazete'de yayımlandı. Axios'a göre aralarında Türkiye'nin de bulunduğu beş ülkenin dışişleri bakanı pazar günü Tahran'a gidiyor. İran Devrim Muhafızları Hürmüz çevresinde dört tankerde patlama olduğunu açıkladı. KAAN yeni bir test uçuşu yaptı.",
+ "bolumler": [
+  {
+   "baslik": "Gündem",
+   "haberler": [
+    {
+     "metin": "AK Parti Grup Başkanı Abdullah Güler, emekli zammına ilişkin kanun teklifinin pazartesi ya da salı günü Meclis'e sunulacağını açıkladı.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/ekonomi/guler-emekli-zammi-teklifi-pazartesi-sali-meclise/54119/"
+    },
+    {
+     "metin": "Yeniden Refah Partisi Genel Başkanı Fatih Erbakan, Kayseri'deki \"Mekke'nin Fethi\" programında İslam birliği çağrısı yaptı.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/politika/erbakan-kayseri-mekkenin-fethi-konusmasi-islam-birligi/54159/"
+    },
+    {
+     "metin": "Milli muharip uçak KAAN, test uçuşunda ilk kez iniş takımlarını kapattı ve 15 bin feet irtifada 34 dakika uçtu.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/teknoloji/kaan-inis-takimlarini-kapatti-15-bin-feet-34-dakika/54150/"
+    },
+    {
+     "metin": "Erzurum Tortum'daki tur otobüsü kazasına ilişkin soruşturmada, takografa firma sahibinin ehliyetinin takılı olduğu, plaka tanıma kayıtlarına göre ise direksiyonda otobüs sürücüsünün bulunduğu belirlendi; firma sahibi kazada hayatını kaybetti.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/asayis/erzurum-artvin-yolunda-otobus-sarampole-devrildi-23-olu/53701/"
+    },
+    {
+     "metin": "İstanbul'da yılbaşı tedbirleri ve 1 Ocak'taki Galata yürüyüşü nedeniyle 5 ilçede çok sayıda cadde trafiğe kapatıldı.",
+     "kaynak": "Yeni Şafak",
+     "link": "https://www.yenisafak.com/tum-mansetler?date=1941-12-05"
+    }
+   ],
+   "metin": "• AK Parti Grup Başkanı Abdullah Güler, emekli zammına ilişkin kanun teklifinin pazartesi ya da salı günü Meclis'e sunulacağını açıkladı. (Milli Nizam)\n\n• Yeniden Refah Partisi Genel Başkanı Fatih Erbakan, Kayseri'deki \"Mekke'nin Fethi\" programında İslam birliği çağrısı yaptı. (Milli Nizam)\n\n• Milli muharip uçak KAAN, test uçuşunda ilk kez iniş takımlarını kapattı ve 15 bin feet irtifada 34 dakika uçtu. (Milli Nizam)\n\n• Erzurum Tortum'daki tur otobüsü kazasına ilişkin soruşturmada, takografa firma sahibinin ehliyetinin takılı olduğu, plaka tanıma kayıtlarına göre ise direksiyonda otobüs sürücüsünün bulunduğu belirlendi; firma sahibi kazada hayatını kaybetti. (Milli Nizam)\n\n• İstanbul'da yılbaşı tedbirleri ve 1 Ocak'taki Galata yürüyüşü nedeniyle 5 ilçede çok sayıda cadde trafiğe kapatıldı. (Yeni Şafak)"
+  },
+  {
+   "baslik": "Ekonomi: 1 Ocak'tan itibaren",
+   "haberler": [
+    {
+     "metin": "Boğaz köprülerinde otomobil geçiş ücreti 75 lira, Osmangazi Köprüsü'nde 1.290 lira oldu.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/ekonomi/kopru-otoyol-gecis-ucretleri-2027-zam-osmangazi-15-temmuz/54160/"
+    },
+    {
+     "metin": "İdari para cezaları 2027'de yüzde 27,83 arttı.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/ekonomi/2027-yeni-cezalar-sulak-alan-kooperatif-koopbis-turkpatent/54176/"
+    },
+    {
+     "metin": "Gelir vergisinde yüzde 15'lik ilk dilimin üst sınırı 240 bin liraya yükseldi; yemek, yol ve kira istisnaları da güncellendi.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/ekonomi/2027-gelir-vergisi-dilimleri-yemek-yol-kira-istisnasi/54079/"
+    },
+    {
+     "metin": "2027 yılı Motorlu Taşıtlar Vergisi tutarları Resmî Gazete'de yayımlandı.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/ekonomi/mtv-2027-tutarlari-resmi-gazetede-otomobil-motosiklet/54078/"
+    },
+    {
+     "metin": "İşsizlik ödeneğinin en düşük 17.055, en yüksek 34.111 lira olacağı; primini kendisi ödeyenler için genel sağlık sigortası priminin aylık 2.577 lira olacağı bildirildi. 50 cc ve altı motorlu bisikletlere trafik sigortası zorunlu hâle geliyor.",
+     "kaynak": "PressTurk",
+     "link": "https://www.pressturk.com/1-ocak-2027de-neler-degisiyor/64196"
+    }
+   ],
+   "metin": "• Boğaz köprülerinde otomobil geçiş ücreti 75 lira, Osmangazi Köprüsü'nde 1.290 lira oldu. (Milli Nizam)\n\n• İdari para cezaları 2027'de yüzde 27,83 arttı. (Milli Nizam)\n\n• Gelir vergisinde yüzde 15'lik ilk dilimin üst sınırı 240 bin liraya yükseldi; yemek, yol ve kira istisnaları da güncellendi. (Milli Nizam)\n\n• 2027 yılı Motorlu Taşıtlar Vergisi tutarları Resmî Gazete'de yayımlandı. (Milli Nizam)\n\n• İşsizlik ödeneğinin en düşük 17.055, en yüksek 34.111 lira olacağı; primini kendisi ödeyenler için genel sağlık sigortası priminin aylık 2.577 lira olacağı bildirildi. 50 cc ve altı motorlu bisikletlere trafik sigortası zorunlu hâle geliyor. (PressTurk)"
+  },
+  {
+   "baslik": "Dünya",
+   "haberler": [
+    {
+     "metin": "Axios'un haberine göre, aralarında Türkiye'nin de bulunduğu beş ülkenin dışişleri bakanı pazar günü Tahran'da olacak; Trump ise İran'la ilgili \"yakın bir şey yok\" dedi.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/dunya/trump-iran-yakin-bir-sey-yok-bes-disisleri-bakani-tahran/54168/"
+    },
+    {
+     "metin": "İran Devrim Muhafızları, Hürmüz Boğazı çevresinde dört tankerde patlama meydana geldiğini açıkladı.",
+     "kaynak": "İslami Davet",
+     "link": "https://www.islamidavet.com/10-dakikada-dunun-ozeti-1-ocak-2027/"
+    },
+    {
+     "metin": "Lübnan'da Hizbullah yanlıları Beyrut Havalimanı'na ve Cumhurbaşkanlığı Sarayı'na giden yolları trafiğe kapattı.",
+     "kaynak": "İslami Davet",
+     "link": "https://www.islamidavet.com/10-dakikada-dunun-ozeti-1-ocak-2027/"
+    },
+    {
+     "metin": "Tunus'ta Nahda Hareketi, cezaevine geri gönderilen Raşid Gannuşi'nin sağlık durumu hakkında bilgi alamadığını açıkladı.",
+     "kaynak": "Milli Nizam",
+     "link": "https://www.millinizam.com/dunya/tunus-gannusi-hastaneden-cezaevine-saglik-endisesi/54169/"
+    }
+   ],
+   "metin": "• Axios'un haberine göre, aralarında Türkiye'nin de bulunduğu beş ülkenin dışişleri bakanı pazar günü Tahran'da olacak; Trump ise İran'la ilgili \"yakın bir şey yok\" dedi. (Milli Nizam)\n\n• İran Devrim Muhafızları, Hürmüz Boğazı çevresinde dört tankerde patlama meydana geldiğini açıkladı. (İslami Davet)\n\n• Lübnan'da Hizbullah yanlıları Beyrut Havalimanı'na ve Cumhurbaşkanlığı Sarayı'na giden yolları trafiğe kapattı. (İslami Davet)\n\n• Tunus'ta Nahda Hareketi, cezaevine geri gönderilen Raşid Gannuşi'nin sağlık durumu hakkında bilgi alamadığını açıkladı. (Milli Nizam)"
+  }
+ ],
+ "kaynaklar": [
+  "Milli Nizam",
+  "PressTurk",
+  "Yeni Şafak",
+  "İslami Davet"
+ ]
+}
